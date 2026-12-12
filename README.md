@@ -72,3 +72,16 @@ python revisar_frontera.py --detalle outputs/2016/detalle.json --salida outputs/
 ```
 
 Selecciona por cada sesión tres eventos a cada lado del percentil común 75, ordenados por proximidad al umbral sin repetir casos. Produce hasta 18 gráficos con escala común, sin fecha, sesión, clase, puntuación ni tramo seleccionado en `frontera_ciega.html`. Completa las valoraciones visuales y exporta el CSV de respuestas antes de abrir `frontera_resultados.html`. `frontera_casos.json` documenta las etiquetas y la cobertura de la selección. Esta es una prueba cualitativa de frontera, no una estimación representativa de rendimiento ni una prueba de rentabilidad.
+
+### Investigación multianual 2016–2024 (reserva 2025–2026)
+
+Usa el CSV histórico completo, pero retiene exclusivamente las velas correspondientes a las ventanas de apertura (30 min). Interrumpe la lectura al sobrepasar el último minuto solicitado y no interpreta precios del periodo reservado. La huella SHA-256 del informe se refiere al prefijo leído; la validación OHLC se limita a las ventanas retenidas. El historial relativo de 60 fechas completas es continuo durante los años; no se recalienta el modelo cada enero. No se calculan resultados de operaciones ni se entrena un modelo.
+
+```bash
+python analizar_multianual.py \
+  --csv '/ruta/datos/EURUSD_BID.csv' \
+  --formato eet-coma --zona Europe/Helsinki --sello inicio --lado bid \
+  --inicio 2016-01-01 --fin 2024-12-31 --salida outputs/2016_2024
+```
+
+Entrega `aperturas_clasificadas.csv`, `detalle.json`, `resumen_multianual.json` y `seleccion_multianual.html`. Se evalúan por separado 2016–2019 (desarrollo) y 2020–2024 (estabilidad retrospectiva). Los años 2025–2026 quedan sin analizar. El horario EET/EEST y la semántica de la marca de tiempo siguen siendo hipótesis de interpretación de la exportación, no verificadas por el proveedor. El CSV decimal no entrecomillado puede contener representaciones ambiguas; el lector falla explícitamente si no puede identificar un único OHLC válido.
