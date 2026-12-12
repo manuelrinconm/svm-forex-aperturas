@@ -13,7 +13,7 @@ from pathlib import Path
 from statistics import median
 from zoneinfo import ZoneInfo
 
-from analizar_multianual import precios_eet, validar_precios
+from analizar_multianual import precios_eet, validar_precios, FormatoOHLCError
 from potencial_eurusd import ZONAS, ancla
 
 UTC=timezone.utc
@@ -104,9 +104,10 @@ def iterar_previas(path,eventos,zona,sello,audit):
     """Retiene como máximo una ventana previa; lee solo precios admisibles de cada evento."""
     tz=ZoneInfo(zona)
     if sello not in ("inicio","cierre"):raise ValueError("Convención de sello inválida")
-    i=0;bars={};prev=None
+    i=0;bars={};prev=None;cuarentena=set()
     start,end=fechas_pre(eventos[i]["t"])[0],fechas_pre(eventos[i]["t"])[-1]
     audit.update(filas_leidas=0,duplicados_identicos_retenidos=0,minutos_retenidos=0,
+                 minutos_cuarentena=0,minutos_ambiguos=0,minutos_invalidos=0,incidencias=[],
                  ultimo_minuto_admisible=fechas_pre(eventos[-1]["t"])[-1].isoformat())
     with open(path,newline="",encoding="utf-8-sig") as f:
         reader=csv.reader(f)
@@ -121,14 +122,29 @@ def iterar_previas(path,eventos,zona,sello,audit):
             if prev is not None and t<prev:raise ValueError(f"Línea {line}: desorden temporal")
             while i<len(eventos) and t>end:
                 yield eventos[i],bars
-                i+=1;bars={}
+                i+=1;bars={};cuarentena=set()
                 if i<len(eventos):
                     fechas=fechas_pre(eventos[i]["t"]);start,end=fechas[0],fechas[-1]
             if i>=len(eventos):break
             prev=t;audit["filas_leidas"]+=1
             if t<start:continue
-            vals=precios_eet(row,line)
-            if not validar_precios(vals):raise ValueError(f"Línea {line}: OHLC inválido")
+            if t in cuarentena:continue
+            try:
+                vals=precios_eet(row,line)
+                if not validar_precios(vals):raise FormatoOHLCError(line,0)
+            except FormatoOHLCError as exc:
+                # Rechazar el minuto completo, aunque exista una fila duplicada válida.
+                # No escoger una de las interpretaciones ni interpolar el OHLC.
+                cuarentena.add(t)
+                if t in bars:
+                    del bars[t];audit["minutos_retenidos"]-=1
+                tipo="ambiguo" if exc.interpretaciones>1 else "invalido"
+                audit["minutos_cuarentena"]+=1
+                audit["minutos_ambiguos" if tipo=="ambiguo" else "minutos_invalidos"]+=1
+                audit["incidencias"].append(dict(linea=line,t_utc=t.isoformat(),
+                    sesion=eventos[i]["sesion"],fecha_evento=eventos[i]["fecha"],
+                    tipo=tipo,interpretaciones=exc.interpretaciones))
+                continue
             if t in bars:
                 if bars[t]!=vals:raise ValueError(f"Línea {line}: duplicado conflictivo")
                 audit["duplicados_identicos_retenidos"]+=1
@@ -194,6 +210,9 @@ def main():
     args.salida.mkdir(parents=True,exist_ok=True)
     with open(args.salida/"dataset_preapertura.csv","w",newline="",encoding="utf-8") as f:
         w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
+    campos_inc=["linea","t_utc","sesion","fecha_evento","tipo","interpretaciones"]
+    with open(args.salida/"incidencias_preapertura.csv","w",newline="",encoding="utf-8") as f:
+        w=csv.DictWriter(f,fieldnames=campos_inc);w.writeheader();w.writerows(audit["incidencias"])
     meta=dict(fuente=args.csv.name,etiquetas=args.eventos.name,sha256_etiquetas=hashlib.sha256(args.eventos.read_bytes()).hexdigest(),
               sha256_prefijo_etapa_descriptiva=base.get("sha256_prefijo_leido"),zona=args.zona,sello=args.sello,lado="bid",
               features=list(FEATURES),columnas_permitidas_modelo=["sesion",*FEATURES],
@@ -204,7 +223,9 @@ def main():
              por_sesion={s:estadisticas([r for r in rows if r["sesion"]==s]) for s in ZONAS},
              por_anio={y:estadisticas([r for r in rows if r["fecha"].startswith(y)]) for y in sorted({r["fecha"][:4] for r in rows})})
     (args.salida/"resumen_preapertura.json").write_text(json.dumps(res,ensure_ascii=False,indent=2),encoding="utf-8")
-    print(json.dumps({k:res[k] for k in ("total","por_sesion","por_anio")},ensure_ascii=False,indent=2))
+    salida_terminal={k:res[k] for k in ("total","por_sesion","por_anio")}
+    salida_terminal["auditoria_cuarentena"]={k:audit[k] for k in ("minutos_cuarentena","minutos_ambiguos","minutos_invalidos")}
+    print(json.dumps(salida_terminal,ensure_ascii=False,indent=2))
 
 
 if __name__=="__main__":

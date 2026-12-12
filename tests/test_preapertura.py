@@ -76,6 +76,30 @@ class PreTests(unittest.TestCase):
             self.assertEqual(list(result[0][1]),[t-timedelta(minutes=2)])
             self.assertEqual(audit["minutos_retenidos"],1)
 
+    def test_ambiguo_se_aisla_y_continua(self):
+        t=ancla("Londres",date(2016,1,4))
+        with tempfile.TemporaryDirectory() as d:
+            path=Path(d)/"p.csv"
+            path.write_text("Time (EET),Open,High,Low,Close,Volume\n2016.01.04 09:55:00,1,10000,1,10000,1,10000,1,10000,7\n2016.01.04 09:56:00,1,1,1,1,1,1,1,1,8\n2016.01.04 09:57:00,1,10000,1,10000,1,10000,1,10000,7\n2016.01.04 09:58:00,1,10000,1,10000,1,10000,1,10000,7\n2016.01.04 09:59:00,FUTURO_NO_INTERPRETAR\n")
+            ev=[dict(t=t,fecha="2016-01-04",sesion="Londres",Y=1)]
+            audit={};result=list(iterar_previas(path,ev,"Europe/Helsinki","inicio",audit))
+            self.assertEqual(len(result[0][1]),3)
+            self.assertNotIn(t-timedelta(minutes=4),result[0][1])
+            self.assertEqual(audit["minutos_ambiguos"],1)
+            self.assertEqual(audit["incidencias"][0]["interpretaciones"],2)
+            self.assertFalse(fila_pre(ev[0],result[0][1],{s:deque(maxlen=60) for s in ZONAS})["modelo_elegible"])
+
+    def test_cuarentena_anula_duplicado_valido(self):
+        t=ancla("Londres",date(2016,1,4))
+        with tempfile.TemporaryDirectory() as d:
+            path=Path(d)/"p.csv"
+            path.write_text("Time (EET),Open,High,Low,Close,Volume\n2016.01.04 09:58:00,1,10000,1,10000,1,10000,1,10000,7\n2016.01.04 09:58:00,1,1,1,1,1,1,1,1,8\n2016.01.04 09:58:00,1,10000,1,10000,1,10000,1,10000,7\n")
+            ev=[dict(t=t,fecha="2016-01-04",sesion="Londres",Y=0)]
+            audit={};result=list(iterar_previas(path,ev,"Europe/Helsinki","inicio",audit))
+            self.assertEqual(len(result[0][1]),0)
+            self.assertEqual(audit["minutos_retenidos"],0)
+            self.assertEqual(audit["minutos_cuarentena"],1)
+
     def test_plano(self):
         p=Decimal("1.10000")
         f=calculo_pre([(p,p,p,p)]*121,[])

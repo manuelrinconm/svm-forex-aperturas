@@ -40,6 +40,14 @@ def validar_precios(vals):
             and vals[2]<=min(vals[0],vals[3])<=max(vals[0],vals[3])<=vals[1])
 
 
+class FormatoOHLCError(ValueError):
+    """El CSV sin comillas no permite reconstruir un OHLC único."""
+    def __init__(self,line,interpretaciones):
+        self.linea=line
+        self.interpretaciones=interpretaciones
+        super().__init__(f"Línea {line}: OHLC decimal ambiguo o inválido ({interpretaciones} interpretaciones); detener para revisar el CSV")
+
+
 def precios_eet(row,line):
     """Formato sin comillas: admite el caso poco frecuente de un precio entero.
     La frontera del volumen se usa únicamente para separar campos, nunca se lee su valor.
@@ -66,7 +74,7 @@ def precios_eet(row,line):
                 solve(i+2,vals+[v])
     solve(0,[])
     if len(possibles)!=1:
-        raise ValueError(f"Línea {line}: OHLC decimal ambiguo o inválido ({len(possibles)} interpretaciones); detener para revisar el CSV")
+        raise FormatoOHLCError(line,len(possibles))
     return next(iter(possibles))
 
 
