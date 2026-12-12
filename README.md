@@ -85,3 +85,18 @@ python analizar_multianual.py \
 ```
 
 Entrega `aperturas_clasificadas.csv`, `detalle.json`, `resumen_multianual.json` y `seleccion_multianual.html`. Se evalúan por separado 2016–2019 (desarrollo) y 2020–2024 (estabilidad retrospectiva). Los años 2025–2026 quedan sin analizar. El horario EET/EEST y la semántica de la marca de tiempo siguen siendo hipótesis de interpretación de la exportación, no verificadas por el proveedor. El CSV decimal no entrecomillado puede contener representaciones ambiguas; el lector falla explícitamente si no puede identificar un único OHLC válido.
+
+## Fase 2A: construcción de ocho características previas
+
+Se conserva EET/EEST europeo (`Europe/Helsinki`): la comprobación en 17 reaperturas semanales de marzo, abril, octubre y noviembre de 2016 ubicó todas a las 17:00 del domingo de Nueva York; UTC+2 fijo y el ajuste estacional estadounidense discreparon en fechas de transición. Esto respalda la interpretación para 2016, sin confirmar por sí solo la semántica del sello ni todos los otros años.
+
+```bash
+python construir_preapertura.py \
+  --csv '/ruta/datos/EURUSD_BID.csv' \
+  --eventos outputs/2016_2024/aperturas_clasificadas.csv \
+  --zona Europe/Helsinki --sello inicio --salida outputs/preapertura_2016_2024
+```
+
+Se verifican la fuente BID, la zona y el sello contra el resumen de la etapa descriptiva. El archivo se recorre en una sola pasada; se conserva una ventana de 121 velas (120 incrementos). El último minuto admisible comienza T−2 y termina en T−1. El último minuto previo T−1 se excluye. Se preservan las filas incompletas y se indica la elegibilidad, sin rellenar precios. F03 usa exclusivamente las 60 observaciones anteriores válidas de la misma sesión, y su memoria se actualiza después del corte.
+
+Ocho características iniciales del anexo: F01 volatilidad 30 min, F03 anomalía frente a su propia sesión, F04 contracción de rango, F06 cercanía a un extremo, F10 eficiencia, F11 alternancia de signos, F12 proporción de cuerpos, F13 cambio de régimen. La lista explícita de predictores permitidos se limita a estas ocho y al identificador de sesión. El objetivo Y se incorpora para preparar el conjunto supervisado; no entra al cálculo de ninguna característica. Los valores matemáticamente indefinidos quedan vacíos; cualquier imputación posterior deberá aprenderse solo del entrenamiento. Se preserva 2025–2026 como reserva. No se entrena ni se opera.
