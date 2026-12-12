@@ -1,0 +1,2742 @@
+{
+  "meta": {
+    "archivo": "EURUSD_1 Min_Bid_2015.02.05_2015.02.07.csv",
+    "sha256": "576d6b353c11fd2fb6323679c5344e6692caf9cfe356bd8e0597a2929b0cd733",
+    "zona": "Europe/Helsinki",
+    "sello": "inicio",
+    "lado": "bid",
+    "inicio": "2015-02-05",
+    "fin": "2015-02-06",
+    "minutos_unicos": 2600,
+    "duplicados_identicos": 0,
+    "primera_barra": "2015-02-05T02:40:00+00:00",
+    "ultima_barra": "2015-02-06T21:59:00+00:00",
+    "volumen_usado": false,
+    "calificacion_relativa": "no calculada: se requieren 60 fechas completas anteriores",
+    "alcance": "descriptivo; no ML; no operaciones"
+  },
+  "eventos": [
+    {
+      "fecha": "2015-02-05",
+      "sesion": "Tokio",
+      "t_utc": "2015-02-05T00:00:00+00:00",
+      "t_colombia": "2015-02-04T19:00:00-05:00",
+      "faltantes": 30,
+      "estado": "no_observable",
+      "minutos_faltantes": [
+        "2015-02-05T00:00:00+00:00",
+        "2015-02-05T00:01:00+00:00",
+        "2015-02-05T00:02:00+00:00",
+        "2015-02-05T00:03:00+00:00",
+        "2015-02-05T00:04:00+00:00",
+        "2015-02-05T00:05:00+00:00",
+        "2015-02-05T00:06:00+00:00",
+        "2015-02-05T00:07:00+00:00",
+        "2015-02-05T00:08:00+00:00",
+        "2015-02-05T00:09:00+00:00",
+        "2015-02-05T00:10:00+00:00",
+        "2015-02-05T00:11:00+00:00",
+        "2015-02-05T00:12:00+00:00",
+        "2015-02-05T00:13:00+00:00",
+        "2015-02-05T00:14:00+00:00",
+        "2015-02-05T00:15:00+00:00",
+        "2015-02-05T00:16:00+00:00",
+        "2015-02-05T00:17:00+00:00",
+        "2015-02-05T00:18:00+00:00",
+        "2015-02-05T00:19:00+00:00",
+        "2015-02-05T00:20:00+00:00",
+        "2015-02-05T00:21:00+00:00",
+        "2015-02-05T00:22:00+00:00",
+        "2015-02-05T00:23:00+00:00",
+        "2015-02-05T00:24:00+00:00",
+        "2015-02-05T00:25:00+00:00",
+        "2015-02-05T00:26:00+00:00",
+        "2015-02-05T00:27:00+00:00",
+        "2015-02-05T00:28:00+00:00",
+        "2015-02-05T00:29:00+00:00"
+      ]
+    },
+    {
+      "fecha": "2015-02-05",
+      "sesion": "Londres",
+      "t_utc": "2015-02-05T08:00:00+00:00",
+      "t_colombia": "2015-02-05T03:00:00-05:00",
+      "faltantes": 0,
+      "estado": "medido",
+      "resultado": {
+        "t_utc": "2015-02-05T08:00:00+00:00",
+        "puntos": 32.48120087883455,
+        "puntos_globales": 32.48120087883455,
+        "U_max": 4.810689956221763,
+        "mejor_ventana": [
+          0,
+          30
+        ],
+        "puntos_locales_mediana": 19.904565035596498,
+        "puntos_con_M_inf": 32.05920909882311,
+        "puntos_con_M_sup": 32.05920909882311,
+        "evolucion": "continuación neta",
+        "marcas": [
+          "cierres que ocultan oscilaciones"
+        ],
+        "giros": {
+          "1": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              13,
+              14
+            ],
+            [
+              14,
+              15
+            ],
+            [
+              18,
+              19
+            ],
+            [
+              19,
+              20
+            ],
+            [
+              22,
+              24
+            ],
+            [
+              26,
+              27
+            ],
+            [
+              27,
+              28
+            ],
+            [
+              28,
+              29
+            ]
+          ],
+          "2": [
+            [
+              18,
+              19
+            ],
+            [
+              19,
+              22
+            ],
+            [
+              22,
+              24
+            ],
+            [
+              28,
+              29
+            ]
+          ],
+          "4": [
+            [
+              18,
+              26
+            ],
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        "ventanas": [
+          {
+            "inicio": 0,
+            "fin": 30,
+            "n": 30,
+            "D": 16.7,
+            "rango": 21.6,
+            "rango_cierres": 17.2,
+            "extremo_desde_origen": 17.2,
+            "recorrido_cierres": 42.9,
+            "recorrido_minimo": 131.7,
+            "variacion": 9.84733466477097,
+            "E_c": 0.38927738927738925,
+            "E": 0.12680334092634776,
+            "tau_abs": 0.6817204301075269,
+            "pendiente_abs": 0.5571428571428572,
+            "velocidad": 0.5566666666666666,
+            "alternancia": 0.56,
+            "inmoviles": 0.06666666666666667,
+            "concentracion": 0.09324009324009325,
+            "giros_relativos": 2,
+            "excursion_alta": 0.0,
+            "excursion_baja": 17.2,
+            "M": 5.1,
+            "M_inf": 6.4,
+            "M_sup": 6.4,
+            "B": 0.7660550458715596,
+            "T": 0.24608322901255641,
+            "n_ef": 8.136413641364136,
+            "pico": 17.2,
+            "minuto_pico": 18,
+            "permanencia": 1.0,
+            "retencion": 0.9709302325581395,
+            "duracion_max": 12,
+            "minutos_en_retroceso": 17,
+            "sin_recuperar": true,
+            "intervalo_20_80": 12,
+            "Q": 0.2880652668396265,
+            "U": 4.810689956221763,
+            "U_con_M_inf": 4.718698247928075,
+            "U_con_M_sup": 4.718698247928075,
+            "puntos": 32.48120087883455
+          },
+          {
+            "inicio": 0,
+            "fin": 10,
+            "n": 10,
+            "D": 6.8,
+            "rango": 12.0,
+            "rango_cierres": 7.1,
+            "extremo_desde_origen": 7.1,
+            "recorrido_cierres": 13.4,
+            "recorrido_minimo": 50.4,
+            "variacion": 5.240229002629561,
+            "E_c": 0.5074626865671642,
+            "E": 0.1349206349206349,
+            "tau_abs": 0.7454545454545455,
+            "pendiente_abs": 0.8,
+            "velocidad": 0.68,
+            "alternancia": 0.6666666666666666,
+            "inmoviles": 0.0,
+            "concentracion": 0.26119402985074625,
+            "giros_relativos": 2,
+            "excursion_alta": 0.0,
+            "excursion_baja": 7.1,
+            "M": 1.8,
+            "M_inf": 3.7,
+            "M_sup": 5.3,
+            "B": 0.7906976744186046,
+            "T": 0.4575296108291032,
+            "n_ef": 5.117766497461929,
+            "pico": 7.1,
+            "minuto_pico": 8,
+            "permanencia": 1.0,
+            "retencion": 0.9577464788732394,
+            "duracion_max": 2,
+            "minutos_en_retroceso": 4,
+            "sin_recuperar": true,
+            "intervalo_20_80": 5,
+            "Q": 0.36545677269876653,
+            "U": 2.485106054351612,
+            "U_con_M_inf": 2.3251339535522293,
+            "U_con_M_sup": 2.217767191131193,
+            "puntos": 19.904565035596498
+          },
+          {
+            "inicio": 5,
+            "fin": 15,
+            "n": 10,
+            "D": 9.8,
+            "rango": 11.8,
+            "rango_cierres": 9.8,
+            "extremo_desde_origen": 9.8,
+            "recorrido_cierres": 13.2,
+            "recorrido_minimo": 41.8,
+            "variacion": 5.385164807134504,
+            "E_c": 0.7424242424242424,
+            "E": 0.23444976076555024,
+            "tau_abs": 0.8181818181818182,
+            "pendiente_abs": 0.7142857142857143,
+            "velocidad": 0.98,
+            "alternancia": 0.4444444444444444,
+            "inmoviles": 0.0,
+            "concentracion": 0.26515151515151514,
+            "giros_relativos": 0,
+            "excursion_alta": 0.0,
+            "excursion_baja": 9.8,
+            "M": 1.3,
+            "M_inf": 4.0,
+            "M_sup": 4.0,
+            "B": 0.8828828828828829,
+            "T": 0.35285024154589373,
+            "n_ef": 4.175652173913043,
+            "pico": 9.8,
+            "minuto_pico": 10,
+            "permanencia": null,
+            "retencion": 1.0,
+            "duracion_max": 2,
+            "minutos_en_retroceso": 3,
+            "sin_recuperar": false,
+            "intervalo_20_80": 7,
+            "Q": 0.418004640647484,
+            "U": 4.096445478345343,
+            "U_con_M_inf": 3.809679811268662,
+            "U_con_M_sup": 3.809679811268662,
+            "puntos": 29.060130687826337
+          },
+          {
+            "inicio": 10,
+            "fin": 20,
+            "n": 10,
+            "D": 8.2,
+            "rango": 12.0,
+            "rango_cierres": 10.4,
+            "extremo_desde_origen": 10.4,
+            "recorrido_cierres": 17.4,
+            "recorrido_minimo": 42.2,
+            "variacion": 6.666333324999583,
+            "E_c": 0.47126436781609193,
+            "E": 0.1943127962085308,
+            "tau_abs": 0.7454545454545455,
+            "pendiente_abs": 1.0,
+            "velocidad": 0.82,
+            "alternancia": 0.4444444444444444,
+            "inmoviles": 0.0,
+            "concentracion": 0.22988505747126436,
+            "giros_relativos": 1,
+            "excursion_alta": 0.0,
+            "excursion_baja": 10.4,
+            "M": 3.3,
+            "M_inf": 5.5,
+            "M_sup": 5.5,
+            "B": 0.7130434782608696,
+            "T": 0.33169573405387703,
+            "n_ef": 3.9852616064848934,
+            "pico": 10.4,
+            "minuto_pico": 8,
+            "permanencia": 1.0,
+            "retencion": 0.7884615384615384,
+            "duracion_max": 2,
+            "minutos_en_retroceso": 3,
+            "sin_recuperar": true,
+            "intervalo_20_80": 3,
+            "Q": 0.3581946540514475,
+            "U": 2.9371961632218695,
+            "U_con_M_inf": 2.77071619565765,
+            "U_con_M_sup": 2.77071619565765,
+            "puntos": 22.703498703774716
+          },
+          {
+            "inicio": 15,
+            "fin": 25,
+            "n": 10,
+            "D": 1.9,
+            "rango": 6.4,
+            "rango_cierres": 5.1,
+            "extremo_desde_origen": 5.1,
+            "recorrido_cierres": 12.7,
+            "recorrido_minimo": 38.5,
+            "variacion": 5.859180830116101,
+            "E_c": 0.14960629921259844,
+            "E": 0.04935064935064935,
+            "tau_abs": 0.10909090909090909,
+            "pendiente_abs": 0.02,
+            "velocidad": 0.19,
+            "alternancia": 0.5,
+            "inmoviles": 0.2,
+            "concentracion": 0.31496062992125984,
+            "giros_relativos": 3,
+            "excursion_alta": 0.0,
+            "excursion_baja": 5.1,
+            "M": 3.3,
+            "M_inf": 6.4,
+            "M_sup": 6.4,
+            "B": 0.36538461538461536,
+            "T": 0.058788947677836566,
+            "n_ef": 1.529100529100529,
+            "pico": 5.1,
+            "minuto_pico": 3,
+            "permanencia": 0.5714285714285714,
+            "retencion": 0.37254901960784315,
+            "duracion_max": 7,
+            "minutos_en_retroceso": 7,
+            "sin_recuperar": true,
+            "intervalo_20_80": 1,
+            "Q": 0.10196386087273532,
+            "U": 0.19373133565819708,
+            "U_con_M_inf": 0.1657708978676767,
+            "U_con_M_sup": 0.1657708978676767,
+            "puntos": 1.9004948166577127
+          },
+          {
+            "inicio": 20,
+            "fin": 30,
+            "n": 10,
+            "D": 1.7,
+            "rango": 6.8,
+            "rango_cierres": 4.6,
+            "extremo_desde_origen": 2.9,
+            "recorrido_cierres": 12.1,
+            "recorrido_minimo": 39.1,
+            "variacion": 5.006995106848018,
+            "E_c": 0.14049586776859505,
+            "E": 0.043478260869565216,
+            "tau_abs": 0.09090909090909091,
+            "pendiente_abs": 0.08571428571428572,
+            "velocidad": 0.17,
+            "alternancia": 0.6666666666666666,
+            "inmoviles": 0.2,
+            "concentracion": 0.2809917355371901,
+            "giros_relativos": 3,
+            "excursion_alta": 2.9,
+            "excursion_baja": 1.7,
+            "M": 4.0,
+            "M_inf": 5.3,
+            "M_sup": 5.3,
+            "B": 0.2982456140350877,
+            "T": 0.09341825902335457,
+            "n_ef": 1.8407643312101911,
+            "pico": 1.7,
+            "minuto_pico": 10,
+            "permanencia": null,
+            "retencion": 1.0,
+            "duracion_max": 7,
+            "minutos_en_retroceso": 7,
+            "sin_recuperar": false,
+            "intervalo_20_80": 8,
+            "Q": 0.10660052241041154,
+            "U": 0.18122088809769962,
+            "U_con_M_inf": 0.16922604045087133,
+            "U_con_M_sup": 0.16922604045087133,
+            "puntos": 1.7799524250530199
+          }
+        ]
+      },
+      "ohlc_relativo_pips": [
+        [
+          0.0,
+          3.0,
+          -2.3,
+          -1.5
+        ],
+        [
+          -1.3,
+          1.2,
+          -2.5,
+          -0.4
+        ],
+        [
+          -0.4,
+          -0.4,
+          -3.2,
+          -2.6
+        ],
+        [
+          -2.6,
+          -2.5,
+          -5.1,
+          -4.1
+        ],
+        [
+          -4.2,
+          -1.9,
+          -6.0,
+          -2.3
+        ],
+        [
+          -2.4,
+          -2.4,
+          -6.0,
+          -5.8
+        ],
+        [
+          -5.8,
+          -4.5,
+          -7.7,
+          -6.9
+        ],
+        [
+          -6.8,
+          -6.1,
+          -7.7,
+          -7.1
+        ],
+        [
+          -7.1,
+          -6.0,
+          -9.0,
+          -6.7
+        ],
+        [
+          -6.7,
+          -6.1,
+          -7.8,
+          -6.8
+        ],
+        [
+          -6.9,
+          -6.2,
+          -8.7,
+          -8.0
+        ],
+        [
+          -8.0,
+          -8.0,
+          -10.3,
+          -8.6
+        ],
+        [
+          -8.8,
+          -8.7,
+          -11.8,
+          -11.4
+        ],
+        [
+          -11.7,
+          -10.1,
+          -14.1,
+          -10.1
+        ],
+        [
+          -10.1,
+          -10.1,
+          -12.2,
+          -12.1
+        ],
+        [
+          -12.2,
+          -12.2,
+          -16.7,
+          -16.1
+        ],
+        [
+          -15.1,
+          -14.5,
+          -16.2,
+          -16.2
+        ],
+        [
+          -16.4,
+          -15.2,
+          -18.2,
+          -17.2
+        ],
+        [
+          -16.9,
+          -12.7,
+          -16.9,
+          -13.9
+        ],
+        [
+          -13.9,
+          -13.7,
+          -15.2,
+          -15.0
+        ],
+        [
+          -15.1,
+          -13.8,
+          -15.5,
+          -15.0
+        ],
+        [
+          -14.9,
+          -14.9,
+          -17.1,
+          -16.1
+        ],
+        [
+          -16.0,
+          -15.8,
+          -16.3,
+          -16.0
+        ],
+        [
+          -16.0,
+          -14.0,
+          -16.3,
+          -14.0
+        ],
+        [
+          -14.3,
+          -11.8,
+          -15.1,
+          -14.0
+        ],
+        [
+          -14.0,
+          -12.4,
+          -16.1,
+          -13.0
+        ],
+        [
+          -13.1,
+          -12.3,
+          -14.4,
+          -14.2
+        ],
+        [
+          -14.2,
+          -12.1,
+          -14.3,
+          -12.1
+        ],
+        [
+          -12.2,
+          -12.2,
+          -15.9,
+          -15.5
+        ],
+        [
+          -15.4,
+          -15.0,
+          -18.6,
+          -16.7
+        ]
+      ]
+    },
+    {
+      "fecha": "2015-02-05",
+      "sesion": "Nueva York",
+      "t_utc": "2015-02-05T13:00:00+00:00",
+      "t_colombia": "2015-02-05T08:00:00-05:00",
+      "faltantes": 0,
+      "estado": "medido",
+      "resultado": {
+        "t_utc": "2015-02-05T13:00:00+00:00",
+        "puntos": 26.327079372861576,
+        "puntos_globales": 8.322669207478329,
+        "U_max": 3.57350830518909,
+        "mejor_ventana": [
+          20,
+          30
+        ],
+        "puntos_locales_mediana": 5.021807597379019,
+        "puntos_con_M_inf": 23.668306428114718,
+        "puntos_con_M_sup": 23.45311562904475,
+        "evolucion": "reversión con cruce del origen",
+        "marcas": [
+          "vaivén frecuente",
+          "cierres que ocultan oscilaciones"
+        ],
+        "giros": {
+          "1": [
+            [
+              2,
+              3
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              13,
+              14
+            ],
+            [
+              16,
+              18
+            ],
+            [
+              23,
+              24
+            ],
+            [
+              29,
+              30
+            ]
+          ],
+          "2": [
+            [
+              2,
+              3
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              16,
+              18
+            ],
+            [
+              23,
+              24
+            ],
+            [
+              29,
+              30
+            ]
+          ],
+          "4": [
+            [
+              5,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              16,
+              19
+            ],
+            [
+              23,
+              25
+            ]
+          ]
+        },
+        "ventanas": [
+          {
+            "inicio": 0,
+            "fin": 30,
+            "n": 30,
+            "D": 8.5,
+            "rango": 30.9,
+            "rango_cierres": 19.9,
+            "extremo_desde_origen": 11.0,
+            "recorrido_cierres": 60.3,
+            "recorrido_minimo": 183.9,
+            "variacion": 13.481468762712762,
+            "E_c": 0.14096185737976782,
+            "E": 0.046220772158781946,
+            "tau_abs": 0.010752688172043012,
+            "pendiente_abs": 0.007142857142857143,
+            "velocidad": 0.2833333333333333,
+            "alternancia": 0.4482758620689655,
+            "inmoviles": 0.0,
+            "concentracion": 0.09950248756218906,
+            "giros_relativos": 3,
+            "excursion_alta": 8.9,
+            "excursion_baja": 11.0,
+            "M": 11.1,
+            "M_inf": 15.4,
+            "M_sup": 16.1,
+            "B": 0.4336734693877551,
+            "T": 0.06077783026295071,
+            "n_ef": 2.7625570776255706,
+            "pico": 11.0,
+            "minuto_pico": 29,
+            "permanencia": 1.0,
+            "retencion": 0.7727272727272727,
+            "duracion_max": 13,
+            "minutos_en_retroceso": 24,
+            "sin_recuperar": true,
+            "intervalo_20_80": 26,
+            "Q": 0.10680258089504176,
+            "U": 0.9078219376078549,
+            "U_con_M_inf": 0.8497413064825609,
+            "U_con_M_sup": 0.8416037489409921,
+            "puntos": 8.322669207478329
+          },
+          {
+            "inicio": 0,
+            "fin": 10,
+            "n": 10,
+            "D": 3.1,
+            "rango": 8.4,
+            "rango_cierres": 5.3,
+            "extremo_desde_origen": 3.1,
+            "recorrido_cierres": 18.1,
+            "recorrido_minimo": 51.7,
+            "variacion": 7.070360669725413,
+            "E_c": 0.1712707182320442,
+            "E": 0.059961315280464215,
+            "tau_abs": 0.5272727272727272,
+            "pendiente_abs": 0.375,
+            "velocidad": 0.31,
+            "alternancia": 0.5555555555555556,
+            "inmoviles": 0.0,
+            "concentracion": 0.2430939226519337,
+            "giros_relativos": 3,
+            "excursion_alta": 3.1,
+            "excursion_baja": 2.2,
+            "M": 4.4,
+            "M_inf": 6.0,
+            "M_sup": 6.0,
+            "B": 0.41333333333333333,
+            "T": 0.20019436345966957,
+            "n_ef": 2.801749271137026,
+            "pico": 3.1,
+            "minuto_pico": 10,
+            "permanencia": null,
+            "retencion": 1.0,
+            "duracion_max": 3,
+            "minutos_en_retroceso": 6,
+            "sin_recuperar": false,
+            "intervalo_20_80": 1,
+            "Q": 0.1705589350207185,
+            "U": 0.5287326985642273,
+            "U_con_M_inf": 0.49572725057440864,
+            "U_con_M_sup": 0.49572725057440864,
+            "puntos": 5.021807597379019
+          },
+          {
+            "inicio": 5,
+            "fin": 15,
+            "n": 10,
+            "D": 3.8,
+            "rango": 6.3,
+            "rango_cierres": 5.0,
+            "extremo_desde_origen": 4.4,
+            "recorrido_cierres": 18.0,
+            "recorrido_minimo": 48.6,
+            "variacion": 7.022819946431776,
+            "E_c": 0.2111111111111111,
+            "E": 0.07818930041152264,
+            "tau_abs": 0.38181818181818183,
+            "pendiente_abs": 0.3111111111111111,
+            "velocidad": 0.38,
+            "alternancia": 0.6666666666666666,
+            "inmoviles": 0.0,
+            "concentracion": 0.24444444444444444,
+            "giros_relativos": 2,
+            "excursion_alta": 0.6,
+            "excursion_baja": 4.4,
+            "M": 5.0,
+            "M_inf": 6.3,
+            "M_sup": 6.3,
+            "B": 0.4318181818181818,
+            "T": 0.0,
+            "n_ef": 1.0,
+            "pico": 4.4,
+            "minuto_pico": 1,
+            "permanencia": 0.3333333333333333,
+            "retencion": 0.8636363636363636,
+            "duracion_max": 9,
+            "minutos_en_retroceso": 9,
+            "sin_recuperar": true,
+            "intervalo_20_80": 0,
+            "Q": 0.0,
+            "U": 0.0,
+            "U_con_M_inf": 0.0,
+            "U_con_M_sup": 0.0,
+            "puntos": 0.0
+          },
+          {
+            "inicio": 10,
+            "fin": 20,
+            "n": 10,
+            "D": 0.7,
+            "rango": 7.7,
+            "rango_cierres": 6.0,
+            "extremo_desde_origen": 5.3,
+            "recorrido_cierres": 13.7,
+            "recorrido_minimo": 43.9,
+            "variacion": 4.754997371187496,
+            "E_c": 0.051094890510948905,
+            "E": 0.015945330296127564,
+            "tau_abs": 0.05454545454545454,
+            "pendiente_abs": 0.16,
+            "velocidad": 0.07,
+            "alternancia": 0.3333333333333333,
+            "inmoviles": 0.0,
+            "concentracion": 0.20437956204379562,
+            "giros_relativos": 1,
+            "excursion_alta": 0.7,
+            "excursion_baja": 5.3,
+            "M": 5.3,
+            "M_inf": 6.0,
+            "M_sup": 6.0,
+            "B": 0.11666666666666667,
+            "T": 0.0,
+            "n_ef": 1.0,
+            "pico": 0.7,
+            "minuto_pico": 10,
+            "permanencia": null,
+            "retencion": 1.0,
+            "duracion_max": 9,
+            "minutos_en_retroceso": 9,
+            "sin_recuperar": false,
+            "intervalo_20_80": 0,
+            "Q": 0.0,
+            "U": 0.0,
+            "U_con_M_inf": 0.0,
+            "U_con_M_sup": 0.0,
+            "puntos": 0.0
+          },
+          {
+            "inicio": 15,
+            "fin": 25,
+            "n": 10,
+            "D": 4.9,
+            "rango": 13.2,
+            "rango_cierres": 11.1,
+            "extremo_desde_origen": 10.2,
+            "recorrido_cierres": 18.3,
+            "recorrido_minimo": 48.9,
+            "variacion": 6.878226515607058,
+            "E_c": 0.2677595628415301,
+            "E": 0.10020449897750511,
+            "tau_abs": 0.6727272727272727,
+            "pendiente_abs": 1.075,
+            "velocidad": 0.49,
+            "alternancia": 0.4444444444444444,
+            "inmoviles": 0.0,
+            "concentracion": 0.23497267759562843,
+            "giros_relativos": 1,
+            "excursion_alta": 10.2,
+            "excursion_baja": 0.9,
+            "M": 5.3,
+            "M_inf": 7.0,
+            "M_sup": 7.0,
+            "B": 0.4803921568627451,
+            "T": 0.322497290989414,
+            "n_ef": 3.902475618904726,
+            "pico": 10.2,
+            "minuto_pico": 8,
+            "permanencia": 0.5,
+            "retencion": 0.4803921568627451,
+            "duracion_max": 2,
+            "minutos_en_retroceso": 5,
+            "sin_recuperar": true,
+            "intervalo_20_80": 3,
+            "Q": 0.24946123420652094,
+            "U": 1.2223600476119527,
+            "U_con_M_inf": 1.1611372298044877,
+            "U_con_M_sup": 1.1611372298044877,
+            "puntos": 10.892183483919348
+          },
+          {
+            "inicio": 20,
+            "fin": 30,
+            "n": 10,
+            "D": 12.3,
+            "rango": 30.9,
+            "rango_cierres": 19.9,
+            "extremo_desde_origen": 14.8,
+            "recorrido_cierres": 28.5,
+            "recorrido_minimo": 88.3,
+            "variacion": 10.447487736293352,
+            "E_c": 0.43157894736842106,
+            "E": 0.1392978482446206,
+            "tau_abs": 0.6363636363636364,
+            "pendiente_abs": 2.0125,
+            "velocidad": 1.23,
+            "alternancia": 0.3333333333333333,
+            "inmoviles": 0.0,
+            "concentracion": 0.21052631578947367,
+            "giros_relativos": 1,
+            "excursion_alta": 5.1,
+            "excursion_baja": 14.8,
+            "M": 5.6,
+            "M_inf": 15.1,
+            "M_sup": 16.1,
+            "B": 0.6871508379888268,
+            "T": 0.2561961297246537,
+            "n_ef": 3.3057651675218835,
+            "pico": 14.8,
+            "minuto_pico": 9,
+            "permanencia": 1.0,
+            "retencion": 0.831081081081081,
+            "duracion_max": 4,
+            "minutos_en_retroceso": 5,
+            "sin_recuperar": true,
+            "intervalo_20_80": 2,
+            "Q": 0.290529130503178,
+            "U": 3.57350830518909,
+            "U_con_M_inf": 3.1007181054911506,
+            "U_con_M_sup": 3.063888990620203,
+            "puntos": 26.327079372861576
+          }
+        ]
+      },
+      "ohlc_relativo_pips": [
+        [
+          0.0,
+          0.6,
+          -1.5,
+          -1.4
+        ],
+        [
+          -1.3,
+          -0.8,
+          -3.4,
+          -2.2
+        ],
+        [
+          -2.4,
+          -0.2,
+          -4.8,
+          -0.2
+        ],
+        [
+          -0.1,
+          3.3,
+          -2.4,
+          1.5
+        ],
+        [
+          1.5,
+          2.7,
+          0.4,
+          2.5
+        ],
+        [
+          2.4,
+          2.6,
+          -2.3,
+          -1.9
+        ],
+        [
+          -1.9,
+          2.8,
+          -2.7,
+          2.3
+        ],
+        [
+          2.3,
+          2.8,
+          -0.4,
+          2.8
+        ],
+        [
+          3.0,
+          3.6,
+          1.3,
+          1.9
+        ],
+        [
+          2.0,
+          3.3,
+          1.9,
+          3.1
+        ],
+        [
+          3.1,
+          3.4,
+          -0.9,
+          1.5
+        ],
+        [
+          1.8,
+          2.9,
+          -0.7,
+          -0.4
+        ],
+        [
+          -0.5,
+          1.9,
+          -0.7,
+          0.8
+        ],
+        [
+          0.8,
+          1.7,
+          -0.5,
+          -0.3
+        ],
+        [
+          -1.1,
+          0.0,
+          -2.3,
+          -1.3
+        ],
+        [
+          -1.0,
+          -0.9,
+          -2.6,
+          -2.2
+        ],
+        [
+          -2.1,
+          -1.3,
+          -2.4,
+          -1.7
+        ],
+        [
+          -1.6,
+          0.7,
+          -2.0,
+          0.0
+        ],
+        [
+          -1.5,
+          3.0,
+          -1.8,
+          2.8
+        ],
+        [
+          2.9,
+          5.1,
+          2.7,
+          3.8
+        ],
+        [
+          3.7,
+          7.6,
+          2.5,
+          3.3
+        ],
+        [
+          3.2,
+          8.7,
+          3.2,
+          7.6
+        ],
+        [
+          7.6,
+          10.6,
+          7.4,
+          8.9
+        ],
+        [
+          8.9,
+          9.0,
+          5.4,
+          6.4
+        ],
+        [
+          6.5,
+          6.7,
+          3.6,
+          3.6
+        ],
+        [
+          3.6,
+          3.6,
+          -1.1,
+          -0.5
+        ],
+        [
+          -0.6,
+          -0.4,
+          -4.4,
+          -4.4
+        ],
+        [
+          -4.4,
+          -4.2,
+          -20.3,
+          -10.4
+        ],
+        [
+          -10.1,
+          -7.6,
+          -14.7,
+          -11.0
+        ],
+        [
+          -10.8,
+          -5.2,
+          -10.8,
+          -8.5
+        ]
+      ]
+    },
+    {
+      "fecha": "2015-02-06",
+      "sesion": "Tokio",
+      "t_utc": "2015-02-06T00:00:00+00:00",
+      "t_colombia": "2015-02-05T19:00:00-05:00",
+      "faltantes": 0,
+      "estado": "medido",
+      "resultado": {
+        "t_utc": "2015-02-06T00:00:00+00:00",
+        "puntos": 4.114637744618103,
+        "puntos_globales": 4.114637744618103,
+        "U_max": 0.4291205297487579,
+        "mejor_ventana": [
+          0,
+          30
+        ],
+        "puntos_locales_mediana": 0.13805560027291053,
+        "puntos_con_M_inf": 3.8743189715085027,
+        "puntos_con_M_sup": 3.8743189715085027,
+        "evolucion": "continuación neta",
+        "marcas": [
+          "vaivén frecuente"
+        ],
+        "giros": {
+          "1": [
+            [
+              7,
+              8
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              16,
+              19
+            ],
+            [
+              22,
+              23
+            ]
+          ],
+          "2": [
+            [
+              7,
+              9
+            ],
+            [
+              12,
+              16
+            ],
+            [
+              16,
+              20
+            ]
+          ],
+          "4": []
+        },
+        "ventanas": [
+          {
+            "inicio": 0,
+            "fin": 30,
+            "n": 30,
+            "D": 2.5,
+            "rango": 4.8,
+            "rango_cierres": 4.5,
+            "extremo_desde_origen": 4.5,
+            "recorrido_cierres": 16.1,
+            "recorrido_minimo": 31.5,
+            "variacion": 4.028647415696737,
+            "E_c": 0.15527950310559005,
+            "E": 0.07936507936507936,
+            "tau_abs": 0.3096774193548387,
+            "pendiente_abs": 0.04285714285714286,
+            "velocidad": 0.08333333333333333,
+            "alternancia": 0.47619047619047616,
+            "inmoviles": 0.16666666666666666,
+            "concentracion": 0.11180124223602485,
+            "giros_relativos": 4,
+            "excursion_alta": 0.0,
+            "excursion_baja": 4.5,
+            "M": 3.3,
+            "M_inf": 4.5,
+            "M_sup": 4.5,
+            "B": 0.43103448275862066,
+            "T": 0.14783469883857028,
+            "n_ef": 5.287206266318538,
+            "pico": 4.5,
+            "minuto_pico": 7,
+            "permanencia": 0.6086956521739131,
+            "retencion": 0.5555555555555556,
+            "duracion_max": 23,
+            "minutos_en_retroceso": 23,
+            "sin_recuperar": true,
+            "intervalo_20_80": 4,
+            "Q": 0.17164821189950316,
+            "U": 0.4291205297487579,
+            "U_con_M_inf": 0.40304723254550057,
+            "U_con_M_sup": 0.40304723254550057,
+            "puntos": 4.114637744618103
+          },
+          {
+            "inicio": 0,
+            "fin": 10,
+            "n": 10,
+            "D": 1.2,
+            "rango": 4.8,
+            "rango_cierres": 4.5,
+            "extremo_desde_origen": 4.5,
+            "recorrido_cierres": 7.8,
+            "recorrido_minimo": 11.0,
+            "variacion": 2.7640549922170505,
+            "E_c": 0.15384615384615385,
+            "E": 0.10909090909090909,
+            "tau_abs": 0.5636363636363636,
+            "pendiente_abs": 0.4,
+            "velocidad": 0.12,
+            "alternancia": 0.125,
+            "inmoviles": 0.1,
+            "concentracion": 0.1794871794871795,
+            "giros_relativos": 1,
+            "excursion_alta": 0.0,
+            "excursion_baja": 4.5,
+            "M": 3.3,
+            "M_inf": 3.6,
+            "M_sup": 3.6,
+            "B": 0.26666666666666666,
+            "T": 0.47635625181317093,
+            "n_ef": 5.287206266318538,
+            "pico": 4.5,
+            "minuto_pico": 7,
+            "permanencia": 0.6666666666666666,
+            "retencion": 0.26666666666666666,
+            "duracion_max": 3,
+            "minutos_en_retroceso": 3,
+            "sin_recuperar": true,
+            "intervalo_20_80": 4,
+            "Q": 0.24019449752279667,
+            "U": 0.288233397027356,
+            "U_con_M_inf": 0.28209889978164343,
+            "U_con_M_sup": 0.28209889978164343,
+            "puntos": 2.801582991990025
+          },
+          {
+            "inicio": 5,
+            "fin": 15,
+            "n": 10,
+            "D": 0.1,
+            "rango": 4.5,
+            "rango_cierres": 3.3,
+            "extremo_desde_origen": 2.2,
+            "recorrido_cierres": 7.1,
+            "recorrido_minimo": 11.9,
+            "variacion": 2.7110883423451915,
+            "E_c": 0.014084507042253521,
+            "E": 0.008403361344537815,
+            "tau_abs": 0.32727272727272727,
+            "pendiente_abs": 0.11666666666666667,
+            "velocidad": 0.01,
+            "alternancia": 0.5555555555555556,
+            "inmoviles": 0.0,
+            "concentracion": 0.19718309859154928,
+            "giros_relativos": 2,
+            "excursion_alta": 1.1,
+            "excursion_baja": 2.2,
+            "M": 2.2,
+            "M_inf": 2.7,
+            "M_sup": 2.7,
+            "B": 0.043478260869565216,
+            "T": 0.0,
+            "n_ef": 1.0,
+            "pico": 1.1,
+            "minuto_pico": 5,
+            "permanencia": 0.4,
+            "retencion": 0.09090909090909091,
+            "duracion_max": 3,
+            "minutos_en_retroceso": 7,
+            "sin_recuperar": true,
+            "intervalo_20_80": 0,
+            "Q": 0.0,
+            "U": 0.0,
+            "U_con_M_inf": 0.0,
+            "U_con_M_sup": 0.0,
+            "puntos": 0.0
+          },
+          {
+            "inicio": 10,
+            "fin": 20,
+            "n": 10,
+            "D": 0.2,
+            "rango": 3.6,
+            "rango_cierres": 2.2,
+            "extremo_desde_origen": 2.2,
+            "recorrido_cierres": 4.8,
+            "recorrido_minimo": 9.8,
+            "variacion": 2.4083189157584592,
+            "E_c": 0.041666666666666664,
+            "E": 0.02040816326530612,
+            "tau_abs": 0.32727272727272727,
+            "pendiente_abs": 0.2,
+            "velocidad": 0.02,
+            "alternancia": 0.7142857142857143,
+            "inmoviles": 0.1,
+            "concentracion": 0.375,
+            "giros_relativos": 1,
+            "excursion_alta": 0.0,
+            "excursion_baja": 2.2,
+            "M": 2.0,
+            "M_inf": 2.5,
+            "M_sup": 2.5,
+            "B": 0.09090909090909091,
+            "T": 0.17801672640382316,
+            "n_ef": 2.6021505376344085,
+            "pico": 2.2,
+            "minuto_pico": 6,
+            "permanencia": 0.5,
+            "retencion": 0.09090909090909091,
+            "duracion_max": 4,
+            "minutos_en_retroceso": 6,
+            "sin_recuperar": true,
+            "intervalo_20_80": 3,
+            "Q": 0.06912322862466105,
+            "U": 0.013824645724932211,
+            "U_con_M_inf": 0.012912400351212303,
+            "U_con_M_sup": 0.012912400351212303,
+            "puntos": 0.13805560027291053
+          },
+          {
+            "inicio": 15,
+            "fin": 25,
+            "n": 10,
+            "D": 1.1,
+            "rango": 2.7,
+            "rango_cierres": 2.0,
+            "extremo_desde_origen": 1.2,
+            "recorrido_cierres": 5.1,
+            "recorrido_minimo": 9.9,
+            "variacion": 2.5514701644346145,
+            "E_c": 0.21568627450980393,
+            "E": 0.1111111111111111,
+            "tau_abs": 0.12727272727272726,
+            "pendiente_abs": 0.01111111111111111,
+            "velocidad": 0.11,
+            "alternancia": 0.25,
+            "inmoviles": 0.3,
+            "concentracion": 0.35294117647058826,
+            "giros_relativos": 2,
+            "excursion_alta": 0.8,
+            "excursion_baja": 1.2,
+            "M": 2.0,
+            "M_inf": 2.7,
+            "M_sup": 2.7,
+            "B": 0.3548387096774194,
+            "T": 0.0,
+            "n_ef": 1.0,
+            "pico": 1.2,
+            "minuto_pico": 1,
+            "permanencia": 0.4444444444444444,
+            "retencion": 0.9166666666666666,
+            "duracion_max": 9,
+            "minutos_en_retroceso": 9,
+            "sin_recuperar": true,
+            "intervalo_20_80": 0,
+            "Q": 0.0,
+            "U": 0.0,
+            "U_con_M_inf": 0.0,
+            "U_con_M_sup": 0.0,
+            "puntos": 0.0
+          },
+          {
+            "inicio": 20,
+            "fin": 30,
+            "n": 10,
+            "D": 1.1,
+            "rango": 2.3,
+            "rango_cierres": 1.9,
+            "extremo_desde_origen": 1.9,
+            "recorrido_cierres": 3.5,
+            "recorrido_minimo": 10.7,
+            "variacion": 1.6703293088490068,
+            "E_c": 0.3142857142857143,
+            "E": 0.102803738317757,
+            "tau_abs": 0.34545454545454546,
+            "pendiente_abs": 0.12222222222222223,
+            "velocidad": 0.11,
+            "alternancia": 0.6,
+            "inmoviles": 0.3,
+            "concentracion": 0.34285714285714286,
+            "giros_relativos": 1,
+            "excursion_alta": 0.0,
+            "excursion_baja": 1.9,
+            "M": 0.9,
+            "M_inf": 1.5,
+            "M_sup": 1.5,
+            "B": 0.55,
+            "T": 0.11049723756906077,
+            "n_ef": 1.9944751381215469,
+            "pico": 1.9,
+            "minuto_pico": 5,
+            "permanencia": 1.0,
+            "retencion": 0.5789473684210527,
+            "duracion_max": 5,
+            "minutos_en_retroceso": 5,
+            "sin_recuperar": true,
+            "intervalo_20_80": 1,
+            "Q": 0.18417937967886058,
+            "U": 0.20259731764674666,
+            "U_con_M_inf": 0.1856318845313594,
+            "U_con_M_sup": 0.1856318845313594,
+            "puntos": 1.985742564751896
+          }
+        ]
+      },
+      "ohlc_relativo_pips": [
+        [
+          0.0,
+          0.0,
+          -0.3,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          -0.4,
+          -0.4
+        ],
+        [
+          -0.4,
+          -0.2,
+          -1.1,
+          -1.1
+        ],
+        [
+          -1.1,
+          -1.1,
+          -1.8,
+          -1.8
+        ],
+        [
+          -1.9,
+          -1.8,
+          -2.3,
+          -2.3
+        ],
+        [
+          -2.2,
+          -2.1,
+          -3.3,
+          -3.3
+        ],
+        [
+          -3.5,
+          -3.3,
+          -4.5,
+          -4.5
+        ],
+        [
+          -4.5,
+          -3.0,
+          -4.8,
+          -3.1
+        ],
+        [
+          -3.0,
+          -2.3,
+          -3.2,
+          -2.3
+        ],
+        [
+          -2.3,
+          -1.2,
+          -2.3,
+          -1.2
+        ],
+        [
+          -1.2,
+          -0.3,
+          -1.3,
+          -1.3
+        ],
+        [
+          -1.2,
+          -1.2,
+          -1.2,
+          -1.2
+        ],
+        [
+          -1.3,
+          -1.2,
+          -2.3,
+          -2.2
+        ],
+        [
+          -2.2,
+          -2.2,
+          -2.4,
+          -2.4
+        ],
+        [
+          -2.2,
+          -2.0,
+          -2.3,
+          -2.2
+        ],
+        [
+          -2.2,
+          -2.2,
+          -3.4,
+          -3.4
+        ],
+        [
+          -3.2,
+          -3.2,
+          -3.9,
+          -3.3
+        ],
+        [
+          -3.1,
+          -3.1,
+          -3.3,
+          -3.3
+        ],
+        [
+          -3.3,
+          -1.4,
+          -3.3,
+          -1.5
+        ],
+        [
+          -1.6,
+          -1.4,
+          -1.6,
+          -1.4
+        ],
+        [
+          -1.2,
+          -1.2,
+          -1.4,
+          -1.4
+        ],
+        [
+          -1.4,
+          -1.2,
+          -1.6,
+          -1.4
+        ],
+        [
+          -1.4,
+          -1.2,
+          -2.7,
+          -2.6
+        ],
+        [
+          -2.6,
+          -2.5,
+          -3.3,
+          -3.2
+        ],
+        [
+          -3.3,
+          -3.1,
+          -3.3,
+          -3.3
+        ],
+        [
+          -3.4,
+          -2.4,
+          -3.5,
+          -2.4
+        ],
+        [
+          -2.3,
+          -2.3,
+          -2.7,
+          -2.6
+        ],
+        [
+          -2.5,
+          -2.5,
+          -2.6,
+          -2.6
+        ],
+        [
+          -2.6,
+          -2.0,
+          -3.3,
+          -2.8
+        ],
+        [
+          -2.8,
+          -2.5,
+          -3.5,
+          -2.5
+        ]
+      ]
+    },
+    {
+      "fecha": "2015-02-06",
+      "sesion": "Londres",
+      "t_utc": "2015-02-06T08:00:00+00:00",
+      "t_colombia": "2015-02-06T03:00:00-05:00",
+      "faltantes": 0,
+      "estado": "medido",
+      "resultado": {
+        "t_utc": "2015-02-06T08:00:00+00:00",
+        "puntos": 28.05999872427,
+        "puntos_globales": 0.0,
+        "U_max": 3.900472369568395,
+        "mejor_ventana": [
+          5,
+          15
+        ],
+        "puntos_locales_mediana": 15.819162741490087,
+        "puntos_con_M_inf": 26.52498753822539,
+        "puntos_con_M_sup": 25.827965202935314,
+        "evolucion": "sin desplazamiento inicial claro",
+        "marcas": [
+          "saldo pequeño respecto al rango",
+          "cierres que ocultan oscilaciones"
+        ],
+        "giros": {
+          "1": [
+            [
+              3,
+              4
+            ],
+            [
+              4,
+              5
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              8,
+              9
+            ],
+            [
+              11,
+              13
+            ],
+            [
+              16,
+              18
+            ],
+            [
+              22,
+              24
+            ],
+            [
+              25,
+              26
+            ]
+          ],
+          "2": [
+            [
+              3,
+              4
+            ],
+            [
+              16,
+              18
+            ]
+          ],
+          "4": [
+            [
+              3,
+              7
+            ],
+            [
+              16,
+              27
+            ]
+          ]
+        },
+        "ventanas": [
+          {
+            "inicio": 0,
+            "fin": 30,
+            "n": 30,
+            "D": 2.7,
+            "rango": 16.3,
+            "rango_cierres": 13.7,
+            "extremo_desde_origen": 7.5,
+            "recorrido_cierres": 43.9,
+            "recorrido_minimo": 126.7,
+            "variacion": 11.465164630305141,
+            "E_c": 0.06150341685649203,
+            "E": 0.021310181531176007,
+            "tau_abs": 0.33978494623655914,
+            "pendiente_abs": 0.2545454545454545,
+            "velocidad": 0.09,
+            "alternancia": 0.6071428571428571,
+            "inmoviles": 0.03333333333333333,
+            "concentracion": 0.1571753986332574,
+            "giros_relativos": 2,
+            "excursion_alta": 7.5,
+            "excursion_baja": 6.2,
+            "M": 13.7,
+            "M_inf": 16.3,
+            "M_sup": 16.3,
+            "B": 0.16463414634146342,
+            "T": 0.0,
+            "n_ef": 1.0,
+            "pico": 6.2,
+            "minuto_pico": 3,
+            "permanencia": 0.07407407407407407,
+            "retencion": 0.43548387096774194,
+            "duracion_max": 27,
+            "minutos_en_retroceso": 28,
+            "sin_recuperar": true,
+            "intervalo_20_80": 0,
+            "Q": 0.0,
+            "U": 0.0,
+            "U_con_M_inf": 0.0,
+            "U_con_M_sup": 0.0,
+            "puntos": 0.0
+          },
+          {
+            "inicio": 0,
+            "fin": 10,
+            "n": 10,
+            "D": 1.1,
+            "rango": 10.0,
+            "rango_cierres": 6.9,
+            "extremo_desde_origen": 6.2,
+            "recorrido_cierres": 18.1,
+            "recorrido_minimo": 49.1,
+            "variacion": 8.273451516749223,
+            "E_c": 0.06077348066298342,
+            "E": 0.02240325865580448,
+            "tau_abs": 0.03636363636363636,
+            "pendiente_abs": 0.05,
+            "velocidad": 0.11,
+            "alternancia": 0.75,
+            "inmoviles": 0.1,
+            "concentracion": 0.3812154696132597,
+            "giros_relativos": 1,
+            "excursion_alta": 0.7,
+            "excursion_baja": 6.2,
+            "M": 5.8,
+            "M_inf": 8.5,
+            "M_sup": 8.5,
+            "B": 0.15942028985507245,
+            "T": 0.0,
+            "n_ef": 1.0,
+            "pico": 6.2,
+            "minuto_pico": 3,
+            "permanencia": 0.2857142857142857,
+            "retencion": 0.1774193548387097,
+            "duracion_max": 7,
+            "minutos_en_retroceso": 8,
+            "sin_recuperar": true,
+            "intervalo_20_80": 0,
+            "Q": 0.0,
+            "U": 0.0,
+            "U_con_M_inf": 0.0,
+            "U_con_M_sup": 0.0,
+            "puntos": 0.0
+          },
+          {
+            "inicio": 5,
+            "fin": 15,
+            "n": 10,
+            "D": 9.8,
+            "rango": 11.4,
+            "rango_cierres": 10.1,
+            "extremo_desde_origen": 10.1,
+            "recorrido_cierres": 13.6,
+            "recorrido_minimo": 44.6,
+            "variacion": 5.817215828899594,
+            "E_c": 0.7205882352941176,
+            "E": 0.21973094170403587,
+            "tau_abs": 0.6545454545454545,
+            "pendiente_abs": 0.8222222222222222,
+            "velocidad": 0.98,
+            "alternancia": 0.5555555555555556,
+            "inmoviles": 0.0,
+            "concentracion": 0.3382352941176471,
+            "giros_relativos": 0,
+            "excursion_alta": 10.1,
+            "excursion_baja": 0.0,
+            "M": 1.3,
+            "M_inf": 4.2,
+            "M_sup": 5.8,
+            "B": 0.8828828828828829,
+            "T": 0.3249967936385789,
+            "n_ef": 3.9249711427472103,
+            "pico": 10.1,
+            "minuto_pico": 9,
+            "permanencia": 1.0,
+            "retencion": 0.9702970297029703,
+            "duracion_max": 4,
+            "minutos_en_retroceso": 5,
+            "sin_recuperar": true,
+            "intervalo_20_80": 7,
+            "Q": 0.3980073846498362,
+            "U": 3.900472369568395,
+            "U_con_M_inf": 3.610069144530601,
+            "U_con_M_sup": 3.482170237556627,
+            "puntos": 28.05999872427
+          },
+          {
+            "inicio": 10,
+            "fin": 20,
+            "n": 10,
+            "D": 6.8,
+            "rango": 11.1,
+            "rango_cierres": 9.2,
+            "extremo_desde_origen": 8.6,
+            "recorrido_cierres": 13.4,
+            "recorrido_minimo": 40.4,
+            "variacion": 5.932958789676531,
+            "E_c": 0.5074626865671642,
+            "E": 0.16831683168316833,
+            "tau_abs": 0.6181818181818182,
+            "pendiente_abs": 0.8,
+            "velocidad": 0.68,
+            "alternancia": 0.6666666666666666,
+            "inmoviles": 0.0,
+            "concentracion": 0.34328358208955223,
+            "giros_relativos": 0,
+            "excursion_alta": 8.6,
+            "excursion_baja": 0.6,
+            "M": 2.2,
+            "M_inf": 4.0,
+            "M_sup": 5.8,
+            "B": 0.7555555555555555,
+            "T": 0.16595489623136286,
+            "n_ef": 2.4935940660822657,
+            "pico": 8.6,
+            "minuto_pico": 6,
+            "permanencia": 1.0,
+            "retencion": 0.7906976744186046,
+            "duracion_max": 4,
+            "minutos_en_retroceso": 6,
+            "sin_recuperar": true,
+            "intervalo_20_80": 3,
+            "Q": 0.276351190810788,
+            "U": 1.8791880975133584,
+            "U_con_M_inf": 1.768383704804466,
+            "U_con_M_sup": 1.6798128834785846,
+            "puntos": 15.819162741490087
+          },
+          {
+            "inicio": 15,
+            "fin": 25,
+            "n": 10,
+            "D": 2.0,
+            "rango": 5.0,
+            "rango_cierres": 2.8,
+            "extremo_desde_origen": 2.8,
+            "recorrido_cierres": 8.6,
+            "recorrido_minimo": 37.0,
+            "variacion": 3.5805027579936315,
+            "E_c": 0.23255813953488372,
+            "E": 0.05405405405405406,
+            "tau_abs": 0.07272727272727272,
+            "pendiente_abs": 0.06,
+            "velocidad": 0.2,
+            "alternancia": 0.4444444444444444,
+            "inmoviles": 0.0,
+            "concentracion": 0.32558139534883723,
+            "giros_relativos": 2,
+            "excursion_alta": 2.8,
+            "excursion_baja": 0.0,
+            "M": 2.7,
+            "M_inf": 4.1,
+            "M_sup": 4.1,
+            "B": 0.425531914893617,
+            "T": 0.0,
+            "n_ef": 1.0,
+            "pico": 2.8,
+            "minuto_pico": 1,
+            "permanencia": 0.3333333333333333,
+            "retencion": 0.7142857142857143,
+            "duracion_max": 9,
+            "minutos_en_retroceso": 9,
+            "sin_recuperar": true,
+            "intervalo_20_80": 0,
+            "Q": 0.0,
+            "U": 0.0,
+            "U_con_M_inf": 0.0,
+            "U_con_M_sup": 0.0,
+            "puntos": 0.0
+          },
+          {
+            "inicio": 20,
+            "fin": 30,
+            "n": 10,
+            "D": 8.4,
+            "rango": 12.1,
+            "rango_cierres": 9.4,
+            "extremo_desde_origen": 8.4,
+            "recorrido_cierres": 12.4,
+            "recorrido_minimo": 37.2,
+            "variacion": 5.272570530585627,
+            "E_c": 0.6774193548387096,
+            "E": 0.22580645161290322,
+            "tau_abs": 0.5454545454545454,
+            "pendiente_abs": 0.7,
+            "velocidad": 0.84,
+            "alternancia": 0.4444444444444444,
+            "inmoviles": 0.0,
+            "concentracion": 0.25806451612903225,
+            "giros_relativos": 0,
+            "excursion_alta": 1.0,
+            "excursion_baja": 8.4,
+            "M": 1.9,
+            "M_inf": 5.0,
+            "M_sup": 5.0,
+            "B": 0.8155339805825242,
+            "T": 0.3323278029160382,
+            "n_ef": 3.990950226244344,
+            "pico": 8.4,
+            "minuto_pico": 10,
+            "permanencia": null,
+            "retencion": 1.0,
+            "duracion_max": 3,
+            "minutos_en_retroceso": 4,
+            "sin_recuperar": false,
+            "intervalo_20_80": 4,
+            "Q": 0.3940775501450976,
+            "U": 3.31025142121882,
+            "U_con_M_inf": 3.0322973715819743,
+            "U_con_M_sup": 3.0322973715819743,
+            "puntos": 24.869939090269266
+          }
+        ]
+      },
+      "ohlc_relativo_pips": [
+        [
+          0.0,
+          2.4,
+          -0.4,
+          0.0
+        ],
+        [
+          0.1,
+          1.1,
+          -0.2,
+          0.7
+        ],
+        [
+          0.7,
+          0.7,
+          -7.6,
+          -6.2
+        ],
+        [
+          -6.3,
+          -2.9,
+          -7.0,
+          -3.4
+        ],
+        [
+          -3.2,
+          -3.0,
+          -6.3,
+          -5.1
+        ],
+        [
+          -5.1,
+          -0.7,
+          -5.3,
+          -2.7
+        ],
+        [
+          -2.7,
+          0.9,
+          -2.7,
+          -1.3
+        ],
+        [
+          -1.3,
+          0.1,
+          -1.7,
+          -0.4
+        ],
+        [
+          -0.4,
+          0.2,
+          -1.5,
+          -1.4
+        ],
+        [
+          -1.4,
+          -0.4,
+          -2.4,
+          -1.1
+        ],
+        [
+          -1.3,
+          -0.3,
+          -1.9,
+          -1.7
+        ],
+        [
+          -1.8,
+          -1.0,
+          -3.3,
+          -1.1
+        ],
+        [
+          -1.0,
+          4.7,
+          -1.1,
+          3.5
+        ],
+        [
+          3.4,
+          6.1,
+          3.4,
+          5.0
+        ],
+        [
+          4.9,
+          5.5,
+          2.9,
+          4.7
+        ],
+        [
+          4.8,
+          7.5,
+          3.7,
+          7.5
+        ],
+        [
+          7.5,
+          7.8,
+          5.6,
+          6.8
+        ],
+        [
+          6.6,
+          6.7,
+          5.3,
+          5.3
+        ],
+        [
+          5.3,
+          6.0,
+          3.8,
+          5.9
+        ],
+        [
+          5.9,
+          7.1,
+          5.5,
+          5.7
+        ],
+        [
+          5.8,
+          7.5,
+          3.7,
+          5.5
+        ],
+        [
+          5.5,
+          5.6,
+          4.5,
+          4.8
+        ],
+        [
+          4.8,
+          6.9,
+          4.5,
+          5.7
+        ],
+        [
+          5.7,
+          7.2,
+          5.7,
+          6.2
+        ],
+        [
+          6.3,
+          8.7,
+          6.3,
+          6.7
+        ],
+        [
+          6.7,
+          6.7,
+          3.5,
+          3.6
+        ],
+        [
+          3.6,
+          3.7,
+          1.9,
+          2.7
+        ],
+        [
+          2.7,
+          4.0,
+          2.5,
+          2.8
+        ],
+        [
+          2.8,
+          2.8,
+          -0.4,
+          -0.4
+        ],
+        [
+          -0.4,
+          0.4,
+          -3.4,
+          -2.7
+        ]
+      ]
+    },
+    {
+      "fecha": "2015-02-06",
+      "sesion": "Nueva York",
+      "t_utc": "2015-02-06T13:00:00+00:00",
+      "t_colombia": "2015-02-06T08:00:00-05:00",
+      "faltantes": 0,
+      "estado": "medido",
+      "resultado": {
+        "t_utc": "2015-02-06T13:00:00+00:00",
+        "puntos": 17.83327534716327,
+        "puntos_globales": 12.181753554498359,
+        "U_max": 2.170376806731774,
+        "mejor_ventana": [
+          5,
+          15
+        ],
+        "puntos_locales_mediana": 9.022442922307416,
+        "puntos_con_M_inf": 16.23621919868871,
+        "puntos_con_M_sup": 16.20529842976389,
+        "evolucion": "continuación neta",
+        "marcas": [
+          "cierres que ocultan oscilaciones"
+        ],
+        "giros": {
+          "1": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              6,
+              7
+            ],
+            [
+              7,
+              8
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              13,
+              14
+            ],
+            [
+              17,
+              18
+            ],
+            [
+              19,
+              20
+            ],
+            [
+              20,
+              21
+            ],
+            [
+              23,
+              24
+            ],
+            [
+              24,
+              25
+            ],
+            [
+              28,
+              29
+            ]
+          ],
+          "2": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              6
+            ],
+            [
+              9,
+              10
+            ],
+            [
+              12,
+              13
+            ],
+            [
+              13,
+              14
+            ],
+            [
+              17,
+              18
+            ],
+            [
+              23,
+              24
+            ],
+            [
+              24,
+              26
+            ],
+            [
+              28,
+              30
+            ]
+          ],
+          "4": [
+            [
+              17,
+              19
+            ],
+            [
+              23,
+              24
+            ],
+            [
+              24,
+              27
+            ],
+            [
+              28,
+              30
+            ]
+          ]
+        },
+        "ventanas": [
+          {
+            "inicio": 0,
+            "fin": 30,
+            "n": 30,
+            "D": 10.9,
+            "rango": 24.2,
+            "rango_cierres": 23.1,
+            "extremo_desde_origen": 14.6,
+            "recorrido_cierres": 86.5,
+            "recorrido_minimo": 188.7,
+            "variacion": 24.24768030142265,
+            "E_c": 0.1260115606936416,
+            "E": 0.057763645998940114,
+            "tau_abs": 0.25161290322580643,
+            "pendiente_abs": 0.1826086956521739,
+            "velocidad": 0.36333333333333334,
+            "alternancia": 0.5172413793103449,
+            "inmoviles": 0.0,
+            "concentracion": 0.21040462427745665,
+            "giros_relativos": 2,
+            "excursion_alta": 8.5,
+            "excursion_baja": 14.6,
+            "M": 23.1,
+            "M_inf": 24.2,
+            "M_sup": 24.2,
+            "B": 0.3205882352941177,
+            "T": 0.1112995664008535,
+            "n_ef": 4.227687425624752,
+            "pico": 14.6,
+            "minuto_pico": 17,
+            "permanencia": 0.38461538461538464,
+            "retencion": 0.7465753424657534,
+            "duracion_max": 13,
+            "minutos_en_retroceso": 21,
+            "sin_recuperar": true,
+            "intervalo_20_80": 7,
+            "Q": 0.1272619432128595,
+            "U": 1.3871551810201685,
+            "U_con_M_inf": 1.372510414407915,
+            "U_con_M_sup": 1.372510414407915,
+            "puntos": 12.181753554498359
+          },
+          {
+            "inicio": 0,
+            "fin": 10,
+            "n": 10,
+            "D": 4.0,
+            "rango": 9.5,
+            "rango_cierres": 6.7,
+            "extremo_desde_origen": 4.0,
+            "recorrido_cierres": 17.8,
+            "recorrido_minimo": 47.8,
+            "variacion": 6.770524351924303,
+            "E_c": 0.2247191011235955,
+            "E": 0.08368200836820083,
+            "tau_abs": 0.2909090909090909,
+            "pendiente_abs": 0.22857142857142856,
+            "velocidad": 0.4,
+            "alternancia": 0.5555555555555556,
+            "inmoviles": 0.0,
+            "concentracion": 0.25842696629213485,
+            "giros_relativos": 3,
+            "excursion_alta": 2.7,
+            "excursion_baja": 4.0,
+            "M": 2.8,
+            "M_inf": 6.5,
+            "M_sup": 6.5,
+            "B": 0.5882352941176471,
+            "T": 0.2205638474295191,
+            "n_ef": 2.985074626865672,
+            "pico": 4.0,
+            "minuto_pico": 10,
+            "permanencia": null,
+            "retencion": 1.0,
+            "duracion_max": 5,
+            "minutos_en_retroceso": 6,
+            "sin_recuperar": false,
+            "intervalo_20_80": 7,
+            "Q": 0.2214313803731686,
+            "U": 0.8857255214926744,
+            "U_con_M_inf": 0.7663121238432711,
+            "U_con_M_sup": 0.7663121238432711,
+            "puntos": 8.136577757209716
+          },
+          {
+            "inicio": 5,
+            "fin": 15,
+            "n": 10,
+            "D": 8.1,
+            "rango": 11.5,
+            "rango_cierres": 10.4,
+            "extremo_desde_origen": 8.1,
+            "recorrido_cierres": 19.9,
+            "recorrido_minimo": 51.1,
+            "variacion": 7.966806135459805,
+            "E_c": 0.40703517587939697,
+            "E": 0.15851272015655576,
+            "tau_abs": 0.6,
+            "pendiente_abs": 0.54,
+            "velocidad": 0.81,
+            "alternancia": 0.5555555555555556,
+            "inmoviles": 0.0,
+            "concentracion": 0.23115577889447236,
+            "giros_relativos": 0,
+            "excursion_alta": 2.3,
+            "excursion_baja": 8.1,
+            "M": 2.3,
+            "M_inf": 6.5,
+            "M_sup": 6.6,
+            "B": 0.7788461538461539,
+            "T": 0.15582407746450222,
+            "n_ef": 2.40241669718052,
+            "pico": 8.1,
+            "minuto_pico": 10,
+            "permanencia": null,
+            "retencion": 1.0,
+            "duracion_max": 4,
+            "minutos_en_retroceso": 5,
+            "sin_recuperar": false,
+            "intervalo_20_80": 5,
+            "Q": 0.267947753917503,
+            "U": 2.170376806731774,
+            "U_con_M_inf": 1.9383340918196157,
+            "U_con_M_sup": 1.933928771878342,
+            "puntos": 17.83327534716327
+          },
+          {
+            "inicio": 10,
+            "fin": 20,
+            "n": 10,
+            "D": 6.5,
+            "rango": 13.7,
+            "rango_cierres": 12.5,
+            "extremo_desde_origen": 10.6,
+            "recorrido_cierres": 22.3,
+            "recorrido_minimo": 51.9,
+            "variacion": 8.913472948295743,
+            "E_c": 0.2914798206278027,
+            "E": 0.1252408477842004,
+            "tau_abs": 0.6363636363636364,
+            "pendiente_abs": 0.8833333333333334,
+            "velocidad": 0.65,
+            "alternancia": 0.6666666666666666,
+            "inmoviles": 0.0,
+            "concentracion": 0.23766816143497757,
+            "giros_relativos": 1,
+            "excursion_alta": 1.9,
+            "excursion_baja": 10.6,
+            "M": 5.2,
+            "M_inf": 6.9,
+            "M_sup": 6.9,
+            "B": 0.5555555555555556,
+            "T": 0.16595157074517924,
+            "n_ef": 2.4935641367066133,
+            "pico": 10.6,
+            "minuto_pico": 7,
+            "permanencia": 1.0,
+            "retencion": 0.6132075471698113,
+            "duracion_max": 3,
+            "minutos_en_retroceso": 5,
+            "sin_recuperar": true,
+            "intervalo_20_80": 2,
+            "Q": 0.22602247194064487,
+            "U": 1.4691460676141916,
+            "U_con_M_inf": 1.4041882398211574,
+            "U_con_M_sup": 1.4041882398211574,
+            "puntos": 12.80955058862375
+          },
+          {
+            "inicio": 15,
+            "fin": 25,
+            "n": 10,
+            "D": 5.4,
+            "rango": 14.4,
+            "rango_cierres": 13.1,
+            "extremo_desde_origen": 8.3,
+            "recorrido_cierres": 26.2,
+            "recorrido_minimo": 58.4,
+            "variacion": 9.673675619949224,
+            "E_c": 0.20610687022900764,
+            "E": 0.09246575342465753,
+            "tau_abs": 0.5818181818181818,
+            "pendiente_abs": 1.1,
+            "velocidad": 0.54,
+            "alternancia": 0.6666666666666666,
+            "inmoviles": 0.0,
+            "concentracion": 0.20229007633587787,
+            "giros_relativos": 2,
+            "excursion_alta": 8.3,
+            "excursion_baja": 4.8,
+            "M": 5.3,
+            "M_inf": 7.5,
+            "M_sup": 7.5,
+            "B": 0.5046728971962616,
+            "T": 0.13273866411808433,
+            "n_ef": 2.194647977062759,
+            "pico": 8.3,
+            "minuto_pico": 8,
+            "permanencia": 1.0,
+            "retencion": 0.6506024096385542,
+            "duracion_max": 4,
+            "minutos_en_retroceso": 6,
+            "sin_recuperar": true,
+            "intervalo_20_80": 1,
+            "Q": 0.18365219039278233,
+            "U": 0.9917218281210246,
+            "U_con_M_inf": 0.9317968288520585,
+            "U_con_M_sup": 0.9317968288520585,
+            "puntos": 9.022442922307416
+          },
+          {
+            "inicio": 20,
+            "fin": 30,
+            "n": 10,
+            "D": 0.4,
+            "rango": 21.5,
+            "rango_cierres": 19.4,
+            "extremo_desde_origen": 19.0,
+            "recorrido_cierres": 46.4,
+            "recorrido_minimo": 89.0,
+            "variacion": 21.50953277037881,
+            "E_c": 0.008620689655172414,
+            "E": 0.0044943820224719105,
+            "tau_abs": 0.45454545454545453,
+            "pendiente_abs": 1.4,
+            "velocidad": 0.04,
+            "alternancia": 0.3333333333333333,
+            "inmoviles": 0.0,
+            "concentracion": 0.3922413793103448,
+            "giros_relativos": 1,
+            "excursion_alta": 19.0,
+            "excursion_baja": 0.4,
+            "M": 19.0,
+            "M_inf": 21.4,
+            "M_sup": 21.5,
+            "B": 0.020618556701030927,
+            "T": 0.0,
+            "n_ef": 1.0,
+            "pico": 0.4,
+            "minuto_pico": 10,
+            "permanencia": null,
+            "retencion": 1.0,
+            "duracion_max": 9,
+            "minutos_en_retroceso": 9,
+            "sin_recuperar": false,
+            "intervalo_20_80": 0,
+            "Q": 0.0,
+            "U": 0.0,
+            "U_con_M_inf": 0.0,
+            "U_con_M_sup": 0.0,
+            "puntos": 0.0
+          }
+        ]
+      },
+      "ohlc_relativo_pips": [
+        [
+          0.0,
+          3.8,
+          -0.6,
+          2.7
+        ],
+        [
+          2.6,
+          2.6,
+          -0.2,
+          -0.2
+        ],
+        [
+          -0.1,
+          0.6,
+          -1.4,
+          -1.4
+        ],
+        [
+          -1.4,
+          -0.4,
+          -2.4,
+          -2.2
+        ],
+        [
+          -2.3,
+          -0.2,
+          -2.4,
+          -1.7
+        ],
+        [
+          -1.7,
+          0.1,
+          -2.8,
+          -0.2
+        ],
+        [
+          -0.2,
+          0.7,
+          -5.7,
+          -1.6
+        ],
+        [
+          -1.6,
+          0.0,
+          -3.2,
+          -0.4
+        ],
+        [
+          -0.5,
+          0.8,
+          -0.5,
+          0.6
+        ],
+        [
+          0.5,
+          0.5,
+          -4.9,
+          -4.0
+        ],
+        [
+          -4.0,
+          -4.0,
+          -5.2,
+          -4.2
+        ],
+        [
+          -4.3,
+          -3.0,
+          -5.6,
+          -4.3
+        ],
+        [
+          -4.3,
+          -1.7,
+          -4.3,
+          -2.1
+        ],
+        [
+          -2.1,
+          -2.1,
+          -5.2,
+          -5.2
+        ],
+        [
+          -4.9,
+          -4.1,
+          -10.7,
+          -9.8
+        ],
+        [
+          -8.9,
+          -7.9,
+          -12.5,
+          -9.3
+        ],
+        [
+          -9.2,
+          -8.9,
+          -15.0,
+          -14.6
+        ],
+        [
+          -14.3,
+          -11.9,
+          -15.4,
+          -12.6
+        ],
+        [
+          -12.7,
+          -9.1,
+          -12.7,
+          -9.4
+        ],
+        [
+          -9.4,
+          -8.5,
+          -10.8,
+          -10.5
+        ],
+        [
+          -10.4,
+          -8.8,
+          -12.6,
+          -9.3
+        ],
+        [
+          -9.4,
+          -4.8,
+          -9.4,
+          -4.8
+        ],
+        [
+          -5.1,
+          -1.5,
+          -5.6,
+          -1.5
+        ],
+        [
+          -1.5,
+          -1.5,
+          -5.5,
+          -5.5
+        ],
+        [
+          -5.5,
+          -1.0,
+          -5.8,
+          -4.4
+        ],
+        [
+          -4.3,
+          -2.6,
+          -4.7,
+          -2.7
+        ],
+        [
+          -2.6,
+          1.5,
+          -2.7,
+          0.2
+        ],
+        [
+          0.0,
+          8.5,
+          -1.6,
+          8.5
+        ],
+        [
+          8.5,
+          8.5,
+          0.3,
+          7.3
+        ],
+        [
+          7.3,
+          8.8,
+          -12.7,
+          -10.9
+        ]
+      ]
+    }
+  ]
+}

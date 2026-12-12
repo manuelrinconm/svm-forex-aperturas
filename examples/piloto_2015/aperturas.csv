@@ -1,0 +1,7 @@
+fecha,sesion,t_utc,t_colombia,faltantes,estado,presencia_puntos,global_puntos,rango_pips,avance_pips,mejor_tramo,evolucion,marcas
+2015-02-05,Tokio,2015-02-05T00:00:00+00:00,2015-02-04T19:00:00-05:00,30,no_observable,,,,,,,
+2015-02-05,Londres,2015-02-05T08:00:00+00:00,2015-02-05T03:00:00-05:00,0,medido,32.48,32.48,21.6,16.7,0-30,continuación neta,cierres que ocultan oscilaciones
+2015-02-05,Nueva York,2015-02-05T13:00:00+00:00,2015-02-05T08:00:00-05:00,0,medido,26.33,8.32,30.9,8.5,20-30,reversión con cruce del origen,"vaivén frecuente, cierres que ocultan oscilaciones"
+2015-02-06,Tokio,2015-02-06T00:00:00+00:00,2015-02-05T19:00:00-05:00,0,medido,4.11,4.11,4.8,2.5,0-30,continuación neta,vaivén frecuente
+2015-02-06,Londres,2015-02-06T08:00:00+00:00,2015-02-06T03:00:00-05:00,0,medido,28.06,0.0,16.3,2.7,5-15,sin desplazamiento inicial claro,"saldo pequeño respecto al rango, cierres que ocultan oscilaciones"
+2015-02-06,Nueva York,2015-02-06T13:00:00+00:00,2015-02-06T08:00:00-05:00,0,medido,17.83,12.18,24.2,10.9,5-15,continuación neta,cierres que ocultan oscilaciones

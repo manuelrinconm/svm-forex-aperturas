@@ -1,1 +1,54 @@
-# svm-forex-aperturas
+# SVM Forex Aperturas
+
+Fase 1 — medición retrospectiva del potencial observable de aperturas del EUR/USD con OHLC M1.
+
+**No es una estrategia de ejecución ni un bot.** No calcula ganancias, no genera órdenes, no predice dirección y no emplea volumen. La puntuación 0–100 es un índice descriptivo del recorrido, no una probabilidad.
+
+## Objetivo
+
+Calificar cada evento de Tokio (09:00 local), Londres (08:00 local) y Nueva York (08:00 local) mediante los 30 minutos posteriores. El índice mide magnitud, eficiencia, retrocesos y continuidad del avance. Se conservan la puntuación global y la mejor puntuación entre el intervalo global y cinco intervalos de 10 minutos, con signo independiente.
+
+## Estructura
+
+- `potencial_eurusd.py`: algoritmo de la investigación, conservado sin cambios.
+- `analizar_aperturas.py`: lector de OHLC, auditoría de cobertura, ejecución por fecha/sesión, CSV, JSON e informe HTML.
+- `tests/test_aperturas.py`: 14 pruebas unitarias reproducibles.
+- `docs/`: los dos documentos de investigación que sustentan la propuesta.
+- `examples/piloto_2015/`: resultado descriptivo de un piloto con cinco eventos completos; no incluye el CSV histórico original.
+
+## Ejecutar
+
+Python 3.10 o superior y base IANA de zonas horarias disponible (en Ubuntu, tzdata del sistema). Sin otras dependencias.
+
+```bash
+python -m unittest discover -s tests -v
+python potencial_eurusd.py
+```
+
+Para el archivo BID de dos días del piloto, con cabecera Time (EET), OHLC y comas decimales no entrecomilladas:
+
+```bash
+python analizar_aperturas.py \
+  --csv 'data/EURUSD_1 Min_Bid_2015.02.05_2015.02.07.csv' \
+  --formato eet-coma --zona Europe/Helsinki --sello inicio --lado bid \
+  --inicio 2015-02-05 --fin 2015-02-06 --salida outputs/piloto
+```
+
+Para un CSV normalizado con encabezado timestamp,open,high,low,close y decimales con punto: `--formato iso-ohlc`. Es obligatorio declarar la zona de los sellos sin offset, el lado y si el sello es inicio o cierre de barra. Los argumentos de fecha son inclusivos y representan fechas locales de cada evento. No mezclar proveedores ni lado de cotización.
+
+## Resultados de la prueba inicial
+
+| Fecha de sesión | Plaza | Presencia | Global | Rango pips | Mejor tramo |
+|---|---|---:|---:|---:|---|
+| 2015-02-05 | Tokio | no observable | — | — | — |
+| 2015-02-05 | Londres | 32,48 | 32,48 | 21,6 | 0–30 |
+| 2015-02-05 | Nueva York | 26,33 | 8,32 | 30,9 | 20–30 |
+| 2015-02-06 | Tokio | 4,11 | 4,11 | 4,8 | 0–30 |
+| 2015-02-06 | Londres | 28,06 | 0,00 | 16,3 | 5–15 |
+| 2015-02-06 | Nueva York | 17,83 | 12,18 | 24,2 | 5–15 |
+
+14/14 pruebas unitarias aprobadas. Se leyeron 2600 minutos únicos de un único CSV BID, con una apertura no observable íntegramente fuera de cobertura. No se clasificaron oportunidades "altas" o "bajas": hacen falta las 60 fechas completas anteriores previstas para los percentiles móviles. El piloto toma EET en febrero de 2015 como UTC+2 y la hora como inicio de vela; verificar la semántica de la exportación antes de generalizar.
+
+## Límites y siguiente fase
+
+La prueba técnica demuestra que el programa puede medir trayectorias reales, no que el índice capte oportunidades rentables. Validar visualmente contra un conjunto más amplio, sin ajustar pesos mirando el periodo reservado. Luego calcular referencias móviles, validar la definición y solo posteriormente construir el modelo previo. Comprobar disponibilidad de sesiones y documentación del proveedor. No se realizó backtest, no se usaron órdenes ni se entrenó un modelo. Datos de origen excluidos del repositorio; conservarlos localmente en data/.

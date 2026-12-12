@@ -1,0 +1,19 @@
+test_ascendente_y_descendente (test_aperturas.ScoreTests.test_ascendente_y_descendente) ... ok
+test_csv_coma (test_aperturas.ScoreTests.test_csv_coma) ... ok
+test_evento_no_observable (test_aperturas.ScoreTests.test_evento_no_observable) ... ok
+test_evento_real_formato_artificial (test_aperturas.ScoreTests.test_evento_real_formato_artificial) ... ok
+test_horarios_invierno_verano (test_aperturas.ScoreTests.test_horarios_invierno_verano) ... ok
+test_hueco (test_aperturas.ScoreTests.test_hueco) ... ok
+test_invariantes (test_aperturas.ScoreTests.test_invariantes) ... ok
+test_mechas (test_aperturas.ScoreTests.test_mechas) ... ok
+test_ohlc_invalido (test_aperturas.ScoreTests.test_ohlc_invalido) ... ok
+test_retrocesos (test_aperturas.ScoreTests.test_retrocesos) ... ok
+test_reversion (test_aperturas.ScoreTests.test_reversion) ... ok
+test_ruido (test_aperturas.ScoreTests.test_ruido) ... ok
+test_salto (test_aperturas.ScoreTests.test_salto) ... ok
+test_tardio (test_aperturas.ScoreTests.test_tardio) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.070s
+
+OK
