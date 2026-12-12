@@ -64,3 +64,11 @@ python resumir_anual.py --detalle outputs/2016/detalle.json --salida outputs/201
 Outputs: `aperturas_clasificadas.csv`, `resumen_anual.json` y `seleccion_visual.html`. Se mantienen todos los eventos en el detalle original e informe completo; la selección visual incluye únicamente casos extremos para inspección. Se calcula el percentil común frente a las últimas 60 fechas **completas y estrictamente anteriores** (180 eventos), así como el percentil dentro de cada plaza (60 eventos). La primera clase positiva requiere U_max > 0 y percentil común ≥75. Los eventos sin suficientes antecedentes o no observables quedan sin clase; no se confunden con la clase cero. No se utilizan las otras sesiones del mismo día para construir la referencia.
 
 Para 2016 se empieza sin datos de 2015 y se respeta el calentamiento. La etiqueta es relativa al comportamiento histórico y no acredita una ganancia o señal de entrada. La interpretación de EET con `Europe/Helsinki` asume cambios estacionales EET/EEST: confirmar la convención real del proveedor y si el sello indica inicio de vela, especialmente antes de interpretar meses de verano.
+
+### Revisión visual ciega de la frontera P75
+
+```bash
+python revisar_frontera.py --detalle outputs/2016/detalle.json --salida outputs/2016
+```
+
+Selecciona por cada sesión tres eventos a cada lado del percentil común 75, ordenados por proximidad al umbral sin repetir casos. Produce hasta 18 gráficos con escala común, sin fecha, sesión, clase, puntuación ni tramo seleccionado en `frontera_ciega.html`. Completa las valoraciones visuales y exporta el CSV de respuestas antes de abrir `frontera_resultados.html`. `frontera_casos.json` documenta las etiquetas y la cobertura de la selección. Esta es una prueba cualitativa de frontera, no una estimación representativa de rendimiento ni una prueba de rentabilidad.

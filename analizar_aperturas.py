@@ -108,9 +108,11 @@ def resumen(row):
                       evolucion=r["evolucion"],marcas=", ".join(r["marcas"]))
     return result
 
-def grafico(row):
+def grafico(row, resaltar=True, limites=None):
     bars=row["ohlc_relativo_pips"]
     lo=min(0,*[b[2] for b in bars]); hi=max(0,*[b[1] for b in bars])
+    if limites is not None:
+        lo,hi=limites
     margin=max((hi-lo)*.08,.3); lo-=margin; hi+=margin
     def y(p): return 18+155*(hi-p)/(hi-lo)
     def x(i): return 43+i*13
@@ -118,7 +120,7 @@ def grafico(row):
     for level in [lo, (lo+hi)/2, hi,0]:
         yp=y(level); svg.append(f'<path d="M38 {yp:.2f} H445" stroke="#ccd4dd" stroke-dasharray="3 4"/><text x="33" y="{yp+3:.2f}" text-anchor="end" font-size="9">{level:.1f}</text>')
     w=row["resultado"]["mejor_ventana"]
-    if w:
+    if w and resaltar:
         svg.append(f'<rect x="{x(w[0]) - 6.5}" y="10" width="{13*(w[1]-w[0])}" height="169" fill="#dcefe5" opacity=".6"/>')
     for i,(o,h,l,c) in enumerate(bars):
         col="#137f53" if c>=o else "#b83232"
