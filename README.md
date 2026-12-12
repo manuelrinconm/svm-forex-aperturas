@@ -52,3 +52,15 @@ Para un CSV normalizado con encabezado timestamp,open,high,low,close y decimales
 ## Límites y siguiente fase
 
 La prueba técnica demuestra que el programa puede medir trayectorias reales, no que el índice capte oportunidades rentables. Validar visualmente contra un conjunto más amplio, sin ajustar pesos mirando el periodo reservado. Luego calcular referencias móviles, validar la definición y solo posteriormente construir el modelo previo. Comprobar disponibilidad de sesiones y documentación del proveedor. No se realizó backtest, no se usaron órdenes ni se entrenó un modelo. Datos de origen excluidos del repositorio; conservarlos localmente en data/.
+
+## Análisis anual y clasificación relativa
+
+Después de generar `detalle.json`, ejecutar:
+
+```bash
+python resumir_anual.py --detalle outputs/2016/detalle.json --salida outputs/2016
+```
+
+Outputs: `aperturas_clasificadas.csv`, `resumen_anual.json` y `seleccion_visual.html`. Se mantienen todos los eventos en el detalle original e informe completo; la selección visual incluye únicamente casos extremos para inspección. Se calcula el percentil común frente a las últimas 60 fechas **completas y estrictamente anteriores** (180 eventos), así como el percentil dentro de cada plaza (60 eventos). La primera clase positiva requiere U_max > 0 y percentil común ≥75. Los eventos sin suficientes antecedentes o no observables quedan sin clase; no se confunden con la clase cero. No se utilizan las otras sesiones del mismo día para construir la referencia.
+
+Para 2016 se empieza sin datos de 2015 y se respeta el calentamiento. La etiqueta es relativa al comportamiento histórico y no acredita una ganancia o señal de entrada. La interpretación de EET con `Europe/Helsinki` asume cambios estacionales EET/EEST: confirmar la convención real del proveedor y si el sello indica inicio de vela, especialmente antes de interpretar meses de verano.
