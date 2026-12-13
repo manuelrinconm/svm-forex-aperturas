@@ -1,5 +1,7 @@
 # Revisión científica final de V2 / V2.1 — 13 diciembre 2026
 
+**Revisión concluida.** [Consultar las conclusiones y los próximos pasos](CONCLUSIONES.md) · [Abrir el dictamen científico completo en PDF](Dictamen_final_EURUSD_V2_1.pdf)
+
 ## Material de revisión
 Esta carpeta reúne evidencia estadística de las ejecuciones retrospectivas 2016–2024. No se modificaron los algoritmos al preparar el material.
 
