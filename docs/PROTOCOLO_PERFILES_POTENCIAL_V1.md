@@ -25,3 +25,6 @@ python -m unittest discover -s tests -p 'test_perfiles_sesion.py' -v
 python -m caracterizacion.perfiles_sesion --csv "$RUTA_BID" --auditoria outputs/caracterizacion/auditoria --salida outputs/caracterizacion/perfiles_v1
 ```
 La salida debe ser nueva; requiere espacio local para el prefijo temporal y arrays anuales comprimidos. No se publican archivos históricos ni derivados en GitHub.
+
+## Corrección v1.0.1
+El primer procesamiento local llegó a consolidación tras las siete pruebas y los nueve años, pero abortó por una desigualdad errónea en tabla_perfiles. Si m_cierres <= m_inf <= m_fino <= m_sup, para idénticos filtros d y k resulta F(m_sup) <= F(m_fino) <= F(m_inf) <= F(m_cierres). Las cotas son del perfil con retroceso intravela, no del perfil de cierres. Se corrige el invariante y se añade una prueba de regresión que incluye una vela con 0 pips de retroceso entre cierres, cota inferior de 1 pip y superior de 5 pips. No se modifica la medición ni los criterios. La ejecución abortada elimina el directorio temporal; repetir con el mismo destino si no existe. La nueva prueba y la ejecución íntegra quedan pendientes de verificación local.
