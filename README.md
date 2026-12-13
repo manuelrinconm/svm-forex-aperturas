@@ -104,3 +104,15 @@ Ocho características iniciales del anexo: F01 volatilidad 30 min, F03 anomalía
 ### Cuarentena de OHLC ambiguo en preapertura
 
 El CSV original usa comas tanto para separar columnas como para los decimales, sin comillas. Si una fila de preapertura tiene cero o varias interpretaciones OHLC válidas, el lector registra la incidencia (línea, minuto UTC, sesión, fecha de evento, número de interpretaciones) y excluye el minuto completo, sin interpolación ni elección arbitraria. Un evento cuya ventana quede incompleta no entra en la muestra común elegible. El archivo `incidencias_preapertura.csv` y el resumen permiten auditar la pérdida; la clasificación posterior existente permanece intacta. El lector descriptivo sigue deteniéndose si encuentra OHLC ambiguo.
+
+## Fase 2B: primera comparación predictiva cronológica
+
+El archivo `evaluar_preapertura.py` utiliza únicamente las filas elegibles y las ocho variables declaradas. Compara B0 (frecuencia histórica por sesión, suavizada), B1 (sesión, F01 y F03) y M (sesión y las ocho características). B1 y M son regresiones logísticas con penalización exacta de pérdida media (ridge/elastic net) mediante SciPy. La selección de lambda/alpha se hace en los tres años internos anteriores a cada año externo, con la regla de un error estándar; se reaprende imputación y escala dentro de cada ajuste. No se mezclan fechas ni se usa la etiqueta futura como predictor. Se retiran posibles solapamientos de ventanas inmediatas. 2016–2019 inicia el aprendizaje; se evalúa 2020–2024 de forma expansiva. 2025–2026 no se procesan.
+
+```bash
+uv run --no-project --python 3.12 --with-requirements requirements-ml.txt python evaluar_preapertura.py \
+  --dataset outputs/preapertura_2016_2024/dataset_preapertura.csv \
+  --salida outputs/modelos_2020_2024
+```
+
+Dependencias fijadas en `requirements-ml.txt`. Salidas: `predicciones_walkforward.csv` y `resumen_modelos.json`. Brier más bajo es mejor; AP más alta es mejor. Contraste primario B1−M en Brier, promedio equitativo de año y sesión, intervalo de incertidumbre mediante 5.000 réplicas emparejadas por fecha con bloques de longitud media 10, estratificadas por año. Un valor positivo favorece M; si el intervalo incluye cero, no se acredita una mejora. El conjunto real se procesa localmente; GitHub prueba con datos artificiales. No hay entradas, salidas ni órdenes y los resultados no miden rentabilidad.
