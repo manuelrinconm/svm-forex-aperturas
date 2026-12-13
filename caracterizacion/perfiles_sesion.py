@@ -112,6 +112,18 @@ def rejillas(dest):
     return archivos,rej
 
 
+def fracciones_retroceso(mask, m, mi, ms, b):
+    """Cotas de la trayectoria fina, no del perfil observado de cierres.
+    m <= mi <= m_fino <= ms implica F_ms <= F_fino <= F_mi <= F_m.
+    """
+    p = float(np.mean(mask & (m <= b)))
+    low = float(np.mean(mask & (ms <= b)))
+    high = float(np.mean(mask & (mi <= b)))
+    if not 0 <= low <= high <= p <= 1:
+        raise ValueError("Cotas incoherentes: F_ms <= F_mi <= F_cierres")
+    return p, low, high
+
+
 def tabla_perfiles(dest):
     archivos,rej=rejillas(dest)
     resumen={}
@@ -138,10 +150,7 @@ def tabla_perfiles(dest):
                             for b in R["m_ticks"]:
                                 for r in sorted(set([1.0]+R["k"])):
                                     mask=(d>=a)&nz&(k>=r)
-                                    p=float(np.mean(mask&(m<=b)))
-                                    low=float(np.mean(mask&(ms<=b)))
-                                    high=float(np.mean(mask&(mi<=b)))
-                                    if not low<=p<=high: raise ValueError("Cotas incoherentes")
+                                    p,low,high=fracciones_retroceso(mask,m,mi,ms,b)
                                     w.writerow(dict(base,a_pips=a/10,b_pips=b/10,r=r,fraccion=p,
                                         fraccion_cota_inf_ohlc=low,fraccion_cota_sup_ohlc=high))
                                     key=(periodo,str(sesion),h,a,b,r)
@@ -191,12 +200,13 @@ def ejecutar(path,auditoria,salida):
         pref.unlink()
         print("Calculando rejillas descriptivas y cotas...",flush=True)
         rej=tabla_perfiles(tmp)
-        manifest=dict(version="1.0",sha256_prefijo=meta["sha256_prefijo"],periodo="2016–2024",
+        manifest=dict(version="1.0.1",sha256_prefijo=meta["sha256_prefijo"],periodo="2016–2024",
             zona=meta["zona"],sello=meta["sello"],sesiones=len(hechas),horizontes=HORIZONTES,
             ventanas_por_h=cnt,total_ventanas=sum(cnt.values()),campos_npz=CAMPOS,
             unidad="décimas de pip; k=d²/k_den; índice de inicio implícito; -1 en m y cotas si d=0",
             rejilla_calibracion_2016_2019=rej,numpy=np.__version__,
             notas=["Rejilla exploratoria común: no es puntuación ni clasificación.",
+                   "Cotas intravela: F_ms <= F_mi <= F_cierres; no encierran F_cierres.",
                    "NPZ conserva cada inicio; ventanas y plazas solapadas no son independientes.",
                    "2025–2026 no leídos por el cálculo; prefijo aislado por bytes y SHA-256.",
                    "Reloj provisional según auditoría. Controles nulos y decisión de calidad pendientes."])
