@@ -1,0 +1,253 @@
+objeto,h,sesion,variante,n,igual,alta_base,alta_alt,alta_ambas
+apertura,5,Londres,40_60,1296,910,209,312,209
+apertura,5,Londres,cuartiles,1296,809,209,98,98
+apertura,5,Londres,movil,1296,1270,209,207,205
+apertura,5,Londres,sin_2016,1296,1158,209,228,209
+apertura,5,Londres,sin_2017,1296,1273,209,205,205
+apertura,5,Londres,sin_2018,1296,1195,209,248,209
+apertura,5,Londres,sin_2019,1296,1170,209,177,177
+apertura,5,Nueva York,40_60,1294,910,208,302,208
+apertura,5,Nueva York,cuartiles,1294,802,208,92,92
+apertura,5,Nueva York,movil,1294,1249,208,209,204
+apertura,5,Nueva York,sin_2016,1294,1190,208,221,208
+apertura,5,Nueva York,sin_2017,1294,1232,208,204,204
+apertura,5,Nueva York,sin_2018,1294,1251,208,208,206
+apertura,5,Nueva York,sin_2019,1294,1150,208,192,192
+apertura,5,Tokio,40_60,1297,902,152,274,152
+apertura,5,Tokio,cuartiles,1297,839,152,45,45
+apertura,5,Tokio,movil,1297,1253,152,152,148
+apertura,5,Tokio,sin_2016,1297,1269,152,145,141
+apertura,5,Tokio,sin_2017,1297,1269,152,144,140
+apertura,5,Tokio,sin_2018,1297,1252,152,162,152
+apertura,5,Tokio,sin_2019,1297,1223,152,167,149
+apertura,10,Londres,40_60,1296,912,302,402,302
+apertura,10,Londres,cuartiles,1296,874,302,196,196
+apertura,10,Londres,movil,1296,1241,302,298,297
+apertura,10,Londres,sin_2016,1296,1208,302,329,302
+apertura,10,Londres,sin_2017,1296,1227,302,312,302
+apertura,10,Londres,sin_2018,1296,1173,302,274,270
+apertura,10,Londres,sin_2019,1296,1204,302,285,285
+apertura,10,Nueva York,40_60,1294,916,331,424,331
+apertura,10,Nueva York,cuartiles,1294,846,331,210,210
+apertura,10,Nueva York,movil,1294,1252,331,318,318
+apertura,10,Nueva York,sin_2016,1294,1226,331,348,331
+apertura,10,Nueva York,sin_2017,1294,1252,331,318,318
+apertura,10,Nueva York,sin_2018,1294,1204,331,321,316
+apertura,10,Nueva York,sin_2019,1294,1213,331,323,317
+apertura,10,Tokio,40_60,1297,935,268,369,268
+apertura,10,Tokio,cuartiles,1297,832,268,174,174
+apertura,10,Tokio,movil,1297,1270,268,256,256
+apertura,10,Tokio,sin_2016,1297,1222,268,291,268
+apertura,10,Tokio,sin_2017,1297,1247,268,266,266
+apertura,10,Tokio,sin_2018,1297,1249,268,273,265
+apertura,10,Tokio,sin_2019,1297,1192,268,249,246
+apertura,15,Londres,40_60,1296,938,276,382,276
+apertura,15,Londres,cuartiles,1296,870,276,194,194
+apertura,15,Londres,movil,1296,1249,276,278,276
+apertura,15,Londres,sin_2016,1296,1207,276,290,276
+apertura,15,Londres,sin_2017,1296,1262,276,276,276
+apertura,15,Londres,sin_2018,1296,1195,276,272,263
+apertura,15,Londres,sin_2019,1296,1195,276,257,257
+apertura,15,Nueva York,40_60,1294,1000,355,445,355
+apertura,15,Nueva York,cuartiles,1294,863,355,244,244
+apertura,15,Nueva York,movil,1294,1221,355,332,332
+apertura,15,Nueva York,sin_2016,1294,1231,355,345,340
+apertura,15,Nueva York,sin_2017,1294,1218,355,373,355
+apertura,15,Nueva York,sin_2018,1294,1220,355,355,344
+apertura,15,Nueva York,sin_2019,1294,1189,355,343,334
+apertura,15,Tokio,40_60,1297,948,300,408,300
+apertura,15,Tokio,cuartiles,1297,879,300,197,197
+apertura,15,Tokio,movil,1297,1224,300,288,288
+apertura,15,Tokio,sin_2016,1297,1170,300,334,300
+apertura,15,Tokio,sin_2017,1297,1236,300,313,300
+apertura,15,Tokio,sin_2018,1297,1276,300,301,300
+apertura,15,Tokio,sin_2019,1297,1148,300,260,260
+apertura,30,Londres,40_60,1296,977,315,409,315
+apertura,30,Londres,cuartiles,1296,896,315,207,207
+apertura,30,Londres,movil,1296,1269,315,314,310
+apertura,30,Londres,sin_2016,1296,1169,315,346,315
+apertura,30,Londres,sin_2017,1296,1192,315,342,315
+apertura,30,Londres,sin_2018,1296,1230,315,305,303
+apertura,30,Londres,sin_2019,1296,1113,315,266,266
+apertura,30,Nueva York,40_60,1294,999,393,491,393
+apertura,30,Nueva York,cuartiles,1294,894,393,283,283
+apertura,30,Nueva York,movil,1294,1217,393,366,366
+apertura,30,Nueva York,sin_2016,1294,1227,393,416,393
+apertura,30,Nueva York,sin_2017,1294,1254,393,390,390
+apertura,30,Nueva York,sin_2018,1294,1259,393,406,393
+apertura,30,Nueva York,sin_2019,1294,1234,393,369,369
+apertura,30,Tokio,40_60,1297,1016,354,439,354
+apertura,30,Tokio,cuartiles,1297,869,354,218,218
+apertura,30,Tokio,movil,1297,1203,354,326,326
+apertura,30,Tokio,sin_2016,1297,1209,354,378,354
+apertura,30,Tokio,sin_2017,1297,1212,354,374,354
+apertura,30,Tokio,sin_2018,1297,1256,354,345,345
+apertura,30,Tokio,sin_2019,1297,1114,354,300,300
+apertura,60,Londres,40_60,1296,958,385,497,385
+apertura,60,Londres,cuartiles,1296,859,385,246,246
+apertura,60,Londres,movil,1296,1176,385,352,352
+apertura,60,Londres,sin_2016,1296,1256,385,395,385
+apertura,60,Londres,sin_2017,1296,1226,385,409,385
+apertura,60,Londres,sin_2018,1296,1238,385,400,385
+apertura,60,Londres,sin_2019,1296,1096,385,333,333
+apertura,60,Nueva York,40_60,1294,974,342,431,342
+apertura,60,Nueva York,cuartiles,1294,904,342,222,222
+apertura,60,Nueva York,movil,1294,1262,342,329,329
+apertura,60,Nueva York,sin_2016,1294,1255,342,347,342
+apertura,60,Nueva York,sin_2017,1294,1279,342,336,336
+apertura,60,Nueva York,sin_2018,1294,1239,342,350,342
+apertura,60,Nueva York,sin_2019,1294,1154,342,302,302
+apertura,60,Tokio,40_60,1297,1002,364,449,364
+apertura,60,Tokio,cuartiles,1297,929,364,267,267
+apertura,60,Tokio,movil,1297,1187,364,335,335
+apertura,60,Tokio,sin_2016,1297,1240,364,376,364
+apertura,60,Tokio,sin_2017,1297,1268,364,369,364
+apertura,60,Tokio,sin_2018,1297,1273,364,365,362
+apertura,60,Tokio,sin_2019,1297,1159,364,316,316
+apertura,120,Londres,40_60,1296,1055,403,483,403
+apertura,120,Londres,cuartiles,1296,897,403,300,300
+apertura,120,Londres,movil,1296,1245,403,381,381
+apertura,120,Londres,sin_2016,1296,1232,403,405,398
+apertura,120,Londres,sin_2017,1296,1265,403,413,403
+apertura,120,Londres,sin_2018,1296,1179,403,433,403
+apertura,120,Londres,sin_2019,1296,1180,403,359,359
+apertura,120,Nueva York,40_60,1294,960,311,408,311
+apertura,120,Nueva York,cuartiles,1294,959,311,222,222
+apertura,120,Nueva York,movil,1294,1246,311,315,309
+apertura,120,Nueva York,sin_2016,1294,1250,311,309,307
+apertura,120,Nueva York,sin_2017,1294,1259,311,304,304
+apertura,120,Nueva York,sin_2018,1294,1194,311,348,311
+apertura,120,Nueva York,sin_2019,1294,1173,311,295,293
+apertura,120,Tokio,40_60,1297,1019,353,436,353
+apertura,120,Tokio,cuartiles,1297,889,353,233,233
+apertura,120,Tokio,movil,1297,1237,353,338,337
+apertura,120,Tokio,sin_2016,1297,1254,353,366,350
+apertura,120,Tokio,sin_2017,1297,1268,353,361,353
+apertura,120,Tokio,sin_2018,1297,1257,353,352,345
+apertura,120,Tokio,sin_2019,1297,1141,353,323,314
+sesion,5,Londres,40_60,1296,1251,8,11,8
+sesion,5,Londres,cuartiles,1296,1233,8,2,2
+sesion,5,Londres,movil,1296,1273,8,4,4
+sesion,5,Londres,sin_2016,1296,1293,8,8,8
+sesion,5,Londres,sin_2017,1296,1290,8,6,6
+sesion,5,Londres,sin_2018,1296,1281,8,8,8
+sesion,5,Londres,sin_2019,1296,1257,8,5,5
+sesion,5,Nueva York,40_60,1294,1239,10,15,10
+sesion,5,Nueva York,cuartiles,1294,1212,10,1,1
+sesion,5,Nueva York,movil,1294,1277,10,9,9
+sesion,5,Nueva York,sin_2016,1294,1274,10,12,10
+sesion,5,Nueva York,sin_2017,1294,1290,10,10,10
+sesion,5,Nueva York,sin_2018,1294,1280,10,10,10
+sesion,5,Nueva York,sin_2019,1294,1270,10,8,8
+sesion,5,Tokio,40_60,1297,1236,3,9,3
+sesion,5,Tokio,cuartiles,1297,1225,3,1,1
+sesion,5,Tokio,movil,1297,1296,3,3,3
+sesion,5,Tokio,sin_2016,1297,1243,3,7,3
+sesion,5,Tokio,sin_2017,1297,1293,3,3,3
+sesion,5,Tokio,sin_2018,1297,1264,3,6,3
+sesion,5,Tokio,sin_2019,1297,1277,3,2,2
+sesion,10,Londres,40_60,1296,1026,165,233,165
+sesion,10,Londres,cuartiles,1296,948,165,108,108
+sesion,10,Londres,movil,1296,1196,165,143,143
+sesion,10,Londres,sin_2016,1296,1253,165,184,165
+sesion,10,Londres,sin_2017,1296,1286,165,166,165
+sesion,10,Londres,sin_2018,1296,1182,165,182,155
+sesion,10,Londres,sin_2019,1296,1105,165,136,136
+sesion,10,Nueva York,40_60,1294,1061,120,195,120
+sesion,10,Nueva York,cuartiles,1294,938,120,63,63
+sesion,10,Nueva York,movil,1294,1245,120,113,109
+sesion,10,Nueva York,sin_2016,1294,1142,120,165,120
+sesion,10,Nueva York,sin_2017,1294,1208,120,126,120
+sesion,10,Nueva York,sin_2018,1294,1174,120,128,113
+sesion,10,Nueva York,sin_2019,1294,1157,120,80,80
+sesion,10,Tokio,40_60,1297,1101,112,155,112
+sesion,10,Tokio,cuartiles,1297,890,112,59,59
+sesion,10,Tokio,movil,1297,1232,112,97,97
+sesion,10,Tokio,sin_2016,1297,1165,112,141,112
+sesion,10,Tokio,sin_2017,1297,1253,112,111,111
+sesion,10,Tokio,sin_2018,1297,1207,112,114,104
+sesion,10,Tokio,sin_2019,1297,1124,112,87,87
+sesion,15,Londres,40_60,1296,1041,227,290,227
+sesion,15,Londres,cuartiles,1296,835,227,128,128
+sesion,15,Londres,movil,1296,1173,227,193,193
+sesion,15,Londres,sin_2016,1296,1206,227,245,227
+sesion,15,Londres,sin_2017,1296,1245,227,205,202
+sesion,15,Londres,sin_2018,1296,1169,227,246,220
+sesion,15,Londres,sin_2019,1296,1095,227,175,175
+sesion,15,Nueva York,40_60,1294,1011,198,269,198
+sesion,15,Nueva York,cuartiles,1294,885,198,109,109
+sesion,15,Nueva York,movil,1294,1233,198,186,184
+sesion,15,Nueva York,sin_2016,1294,1192,198,237,198
+sesion,15,Nueva York,sin_2017,1294,1252,198,201,196
+sesion,15,Nueva York,sin_2018,1294,1200,198,211,197
+sesion,15,Nueva York,sin_2019,1294,1104,198,146,146
+sesion,15,Tokio,40_60,1297,1033,186,249,186
+sesion,15,Tokio,cuartiles,1297,839,186,114,114
+sesion,15,Tokio,movil,1297,1204,186,161,161
+sesion,15,Tokio,sin_2016,1297,1108,186,218,186
+sesion,15,Tokio,sin_2017,1297,1225,186,187,186
+sesion,15,Tokio,sin_2018,1297,1207,186,204,182
+sesion,15,Tokio,sin_2019,1297,1089,186,148,148
+sesion,30,Londres,40_60,1296,1041,246,308,246
+sesion,30,Londres,cuartiles,1296,940,246,158,158
+sesion,30,Londres,movil,1296,1201,246,224,223
+sesion,30,Londres,sin_2016,1296,1229,246,263,245
+sesion,30,Londres,sin_2017,1296,1286,246,251,246
+sesion,30,Londres,sin_2018,1296,1169,246,269,244
+sesion,30,Londres,sin_2019,1296,1119,246,215,215
+sesion,30,Nueva York,40_60,1294,1013,249,344,249
+sesion,30,Nueva York,cuartiles,1294,912,249,168,168
+sesion,30,Nueva York,movil,1294,1220,249,242,238
+sesion,30,Nueva York,sin_2016,1294,1149,249,305,249
+sesion,30,Nueva York,sin_2017,1294,1214,249,264,249
+sesion,30,Nueva York,sin_2018,1294,1182,249,282,249
+sesion,30,Nueva York,sin_2019,1294,1093,249,206,206
+sesion,30,Tokio,40_60,1297,1104,232,275,232
+sesion,30,Tokio,cuartiles,1297,886,232,136,136
+sesion,30,Tokio,movil,1297,1203,232,200,200
+sesion,30,Tokio,sin_2016,1297,1183,232,240,228
+sesion,30,Tokio,sin_2017,1297,1200,232,224,219
+sesion,30,Tokio,sin_2018,1297,1187,232,236,224
+sesion,30,Tokio,sin_2019,1297,1086,232,186,186
+sesion,60,Londres,40_60,1296,1016,275,352,275
+sesion,60,Londres,cuartiles,1296,904,275,184,184
+sesion,60,Londres,movil,1296,1224,275,257,257
+sesion,60,Londres,sin_2016,1296,1206,275,289,272
+sesion,60,Londres,sin_2017,1296,1281,275,270,270
+sesion,60,Londres,sin_2018,1296,1111,275,314,275
+sesion,60,Londres,sin_2019,1296,1093,275,236,236
+sesion,60,Nueva York,40_60,1294,1009,257,345,257
+sesion,60,Nueva York,cuartiles,1294,994,257,173,173
+sesion,60,Nueva York,movil,1294,1236,257,249,249
+sesion,60,Nueva York,sin_2016,1294,1193,257,288,256
+sesion,60,Nueva York,sin_2017,1294,1241,257,273,257
+sesion,60,Nueva York,sin_2018,1294,1202,257,279,257
+sesion,60,Nueva York,sin_2019,1294,1095,257,207,207
+sesion,60,Tokio,40_60,1297,1040,285,360,285
+sesion,60,Tokio,cuartiles,1297,963,285,197,197
+sesion,60,Tokio,movil,1297,1188,285,252,252
+sesion,60,Tokio,sin_2016,1297,1207,285,302,281
+sesion,60,Tokio,sin_2017,1297,1224,285,295,285
+sesion,60,Tokio,sin_2018,1297,1199,285,306,285
+sesion,60,Tokio,sin_2019,1297,1082,285,232,232
+sesion,120,Londres,40_60,1296,1021,307,392,307
+sesion,120,Londres,cuartiles,1296,927,307,207,207
+sesion,120,Londres,movil,1296,1213,307,295,293
+sesion,120,Londres,sin_2016,1296,1208,307,324,307
+sesion,120,Londres,sin_2017,1296,1234,307,294,294
+sesion,120,Londres,sin_2018,1296,1109,307,351,307
+sesion,120,Londres,sin_2019,1296,1100,307,265,265
+sesion,120,Nueva York,40_60,1294,1085,334,396,334
+sesion,120,Nueva York,cuartiles,1294,951,334,228,228
+sesion,120,Nueva York,movil,1294,1235,334,310,310
+sesion,120,Nueva York,sin_2016,1294,1220,334,342,328
+sesion,120,Nueva York,sin_2017,1294,1257,334,343,334
+sesion,120,Nueva York,sin_2018,1294,1249,334,346,334
+sesion,120,Nueva York,sin_2019,1294,1128,334,283,283
+sesion,120,Tokio,40_60,1297,1034,307,395,307
+sesion,120,Tokio,cuartiles,1297,962,307,220,220
+sesion,120,Tokio,movil,1297,1213,307,281,281
+sesion,120,Tokio,sin_2016,1297,1196,307,328,301
+sesion,120,Tokio,sin_2017,1297,1266,307,300,300
+sesion,120,Tokio,sin_2018,1297,1162,307,362,307
+sesion,120,Tokio,sin_2019,1297,1111,307,262,262
