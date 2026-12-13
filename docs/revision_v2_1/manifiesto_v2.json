@@ -1,0 +1,33 @@
+{
+  "version": "2.0-descriptiva",
+  "sesiones": 6998,
+  "filas": 48986,
+  "perfiles": 41988,
+  "controles": 6998,
+  "periodo": "2016–2024",
+  "referencia": "2016–2019 por plaza y horizonte; retrospectiva",
+  "sha256_prefijo": "77f41f977529ed9636dca7e630cdb4b9d6dd2517710bb0ccdde26f943448ec15",
+  "zona": "Europe/Helsinki",
+  "sello": "inicio",
+  "entradas_sha256": {
+    "manifiesto.json": "7fb06e5711869c71192643a422f7df920e36c6523d1723caba949e88393844a7",
+    "sesiones_caracterizadas.csv": "ef5be73b5618c4f8db3296c8f8ddd5f34bd21ca70f7547900c00c0337bc8fb63",
+    "ventanas_2016.npz": "87211dfcde511f296c5089bfee5af57f957378550c79271843936bb6e8b3a163",
+    "ventanas_2017.npz": "0aef4bc231f1fc6737b8de454c95672568c968511fe7a8374e534f85a62e170b",
+    "ventanas_2018.npz": "732b190451863997b983b84ef9928dcda4be14bd12c5f4f99e33b193efdbb90f",
+    "ventanas_2019.npz": "d2de054f68ca87b4d6daa9f68b77f1d7844c5478bdf8a4282f854465e833947d",
+    "ventanas_2020.npz": "0da59fc670e3e059675c816d6b2a1f71dab2b5eb3e8fdc163998b663fd5ef5c4",
+    "ventanas_2021.npz": "8d1312c43a5f6dd3ae85769739d8d64fef4e0aa806b94678e6c64f9a9d913933",
+    "ventanas_2022.npz": "64b8334a5d0eafb793d9bf20405ce6054d0c448bafeccf0d2fe0bc78b987ab33",
+    "ventanas_2023.npz": "4a96e1020f1a2855cc36012e62fdaf73a00b928cdfaa9c105754691bf9869ff2",
+    "ventanas_2024.npz": "8eab59ad8f3bc0abdf7d3d222177d8ebf907ecc05746f294b0494aedeac9314f"
+  },
+  "salida_sha256": "5b27ad6e62509d66cfafdb447f2991f252fbad09787081c80876414e5419eb76",
+  "numpy": "2.3.5",
+  "notas": [
+    "Sin nota global, clases, entrenamiento ni datos reservados.",
+    "Cotas de forma: identificación parcial, no intervalos de confianza.",
+    "Hashes identifican derivados recibidos, no certifican proveedor ni datos originales.",
+    "Anexos horarios, fases disjuntas y validación predictiva pendientes."
+  ]
+}
