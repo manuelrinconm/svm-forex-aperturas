@@ -1,0 +1,17 @@
+{
+  "version": "2.1-ordinal-experimental",
+  "filas": 83976,
+  "sesiones": 6998,
+  "referencia": "2016–2019 por plaza, horizonte y objeto",
+  "cortes": [
+    "1/3",
+    "2/3"
+  ],
+  "nota": "Convención ordinal relativa, no clases naturales ni probabilidad de éxito; 2020–2024 retrospectivo",
+  "perfil_sha256": "5b27ad6e62509d66cfafdb447f2991f252fbad09787081c80876414e5419eb76",
+  "salidas": {
+    "sensibilidad.csv": "e2e410d7201e417502af1d0e6e416ac03a27b1e673e63309d405353b1b78784e",
+    "frecuencias_anuales.csv": "66f9e9d66a28743ddf9fb4712f8e910283213d9fa6ccc300660d815a718ea589",
+    "categorias.csv": "913e212c22539a1df8eb02384080123be0fb2b5f04ca0b9e932c949e8e52c352"
+  }
+}
