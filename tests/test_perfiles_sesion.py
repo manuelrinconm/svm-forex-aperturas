@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 import numpy as np
-from caracterizacion.perfiles_sesion import ventanas, aislar_prefijo
+from caracterizacion.perfiles_sesion import ventanas, aislar_prefijo, fracciones_retroceso
 
 def barras(x):
     return [(110000+a,110000+max(a,b),110000+min(a,b),110000+b)
@@ -27,6 +27,15 @@ class PerfilesTests(unittest.TestCase):
         self.assertEqual(tuple(v),(30,0,900,1,30,70,10,50))
         v=ventanas([(110000,110010,109960,109970)],1)[0]
         self.assertEqual(tuple(v),(30,0,900,-1,30,70,10,50))
+
+    def test_fracciones_cotas(self):
+        # Vela del informe: m_cierres=0, m_inf=10, m_sup=50.
+        v=ventanas([(110000,110040,109990,110030)],1)
+        d,m,_,_,_,_,mi,ms=v.T
+        mask=d>0
+        for b,esperado in [(0,(1.,0.,0.)),(10,(1.,0.,1.)),(50,(1.,1.,1.))]:
+            self.assertEqual(fracciones_retroceso(mask,m,mi,ms,b),esperado)
+        self.assertEqual(fracciones_retroceso(~mask,m,mi,ms,50),(0.,0.,0.))
 
     def test_hueco(self):
         b=[(110000,110010,110000,110010),(110030,110040,110030,110040)]
