@@ -1,0 +1,325 @@
+objeto,h,sesion,anio,n,alta,media,baja,mixta,indeterminada
+apertura,5,Londres,2016,260,48,34,52,33,93
+apertura,5,Londres,2017,259,45,36,74,31,73
+apertura,5,Londres,2018,259,53,26,61,35,84
+apertura,5,Londres,2019,259,29,30,87,46,67
+apertura,5,Londres,2020,258,46,31,66,37,78
+apertura,5,Londres,2021,260,50,31,79,21,79
+apertura,5,Londres,2022,259,45,34,64,47,69
+apertura,5,Londres,2023,259,41,39,64,32,83
+apertura,5,Londres,2024,260,27,20,86,56,71
+apertura,5,Nueva York,2016,260,45,33,57,43,82
+apertura,5,Nueva York,2017,259,34,35,79,28,83
+apertura,5,Nueva York,2018,259,51,35,65,27,81
+apertura,5,Nueva York,2019,259,27,32,86,37,77
+apertura,5,Nueva York,2020,259,48,39,69,33,70
+apertura,5,Nueva York,2021,260,43,28,82,24,83
+apertura,5,Nueva York,2022,258,48,18,52,72,68
+apertura,5,Nueva York,2023,257,37,43,68,34,75
+apertura,5,Nueva York,2024,260,32,30,73,52,73
+apertura,5,Tokio,2016,260,33,37,69,29,92
+apertura,5,Tokio,2017,259,34,30,64,37,94
+apertura,5,Tokio,2018,259,37,35,67,27,93
+apertura,5,Tokio,2019,259,31,31,79,34,84
+apertura,5,Tokio,2020,260,46,22,57,38,97
+apertura,5,Tokio,2021,260,31,30,74,24,101
+apertura,5,Tokio,2022,259,32,31,48,58,90
+apertura,5,Tokio,2023,258,23,40,70,27,98
+apertura,5,Tokio,2024,260,20,30,77,47,86
+apertura,10,Londres,2016,260,65,33,75,46,41
+apertura,10,Londres,2017,259,66,52,67,35,39
+apertura,10,Londres,2018,259,49,50,76,45,39
+apertura,10,Londres,2019,259,41,40,79,69,30
+apertura,10,Londres,2020,258,58,56,77,38,29
+apertura,10,Londres,2021,260,72,64,63,38,23
+apertura,10,Londres,2022,259,58,51,54,56,40
+apertura,10,Londres,2023,259,72,64,57,34,32
+apertura,10,Londres,2024,260,42,41,78,77,22
+apertura,10,Nueva York,2016,260,80,41,70,51,18
+apertura,10,Nueva York,2017,259,60,60,74,41,24
+apertura,10,Nueva York,2018,259,61,52,72,49,25
+apertura,10,Nueva York,2019,259,50,38,76,65,30
+apertura,10,Nueva York,2020,259,59,43,63,66,28
+apertura,10,Nueva York,2021,260,74,52,77,39,18
+apertura,10,Nueva York,2022,258,77,36,52,73,20
+apertura,10,Nueva York,2023,257,71,44,76,42,24
+apertura,10,Nueva York,2024,260,50,50,81,60,19
+apertura,10,Tokio,2016,260,68,39,66,48,39
+apertura,10,Tokio,2017,259,61,52,63,51,32
+apertura,10,Tokio,2018,259,63,45,62,54,35
+apertura,10,Tokio,2019,259,38,35,87,63,36
+apertura,10,Tokio,2020,260,72,37,59,58,34
+apertura,10,Tokio,2021,260,47,45,69,64,35
+apertura,10,Tokio,2022,259,59,28,67,65,40
+apertura,10,Tokio,2023,258,56,39,85,41,37
+apertura,10,Tokio,2024,260,34,22,85,77,42
+apertura,15,Londres,2016,260,73,57,63,48,19
+apertura,15,Londres,2017,259,67,56,73,42,21
+apertura,15,Londres,2018,259,62,48,79,52,18
+apertura,15,Londres,2019,259,45,47,84,63,20
+apertura,15,Londres,2020,258,53,59,78,52,16
+apertura,15,Londres,2021,260,64,48,86,49,13
+apertura,15,Londres,2022,259,58,47,63,67,24
+apertura,15,Londres,2023,259,63,53,84,48,11
+apertura,15,Londres,2024,260,38,52,78,79,13
+apertura,15,Nueva York,2016,260,66,54,76,53,11
+apertura,15,Nueva York,2017,259,65,50,68,57,19
+apertura,15,Nueva York,2018,259,69,58,71,46,15
+apertura,15,Nueva York,2019,259,53,48,80,68,10
+apertura,15,Nueva York,2020,259,67,48,68,60,16
+apertura,15,Nueva York,2021,260,75,54,69,49,13
+apertura,15,Nueva York,2022,258,90,41,55,63,9
+apertura,15,Nueva York,2023,257,66,44,87,48,12
+apertura,15,Nueva York,2024,260,57,55,72,66,10
+apertura,15,Tokio,2016,260,72,41,60,57,30
+apertura,15,Tokio,2017,259,70,61,63,49,16
+apertura,15,Tokio,2018,259,70,50,81,45,13
+apertura,15,Tokio,2019,259,32,36,78,95,18
+apertura,15,Tokio,2020,260,80,44,56,68,12
+apertura,15,Tokio,2021,260,51,64,60,70,15
+apertura,15,Tokio,2022,259,80,33,58,72,16
+apertura,15,Tokio,2023,258,55,64,78,48,13
+apertura,15,Tokio,2024,260,34,47,82,84,13
+apertura,30,Londres,2016,260,80,58,55,57,10
+apertura,30,Londres,2017,259,81,60,57,53,8
+apertura,30,Londres,2018,259,66,57,79,50,7
+apertura,30,Londres,2019,259,40,50,102,62,5
+apertura,30,Londres,2020,258,63,55,77,62,1
+apertura,30,Londres,2021,260,64,53,78,53,12
+apertura,30,Londres,2022,259,78,34,66,73,8
+apertura,30,Londres,2023,259,75,58,74,45,7
+apertura,30,Londres,2024,260,35,50,83,82,10
+apertura,30,Nueva York,2016,260,77,46,63,72,2
+apertura,30,Nueva York,2017,259,61,60,68,58,12
+apertura,30,Nueva York,2018,259,75,47,79,50,8
+apertura,30,Nueva York,2019,259,47,56,83,68,5
+apertura,30,Nueva York,2020,259,79,50,63,64,3
+apertura,30,Nueva York,2021,260,72,64,68,53,3
+apertura,30,Nueva York,2022,258,102,48,58,46,4
+apertura,30,Nueva York,2023,257,78,54,71,49,5
+apertura,30,Nueva York,2024,260,62,47,69,74,8
+apertura,30,Tokio,2016,260,84,52,63,59,2
+apertura,30,Tokio,2017,259,78,56,65,51,9
+apertura,30,Tokio,2018,259,68,64,77,46,4
+apertura,30,Tokio,2019,259,41,46,90,80,2
+apertura,30,Tokio,2020,260,94,40,56,68,2
+apertura,30,Tokio,2021,260,61,56,78,62,3
+apertura,30,Tokio,2022,259,87,44,44,80,4
+apertura,30,Tokio,2023,258,64,67,75,43,9
+apertura,30,Tokio,2024,260,48,55,73,81,3
+apertura,60,Londres,2016,260,74,57,75,52,2
+apertura,60,Londres,2017,259,82,62,69,43,3
+apertura,60,Londres,2018,259,81,58,66,53,1
+apertura,60,Londres,2019,259,43,50,87,77,2
+apertura,60,Londres,2020,258,83,54,53,65,3
+apertura,60,Londres,2021,260,79,57,58,62,4
+apertura,60,Londres,2022,259,81,48,55,68,7
+apertura,60,Londres,2023,259,80,67,56,54,2
+apertura,60,Londres,2024,260,62,50,82,65,1
+apertura,60,Nueva York,2016,260,71,56,63,67,3
+apertura,60,Nueva York,2017,259,60,52,70,71,6
+apertura,60,Nueva York,2018,259,75,53,66,60,5
+apertura,60,Nueva York,2019,259,44,37,84,83,11
+apertura,60,Nueva York,2020,259,63,50,75,68,3
+apertura,60,Nueva York,2021,260,72,60,67,59,2
+apertura,60,Nueva York,2022,258,72,50,60,71,5
+apertura,60,Nueva York,2023,257,76,50,54,63,14
+apertura,60,Nueva York,2024,260,59,26,78,83,14
+apertura,60,Tokio,2016,260,74,55,61,67,3
+apertura,60,Tokio,2017,259,76,60,69,54,0
+apertura,60,Tokio,2018,259,73,52,78,48,8
+apertura,60,Tokio,2019,259,37,47,83,90,2
+apertura,60,Tokio,2020,260,79,53,53,75,0
+apertura,60,Tokio,2021,260,68,63,64,64,1
+apertura,60,Tokio,2022,259,96,41,45,74,3
+apertura,60,Tokio,2023,258,75,61,60,58,4
+apertura,60,Tokio,2024,260,46,64,70,80,0
+apertura,120,Londres,2016,260,65,56,69,70,0
+apertura,120,Londres,2017,259,78,47,80,53,1
+apertura,120,Londres,2018,259,85,62,63,49,0
+apertura,120,Londres,2019,259,42,59,85,72,1
+apertura,120,Londres,2020,258,84,33,78,63,0
+apertura,120,Londres,2021,260,83,50,74,53,0
+apertura,120,Londres,2022,259,84,39,61,75,0
+apertura,120,Londres,2023,259,93,49,75,42,0
+apertura,120,Londres,2024,260,59,39,79,80,3
+apertura,120,Nueva York,2016,260,65,58,70,66,1
+apertura,120,Nueva York,2017,259,58,63,68,69,1
+apertura,120,Nueva York,2018,259,88,53,68,45,5
+apertura,120,Nueva York,2019,259,49,44,89,73,4
+apertura,120,Nueva York,2020,259,70,63,57,68,1
+apertura,120,Nueva York,2021,260,56,68,79,54,3
+apertura,120,Nueva York,2022,258,64,47,66,78,3
+apertura,120,Nueva York,2023,257,73,53,60,63,8
+apertura,120,Nueva York,2024,260,48,66,59,79,8
+apertura,120,Tokio,2016,260,74,53,65,68,0
+apertura,120,Tokio,2017,259,77,63,71,47,1
+apertura,120,Tokio,2018,259,67,51,75,66,0
+apertura,120,Tokio,2019,259,43,50,81,84,1
+apertura,120,Tokio,2020,260,70,44,76,70,0
+apertura,120,Tokio,2021,260,69,64,66,61,0
+apertura,120,Tokio,2022,259,83,41,46,89,0
+apertura,120,Tokio,2023,258,77,60,68,53,0
+apertura,120,Tokio,2024,260,54,49,84,72,1
+sesion,5,Londres,2016,260,1,0,3,14,242
+sesion,5,Londres,2017,259,0,0,4,12,243
+sesion,5,Londres,2018,259,2,0,2,7,248
+sesion,5,Londres,2019,259,0,0,6,13,240
+sesion,5,Londres,2020,258,1,0,2,14,241
+sesion,5,Londres,2021,260,2,0,3,9,246
+sesion,5,Londres,2022,259,2,0,1,18,238
+sesion,5,Londres,2023,259,0,0,2,8,249
+sesion,5,Londres,2024,260,3,0,4,30,223
+sesion,5,Nueva York,2016,260,2,0,2,6,250
+sesion,5,Nueva York,2017,259,2,0,3,6,248
+sesion,5,Nueva York,2018,259,1,0,7,6,245
+sesion,5,Nueva York,2019,259,0,0,10,9,240
+sesion,5,Nueva York,2020,259,1,0,5,11,242
+sesion,5,Nueva York,2021,260,1,0,9,25,225
+sesion,5,Nueva York,2022,258,1,0,4,14,239
+sesion,5,Nueva York,2023,257,5,0,1,14,237
+sesion,5,Nueva York,2024,260,2,0,1,34,223
+sesion,5,Tokio,2016,260,0,0,1,6,253
+sesion,5,Tokio,2017,259,0,0,4,7,248
+sesion,5,Tokio,2018,259,0,0,3,16,240
+sesion,5,Tokio,2019,259,0,0,7,11,241
+sesion,5,Tokio,2020,260,0,0,2,15,243
+sesion,5,Tokio,2021,260,1,0,0,29,230
+sesion,5,Tokio,2022,259,0,0,2,27,230
+sesion,5,Tokio,2023,258,0,0,1,7,250
+sesion,5,Tokio,2024,260,2,0,2,27,229
+sesion,10,Londres,2016,260,47,3,20,81,109
+sesion,10,Londres,2017,259,15,4,24,72,144
+sesion,10,Londres,2018,259,35,6,8,76,134
+sesion,10,Londres,2019,259,2,1,59,97,100
+sesion,10,Londres,2020,258,39,2,9,114,94
+sesion,10,Londres,2021,260,11,6,23,91,129
+sesion,10,Londres,2022,259,56,1,4,108,90
+sesion,10,Londres,2023,259,40,8,12,75,124
+sesion,10,Londres,2024,260,19,4,24,133,80
+sesion,10,Nueva York,2016,260,49,0,20,76,115
+sesion,10,Nueva York,2017,259,21,0,32,70,136
+sesion,10,Nueva York,2018,259,25,3,20,73,138
+sesion,10,Nueva York,2019,259,10,3,66,79,101
+sesion,10,Nueva York,2020,259,26,0,24,96,113
+sesion,10,Nueva York,2021,260,8,0,36,119,97
+sesion,10,Nueva York,2022,258,42,3,14,98,101
+sesion,10,Nueva York,2023,257,22,5,13,115,102
+sesion,10,Nueva York,2024,260,22,3,28,141,66
+sesion,10,Tokio,2016,260,30,0,9,68,153
+sesion,10,Tokio,2017,259,21,0,25,63,150
+sesion,10,Tokio,2018,259,29,0,20,73,137
+sesion,10,Tokio,2019,259,3,0,64,88,104
+sesion,10,Tokio,2020,260,32,1,12,82,133
+sesion,10,Tokio,2021,260,14,0,29,110,107
+sesion,10,Tokio,2022,259,33,0,5,98,123
+sesion,10,Tokio,2023,258,20,3,21,76,138
+sesion,10,Tokio,2024,260,13,0,25,139,83
+sesion,15,Londres,2016,260,56,19,23,104,58
+sesion,15,Londres,2017,259,33,21,37,115,53
+sesion,15,Londres,2018,259,52,17,16,115,59
+sesion,15,Londres,2019,259,3,8,68,129,51
+sesion,15,Londres,2020,258,53,14,20,125,46
+sesion,15,Londres,2021,260,21,26,49,113,51
+sesion,15,Londres,2022,259,73,8,4,114,60
+sesion,15,Londres,2023,259,54,30,22,112,41
+sesion,15,Londres,2024,260,26,4,32,158,40
+sesion,15,Nueva York,2016,260,53,17,15,102,73
+sesion,15,Nueva York,2017,259,33,19,35,112,60
+sesion,15,Nueva York,2018,259,47,25,24,95,68
+sesion,15,Nueva York,2019,259,9,13,77,109,51
+sesion,15,Nueva York,2020,259,35,16,23,127,58
+sesion,15,Nueva York,2021,260,17,12,56,127,48
+sesion,15,Nueva York,2022,258,81,3,9,123,42
+sesion,15,Nueva York,2023,257,39,18,16,135,49
+sesion,15,Nueva York,2024,260,26,5,32,162,35
+sesion,15,Tokio,2016,260,54,12,14,112,68
+sesion,15,Tokio,2017,259,29,23,29,118,60
+sesion,15,Tokio,2018,259,45,16,26,109,63
+sesion,15,Tokio,2019,259,5,3,77,132,42
+sesion,15,Tokio,2020,260,47,23,14,116,60
+sesion,15,Tokio,2021,260,26,15,39,142,38
+sesion,15,Tokio,2022,259,66,8,6,134,45
+sesion,15,Tokio,2023,258,34,18,31,110,65
+sesion,15,Tokio,2024,260,13,14,34,165,34
+sesion,30,Londres,2016,260,63,35,35,111,16
+sesion,30,Londres,2017,259,48,40,43,109,19
+sesion,30,Londres,2018,259,63,35,15,130,16
+sesion,30,Londres,2019,259,15,14,78,136,16
+sesion,30,Londres,2020,258,54,26,30,136,12
+sesion,30,Londres,2021,260,29,48,49,123,11
+sesion,30,Londres,2022,259,74,22,11,136,16
+sesion,30,Londres,2023,259,61,37,35,112,14
+sesion,30,Londres,2024,260,28,15,41,163,13
+sesion,30,Nueva York,2016,260,59,22,40,121,18
+sesion,30,Nueva York,2017,259,50,29,42,116,22
+sesion,30,Nueva York,2018,259,63,41,30,105,20
+sesion,30,Nueva York,2019,259,14,19,91,121,14
+sesion,30,Nueva York,2020,259,54,26,43,119,17
+sesion,30,Nueva York,2021,260,25,15,61,138,21
+sesion,30,Nueva York,2022,258,85,25,19,113,16
+sesion,30,Nueva York,2023,257,58,23,32,123,21
+sesion,30,Nueva York,2024,260,27,12,46,166,9
+sesion,30,Tokio,2016,260,55,23,32,128,22
+sesion,30,Tokio,2017,259,43,38,32,123,23
+sesion,30,Tokio,2018,259,56,31,29,126,17
+sesion,30,Tokio,2019,259,10,14,69,153,13
+sesion,30,Tokio,2020,260,52,24,30,142,12
+sesion,30,Tokio,2021,260,35,27,44,144,10
+sesion,30,Tokio,2022,259,68,8,10,165,8
+sesion,30,Tokio,2023,258,57,48,40,100,13
+sesion,30,Tokio,2024,260,20,9,62,163,6
+sesion,60,Londres,2016,260,58,42,39,114,7
+sesion,60,Londres,2017,259,48,42,59,105,5
+sesion,60,Londres,2018,259,74,41,23,111,10
+sesion,60,Londres,2019,259,20,18,95,120,6
+sesion,60,Londres,2020,258,69,35,35,117,2
+sesion,60,Londres,2021,260,35,64,60,96,5
+sesion,60,Londres,2022,259,71,26,9,146,7
+sesion,60,Londres,2023,259,70,40,43,93,13
+sesion,60,Londres,2024,260,30,26,65,131,8
+sesion,60,Nueva York,2016,260,59,39,37,122,3
+sesion,60,Nueva York,2017,259,66,31,45,114,3
+sesion,60,Nueva York,2018,259,69,40,40,102,8
+sesion,60,Nueva York,2019,259,18,18,80,136,7
+sesion,60,Nueva York,2020,259,55,44,47,111,2
+sesion,60,Nueva York,2021,260,34,34,61,128,3
+sesion,60,Nueva York,2022,258,82,33,14,124,5
+sesion,60,Nueva York,2023,257,58,43,33,120,3
+sesion,60,Nueva York,2024,260,28,24,52,150,6
+sesion,60,Tokio,2016,260,64,33,33,122,8
+sesion,60,Tokio,2017,259,57,46,39,112,5
+sesion,60,Tokio,2018,259,71,37,33,115,3
+sesion,60,Tokio,2019,259,11,17,80,144,7
+sesion,60,Tokio,2020,260,64,32,29,134,1
+sesion,60,Tokio,2021,260,47,38,42,131,2
+sesion,60,Tokio,2022,259,84,16,11,141,7
+sesion,60,Tokio,2023,258,64,49,38,106,1
+sesion,60,Tokio,2024,260,26,25,71,132,6
+sesion,120,Londres,2016,260,69,40,41,103,7
+sesion,120,Londres,2017,259,58,54,69,75,3
+sesion,120,Londres,2018,259,85,42,36,93,3
+sesion,120,Londres,2019,259,24,26,87,115,7
+sesion,120,Londres,2020,258,73,34,35,114,2
+sesion,120,Londres,2021,260,44,60,73,77,6
+sesion,120,Londres,2022,259,80,29,24,119,7
+sesion,120,Londres,2023,259,75,47,45,85,7
+sesion,120,Londres,2024,260,35,35,62,122,6
+sesion,120,Nueva York,2016,260,62,41,44,111,2
+sesion,120,Nueva York,2017,259,67,41,51,97,3
+sesion,120,Nueva York,2018,259,71,47,44,95,2
+sesion,120,Nueva York,2019,259,32,33,89,102,3
+sesion,120,Nueva York,2020,259,63,28,54,111,3
+sesion,120,Nueva York,2021,260,52,28,68,110,2
+sesion,120,Nueva York,2022,258,96,23,29,110,0
+sesion,120,Nueva York,2023,257,77,40,47,91,2
+sesion,120,Nueva York,2024,260,46,23,71,116,4
+sesion,120,Tokio,2016,260,73,35,38,110,4
+sesion,120,Tokio,2017,259,54,48,52,104,1
+sesion,120,Tokio,2018,259,73,29,34,121,2
+sesion,120,Tokio,2019,259,13,18,79,147,2
+sesion,120,Tokio,2020,260,73,34,37,114,2
+sesion,120,Tokio,2021,260,58,38,50,110,4
+sesion,120,Tokio,2022,259,89,30,15,123,2
+sesion,120,Tokio,2023,258,51,55,47,105,0
+sesion,120,Tokio,2024,260,36,22,77,123,2
