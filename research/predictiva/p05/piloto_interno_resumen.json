@@ -1,0 +1,575 @@
+{
+  "version": "P05.4-piloto-interno.0",
+  "source": "c36d82f003c9cdbfef264e93e00f83880e13c795",
+  "years_fit_max": 2018,
+  "years_evaluated": [
+    2018,
+    2019
+  ],
+  "externos_evaluados": false,
+  "reloj_confirmado": false,
+  "recepcion_historica_confirmada": false,
+  "idealizado": true,
+  "ajustes_penalizados": 162,
+  "fallos": [],
+  "registros": 18696,
+  "contrastes": 42,
+  "potencia_80_aproximada": 33,
+  "potencia_resumen": [
+    {
+      "sesion": "Tokio",
+      "target": "d_pips",
+      "referencia": "B0",
+      "mae_ref": 2.5740384615384615,
+      "mae_candidato": 2.380982670509528,
+      "n_requerido_hac4_9_19": [
+        4068,
+        4640,
+        5572
+      ],
+      "potencia_aproximada_n1305": 0.16341026840192602
+    },
+    {
+      "sesion": "Tokio",
+      "target": "d_pips",
+      "referencia": "B1",
+      "mae_ref": 2.4794230769230765,
+      "mae_candidato": 2.380982670509528,
+      "n_requerido_hac4_9_19": [
+        3139,
+        3415,
+        3848
+      ],
+      "potencia_aproximada_n1305": 0.2612602625547432
+    },
+    {
+      "sesion": "Tokio",
+      "target": "d_pips",
+      "referencia": "B2",
+      "mae_ref": 2.436923076923077,
+      "mae_candidato": 2.380982670509528,
+      "n_requerido_hac4_9_19": [
+        2087,
+        2619,
+        3432
+      ],
+      "potencia_aproximada_n1305": 0.3823951616861947
+    },
+    {
+      "sesion": "Tokio",
+      "target": "d_pips",
+      "referencia": "B3",
+      "mae_ref": 2.3670777755668797,
+      "mae_candidato": 2.380982670509528,
+      "n_requerido_hac4_9_19": [
+        394,
+        404,
+        409
+      ],
+      "potencia_aproximada_n1305": 0.9999595810111275
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_inf",
+      "referencia": "B0",
+      "mae_ref": 0.1897593321400463,
+      "mae_candidato": 0.1911387401435732,
+      "n_requerido_hac4_9_19": [
+        952,
+        1013,
+        1242
+      ],
+      "potencia_aproximada_n1305": 0.9142018842931066
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_inf",
+      "referencia": "B1",
+      "mae_ref": 0.18714061862403641,
+      "mae_candidato": 0.1911387401435732,
+      "n_requerido_hac4_9_19": [
+        913,
+        1004,
+        1316
+      ],
+      "potencia_aproximada_n1305": 0.916995948868729
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_inf",
+      "referencia": "B2",
+      "mae_ref": 0.19079782695242137,
+      "mae_candidato": 0.1911387401435732,
+      "n_requerido_hac4_9_19": [
+        946,
+        923,
+        1038
+      ],
+      "potencia_aproximada_n1305": 0.9424659801711454
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_inf",
+      "referencia": "B3",
+      "mae_ref": 0.18987923847404878,
+      "mae_candidato": 0.1911387401435732,
+      "n_requerido_hac4_9_19": [
+        843,
+        813,
+        911
+      ],
+      "potencia_aproximada_n1305": 0.9697790663104395
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_inf",
+      "referencia": "M1",
+      "mae_ref": 0.18977466616291444,
+      "mae_candidato": 0.1911387401435732,
+      "n_requerido_hac4_9_19": [
+        438,
+        382,
+        446
+      ],
+      "potencia_aproximada_n1305": 0.9999820996575824
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_sup",
+      "referencia": "B0",
+      "mae_ref": 0.19419074190744393,
+      "mae_candidato": 0.19604067737502617,
+      "n_requerido_hac4_9_19": [
+        923,
+        984,
+        1251
+      ],
+      "potencia_aproximada_n1305": 0.9238383792740699
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_sup",
+      "referencia": "B1",
+      "mae_ref": 0.19191983291809106,
+      "mae_candidato": 0.19604067737502617,
+      "n_requerido_hac4_9_19": [
+        954,
+        1054,
+        1411
+      ],
+      "potencia_aproximada_n1305": 0.8998393029856435
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_sup",
+      "referencia": "B2",
+      "mae_ref": 0.1951906364103039,
+      "mae_candidato": 0.19604067737502617,
+      "n_requerido_hac4_9_19": [
+        893,
+        865,
+        1004
+      ],
+      "potencia_aproximada_n1305": 0.9580386696100766
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_sup",
+      "referencia": "B3",
+      "mae_ref": 0.19448249192521447,
+      "mae_candidato": 0.19604067737502617,
+      "n_requerido_hac4_9_19": [
+        827,
+        799,
+        930
+      ],
+      "potencia_aproximada_n1305": 0.9726551660522983
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_sup",
+      "referencia": "M1",
+      "mae_ref": 0.19524912441096048,
+      "mae_candidato": 0.19604067737502617,
+      "n_requerido_hac4_9_19": [
+        479,
+        441,
+        538
+      ],
+      "potencia_aproximada_n1305": 0.9998646236267874
+    },
+    {
+      "sesion": "Londres",
+      "target": "d_pips",
+      "referencia": "B0",
+      "mae_ref": 4.797490347490347,
+      "mae_candidato": 4.431406599019139,
+      "n_requerido_hac4_9_19": [
+        9390,
+        10288,
+        12401
+      ],
+      "potencia_aproximada_n1305": 0.04883722065102122
+    },
+    {
+      "sesion": "Londres",
+      "target": "d_pips",
+      "referencia": "B1",
+      "mae_ref": 4.59073359073359,
+      "mae_candidato": 4.431406599019139,
+      "n_requerido_hac4_9_19": [
+        7548,
+        7609,
+        8232
+      ],
+      "potencia_aproximada_n1305": 0.07617856502318557
+    },
+    {
+      "sesion": "Londres",
+      "target": "d_pips",
+      "referencia": "B2",
+      "mae_ref": 4.632818532818533,
+      "mae_candidato": 4.431406599019139,
+      "n_requerido_hac4_9_19": [
+        5017,
+        5105,
+        5365
+      ],
+      "potencia_aproximada_n1305": 0.1408689200687267
+    },
+    {
+      "sesion": "Londres",
+      "target": "d_pips",
+      "referencia": "B3",
+      "mae_ref": 4.627517548039652,
+      "mae_candidato": 4.431406599019139,
+      "n_requerido_hac4_9_19": [
+        3631,
+        3455,
+        3483
+      ],
+      "potencia_aproximada_n1305": 0.2567159262617258
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_inf",
+      "referencia": "B0",
+      "mae_ref": 0.18765037781949823,
+      "mae_candidato": 0.18666318699125017,
+      "n_requerido_hac4_9_19": [
+        192,
+        179,
+        202
+      ],
+      "potencia_aproximada_n1305": 0.9999999999999521
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_inf",
+      "referencia": "B1",
+      "mae_ref": 0.1855272552392786,
+      "mae_candidato": 0.18666318699125017,
+      "n_requerido_hac4_9_19": [
+        203,
+        169,
+        155
+      ],
+      "potencia_aproximada_n1305": 0.9999999999999957
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_inf",
+      "referencia": "B2",
+      "mae_ref": 0.187770873924237,
+      "mae_candidato": 0.18666318699125017,
+      "n_requerido_hac4_9_19": [
+        228,
+        197,
+        179
+      ],
+      "potencia_aproximada_n1305": 0.9999999999981741
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_inf",
+      "referencia": "B3",
+      "mae_ref": 0.18814985177734572,
+      "mae_candidato": 0.18666318699125017,
+      "n_requerido_hac4_9_19": [
+        150,
+        147,
+        159
+      ],
+      "potencia_aproximada_n1305": 1
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_inf",
+      "referencia": "M1",
+      "mae_ref": 0.18772707592026455,
+      "mae_candidato": 0.18666318699125017,
+      "n_requerido_hac4_9_19": [
+        62,
+        67,
+        79
+      ],
+      "potencia_aproximada_n1305": 1
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_sup",
+      "referencia": "B0",
+      "mae_ref": 0.19461500922314848,
+      "mae_candidato": 0.1933806972982013,
+      "n_requerido_hac4_9_19": [
+        142,
+        140,
+        162
+      ],
+      "potencia_aproximada_n1305": 1
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_sup",
+      "referencia": "B1",
+      "mae_ref": 0.19212583798960992,
+      "mae_candidato": 0.1933806972982013,
+      "n_requerido_hac4_9_19": [
+        177,
+        146,
+        114
+      ],
+      "potencia_aproximada_n1305": 1
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_sup",
+      "referencia": "B2",
+      "mae_ref": 0.19389440842363312,
+      "mae_candidato": 0.1933806972982013,
+      "n_requerido_hac4_9_19": [
+        151,
+        121,
+        108
+      ],
+      "potencia_aproximada_n1305": 1
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_sup",
+      "referencia": "B3",
+      "mae_ref": 0.19493770819457476,
+      "mae_candidato": 0.1933806972982013,
+      "n_requerido_hac4_9_19": [
+        154,
+        155,
+        170
+      ],
+      "potencia_aproximada_n1305": 0.9999999999999999
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_sup",
+      "referencia": "M1",
+      "mae_ref": 0.1941890836727418,
+      "mae_candidato": 0.1933806972982013,
+      "n_requerido_hac4_9_19": [
+        61,
+        65,
+        76
+      ],
+      "potencia_aproximada_n1305": 1
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "d_pips",
+      "referencia": "B0",
+      "mae_ref": 3.782239382239382,
+      "mae_candidato": 3.630331884046802,
+      "n_requerido_hac4_9_19": [
+        3549,
+        3376,
+        3130
+      ],
+      "potencia_aproximada_n1305": 0.2657778179040916
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "d_pips",
+      "referencia": "B1",
+      "mae_ref": 3.7355212355212357,
+      "mae_candidato": 3.630331884046802,
+      "n_requerido_hac4_9_19": [
+        2920,
+        2662,
+        2398
+      ],
+      "potencia_aproximada_n1305": 0.3739340243582038
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "d_pips",
+      "referencia": "B2",
+      "mae_ref": 3.6356177606177607,
+      "mae_candidato": 3.630331884046802,
+      "n_requerido_hac4_9_19": [
+        1106,
+        914,
+        803
+      ],
+      "potencia_aproximada_n1305": 0.9452168007256135
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "d_pips",
+      "referencia": "B3",
+      "mae_ref": 3.623109303269774,
+      "mae_candidato": 3.630331884046802,
+      "n_requerido_hac4_9_19": [
+        86,
+        74,
+        62
+      ],
+      "potencia_aproximada_n1305": 1
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_inf",
+      "referencia": "B0",
+      "mae_ref": 0.18230894320999466,
+      "mae_candidato": 0.18283509126581746,
+      "n_requerido_hac4_9_19": [
+        661,
+        755,
+        812
+      ],
+      "potencia_aproximada_n1305": 0.9804795533263164
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_inf",
+      "referencia": "B1",
+      "mae_ref": 0.182373423596128,
+      "mae_candidato": 0.18283509126581746,
+      "n_requerido_hac4_9_19": [
+        641,
+        735,
+        792
+      ],
+      "potencia_aproximada_n1305": 0.9836143959717861
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_inf",
+      "referencia": "B2",
+      "mae_ref": 0.1821698623316197,
+      "mae_candidato": 0.18283509126581746,
+      "n_requerido_hac4_9_19": [
+        569,
+        595,
+        556
+      ],
+      "potencia_aproximada_n1305": 0.9966314464060416
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_inf",
+      "referencia": "B3",
+      "mae_ref": 0.18205312813554467,
+      "mae_candidato": 0.18283509126581746,
+      "n_requerido_hac4_9_19": [
+        190,
+        183,
+        168
+      ],
+      "potencia_aproximada_n1305": 0.9999999999998908
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_inf",
+      "referencia": "M1",
+      "mae_ref": 0.18181472757081996,
+      "mae_candidato": 0.18283509126581746,
+      "n_requerido_hac4_9_19": [
+        197,
+        203,
+        192
+      ],
+      "potencia_aproximada_n1305": 0.9999999999949041
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_sup",
+      "referencia": "B0",
+      "mae_ref": 0.18752086668012938,
+      "mae_candidato": 0.18736370334797342,
+      "n_requerido_hac4_9_19": [
+        495,
+        524,
+        521
+      ],
+      "potencia_aproximada_n1305": 0.998998517356989
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_sup",
+      "referencia": "B1",
+      "mae_ref": 0.18743018134275358,
+      "mae_candidato": 0.18736370334797342,
+      "n_requerido_hac4_9_19": [
+        465,
+        501,
+        502
+      ],
+      "potencia_aproximada_n1305": 0.9993685935546337
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_sup",
+      "referencia": "B2",
+      "mae_ref": 0.18740980325348983,
+      "mae_candidato": 0.18736370334797342,
+      "n_requerido_hac4_9_19": [
+        454,
+        447,
+        359
+      ],
+      "potencia_aproximada_n1305": 0.9998365655678891
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_sup",
+      "referencia": "B3",
+      "mae_ref": 0.18717427042999762,
+      "mae_candidato": 0.18736370334797342,
+      "n_requerido_hac4_9_19": [
+        178,
+        164,
+        132
+      ],
+      "potencia_aproximada_n1305": 0.9999999999999989
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_sup",
+      "referencia": "M1",
+      "mae_ref": 0.18659350271276992,
+      "mae_candidato": 0.18736370334797342,
+      "n_requerido_hac4_9_19": [
+        158,
+        150,
+        128
+      ],
+      "potencia_aproximada_n1305": 1
+    }
+  ],
+  "sha256_salidas": {
+    "predicciones_internas.csv": "256e57d118cf44a563d428e612d4c302369b633388fe41769779897c7e4749e9",
+    "ajustes.json": "f7badaf83cd335603b27699ad514d261f94f238078564c840b9c55552a3520c6",
+    "potencia.json": "6555e167b4bb46de0fd1125ee1dbee1a2c1d0bc1272e6a88ea4ae6ee411fecf1"
+  },
+  "estado": "piloto interno; puerta externa pendiente",
+  "github_run": 49340549450,
+  "github_job": 151834303735,
+  "commit_ejecucion": "3cec7304aa437cc262879110e04b4f5b7ba487d3"
+}
