@@ -1,0 +1,36 @@
+name: P05 potencia por bloques internos
+on:
+  push:
+    branches: [research/caracterizacion-sesiones]
+    paths: ['.github/workflows/p05-potencia-bloques.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  potencia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-ml.txt
+      - name: Pruebas de remuestreo
+        run: python -m unittest discover -s tests -p 'test_potencia_bloques_p05.py' -v
+      - uses: actions/download-artifact@v4
+        with:
+          name: p05-piloto-interno
+          run-id: 49340549450
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: piloto_congelado
+      - name: Simular potencia exclusivamente con piloto 2018-2019
+        run: python -m caracterizacion.potencia_bloques_p05 --predicciones piloto_congelado/predicciones_internas.csv --salida outputs/predictiva/p05_potencia_bloques
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p05-potencia-bloques
+          path: outputs/predictiva/p05_potencia_bloques/potencia_bloques.json
+          retention-days: 14
