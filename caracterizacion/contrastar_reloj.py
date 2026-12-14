@@ -6,6 +6,7 @@ import json
 import lzma
 import struct
 import tempfile
+import time
 from collections import Counter
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -88,18 +89,29 @@ def comparar(ref,bars,invalidos,zona,sello):
         ("comparables","exactas","difieren","invalidos","ausentes")})
 
 
-def ejecutar(path,auditoria,salida):
+def ejecutar(path,auditoria,salida,dias=DIAS,intentos=1):
+    if not dias or len(set(dias))!=len(dias) or any(d not in DIAS for d in dias):
+        raise ValueError("Solo fechas originales del diseno, sin duplicados")
+    if not 1<=intentos<=3:
+        raise ValueError("Maximo tres intentos por fecha")
     meta=json.loads(auditoria.read_text(encoding="utf-8"))["meta"]
     if (meta["sha256_prefijo"],int(meta["bytes_prefijo"]),meta["zona"],meta["sello"])!=(HASH,BYTES,"Europe/Helsinki","inicio"):
         raise ValueError("Auditoria incompatible con P01")
     if salida.exists():
         raise FileExistsError(salida)
     refs, downloads = {}, {}
-    for d in DIAS:
-        try:
-            refs[d],downloads[str(d)]=descarga(d)
-        except (OSError,ValueError,lzma.LZMAError) as e:
-            downloads[str(d)]={"error":str(e)}
+    for d in dias:
+        errores=[]
+        for intento in range(1,intentos+1):
+            try:
+                refs[d],downloads[str(d)]=descarga(d)
+                downloads[str(d)].update(intentos=intento,errores_previos=errores)
+                break
+            except (OSError,ValueError,lzma.LZMAError) as e:
+                errores.append(str(e))
+                downloads[str(d)]={"error":str(e),"intentos":intento,"errores":errores}
+                if intento<intentos:
+                    time.sleep(2*intento)
     lunes=[(d,t) for d,s,t in agenda() if s=="Tokio" and d.weekday()==0]
     wanted={q for d,t in lunes for q in previa(t,120)}
     for ref in refs.values():
@@ -132,7 +144,8 @@ def ejecutar(path,auditoria,salida):
             totals.append(dict(zona=z,sello=s,dias=len(rr),**{
                 k:sum(r[k] for r in rr) for k in ("referencia","comparables","exactas","difieren","invalidos","ausentes")}))
     totals.sort(key=lambda r:r["exactas"],reverse=True)
-    res=dict(version="P05.0-contraste-1",periodo="2016-2024",sha256_prefijo=HASH,
+    res=dict(version="P05.0-contraste-2",periodo="2016-2024",sha256_prefijo=HASH,
+        fechas_solicitadas=[str(d) for d in dias],
         fechas_externas=len(refs),descargas=downloads,comparaciones_por_dia=comps,
         totales=totals,lunes_un_ausente=len(detalle),
         ausente_T_menos_121=sum(r["minutos_antes"]==121 for r in detalle),
@@ -156,8 +169,10 @@ def main():
     p.add_argument("--csv",required=True,type=Path)
     p.add_argument("--auditoria",required=True,type=Path)
     p.add_argument("--salida",required=True,type=Path)
+    p.add_argument("--fechas",nargs="+",type=date.fromisoformat,choices=DIAS,default=DIAS)
+    p.add_argument("--intentos",type=int,choices=(1,2,3),default=1)
     a=p.parse_args()
-    r=ejecutar(a.csv,a.auditoria,a.salida)
+    r=ejecutar(a.csv,a.auditoria,a.salida,a.fechas,a.intentos)
     print(json.dumps({k:v for k,v in r.items() if k!="comparaciones_por_dia"},indent=2,ensure_ascii=False))
 
 
