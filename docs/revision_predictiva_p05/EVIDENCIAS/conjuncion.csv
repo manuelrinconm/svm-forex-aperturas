@@ -1,0 +1,55 @@
+bloque,plaza,grupo,correccion,fraccion
+5,Tokio,d,Bonferroni,0.16725
+5,Tokio,u,Bonferroni,0.85085
+5,Tokio,ambos,Bonferroni,0.1547
+5,Londres,d,Bonferroni,0.02835
+5,Londres,u,Bonferroni,1
+5,Londres,ambos,Bonferroni,0.02835
+5,Nueva York,d,Bonferroni,0.20365
+5,Nueva York,u,Bonferroni,0.99015
+5,Nueva York,ambos,Bonferroni,0.20285
+5,Tokio,d,Holm_simultaneo,0.45495
+5,Tokio,u,Holm_simultaneo,0.9536
+5,Tokio,ambos,Holm_simultaneo,0.4499
+5,Londres,d,Holm_simultaneo,0.19235
+5,Londres,u,Holm_simultaneo,1
+5,Londres,ambos,Holm_simultaneo,0.19235
+5,Nueva York,d,Holm_simultaneo,0.48515
+5,Nueva York,u,Holm_simultaneo,0.9984
+5,Nueva York,ambos,Holm_simultaneo,0.485
+10,Tokio,d,Bonferroni,0.14085
+10,Tokio,u,Bonferroni,0.84055
+10,Tokio,ambos,Bonferroni,0.1266
+10,Londres,d,Bonferroni,0.03035
+10,Londres,u,Bonferroni,1
+10,Londres,ambos,Bonferroni,0.03035
+10,Nueva York,d,Bonferroni,0.2015
+10,Nueva York,u,Bonferroni,0.9821
+10,Nueva York,ambos,Bonferroni,0.1996
+10,Tokio,d,Holm_simultaneo,0.3888
+10,Tokio,u,Holm_simultaneo,0.94975
+10,Tokio,ambos,Holm_simultaneo,0.384
+10,Londres,d,Holm_simultaneo,0.19665
+10,Londres,u,Holm_simultaneo,1
+10,Londres,ambos,Holm_simultaneo,0.19665
+10,Nueva York,d,Holm_simultaneo,0.5063
+10,Nueva York,u,Holm_simultaneo,0.996
+10,Nueva York,ambos,Holm_simultaneo,0.5058
+20,Tokio,d,Bonferroni,0.09215
+20,Tokio,u,Bonferroni,0.68875
+20,Tokio,ambos,Bonferroni,0.0721
+20,Londres,d,Bonferroni,0.0222
+20,Londres,u,Bonferroni,1
+20,Londres,ambos,Bonferroni,0.0222
+20,Nueva York,d,Bonferroni,0.22895
+20,Nueva York,u,Bonferroni,0.96215
+20,Nueva York,ambos,Bonferroni,0.2226
+20,Tokio,d,Holm_simultaneo,0.3139
+20,Tokio,u,Holm_simultaneo,0.8839
+20,Tokio,ambos,Holm_simultaneo,0.30375
+20,Londres,d,Holm_simultaneo,0.16855
+20,Londres,u,Holm_simultaneo,1
+20,Londres,ambos,Holm_simultaneo,0.16855
+20,Nueva York,d,Holm_simultaneo,0.51265
+20,Nueva York,u,Holm_simultaneo,0.99325
+20,Nueva York,ambos,Holm_simultaneo,0.5107

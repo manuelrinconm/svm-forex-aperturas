@@ -1,0 +1,48 @@
+{
+  "huellas_contenido": {
+    "resumen.json": "86536a3483ba7c3e5d5c5aca1d9c97c0b2de0180e3dcf635feb17974b19b0cf6",
+    "potencia.json": "6555e167b4bb46de0fd1125ee1dbee1a2c1d0bc1272e6a88ea4ae6ee411fecf1",
+    "ajustes.json": "f7badaf83cd335603b27699ad514d261f94f238078564c840b9c55552a3520c6",
+    "predicciones_internas.csv": "256e57d118cf44a563d428e612d4c302369b633388fe41769779897c7e4749e9",
+    "potencia_bloques.json": "50a6b2feff278b26151f02c1a6d132d58527664a94516fa3b940386a2f0e59e6"
+  },
+  "filas": 18696,
+  "emisiones": 1558,
+  "pares": 1556,
+  "ajustes": 162,
+  "cruces_total": 2249,
+  "d_negativos": 10,
+  "purgas": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "Rango_participacion_Tokio": 2.1326117338723765,
+  "rho_dif_cotas_Tokio": [
+    0.9781812093366896,
+    0.9821102698027414,
+    0.9816695584091795,
+    0.9845668505305967,
+    0.9559087855245748
+  ],
+  "Rango_participacion_Londres": 2.9500467059240543,
+  "rho_dif_cotas_Londres": [
+    0.9608940010120848,
+    0.9475851918851529,
+    0.9276037747888117,
+    0.9239452189985857,
+    0.9130659393947693
+  ],
+  "Rango_participacion_Nueva York": 2.89318658903599,
+  "rho_dif_cotas_Nueva York": [
+    0.9647569077689248,
+    0.9552293217086391,
+    0.939534921239675,
+    0.9001247200589942,
+    0.8905595687837409
+  ]
+}

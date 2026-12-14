@@ -1,0 +1,22 @@
+test_fallback (test_piloto_interno_p05.TestPilotoP05.test_fallback) ... ok
+test_hac_constante (test_piloto_interno_p05.TestPilotoP05.test_hac_constante) ... ok
+test_mediana (test_piloto_interno_p05.TestPilotoP05.test_mediana) ... ok
+test_pendiente_penalizada (test_piloto_interno_p05.TestPilotoP05.test_pendiente_penalizada) ... ok
+test_proyeccion (test_piloto_interno_p05.TestPilotoP05.test_proyeccion) ... ok
+test_sin_ajuste_en_predictores_futuros (test_piloto_interno_p05.TestPilotoP05.test_sin_ajuste_en_predictores_futuros) ... ok
+test_agenda_y_familia (test_potencia_bloques_p05.TestPotenciaBloques.test_agenda_y_familia) ... ok
+test_ausencia (test_potencia_bloques_p05.TestPotenciaBloques.test_ausencia) ... ok
+test_circular (test_potencia_bloques_p05.TestPotenciaBloques.test_circular) ... ok
+test_igualdad_contrastes_y_semilla (test_potencia_bloques_p05.TestPotenciaBloques.test_igualdad_contrastes_y_semilla) ... ok
+test_mascara_y_denominador (test_potencia_bloques_p05.TestPotenciaBloques.test_mascara_y_denominador) ... ok
+test_cero_y_cotas (test_preparar_ensayo_p05.TestP05.test_cero_y_cotas) ... ok
+test_falta_pre60 (test_preparar_ensayo_p05.TestP05.test_falta_pre60) ... ok
+test_integracion_fuente_congelada (test_preparar_ensayo_p05.TestP05.test_integracion_fuente_congelada) ... ok
+test_reserva_y_reloj (test_preparar_ensayo_p05.TestP05.test_reserva_y_reloj) ... ok
+test_separacion_futuro (test_preparar_ensayo_p05.TestP05.test_separacion_futuro) ... ok
+test_ventana_corta (test_preparar_ensayo_p05.TestP05.test_ventana_corta) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 1.322s
+
+OK
