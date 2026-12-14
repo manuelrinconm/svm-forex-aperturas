@@ -1,0 +1,54 @@
+{
+  "version": "P01.0",
+  "periodo": "2016-2024",
+  "sha256_prefijo": "77f41f977529ed9636dca7e630cdb4b9d6dd2517710bb0ccdde26f943448ec15",
+  "bytes_prefijo": 198495104,
+  "zona": "Europe/Helsinki",
+  "sello": "inicio",
+  "reloj_confirmado": false,
+  "estado": "provisional; no entrenar",
+  "prediccion": "t-1 minuto",
+  "previas": [
+    30,
+    60,
+    120
+  ],
+  "objetivo_minutos": 30,
+  "eventos": 7044,
+  "por_sesion": {
+    "Tokio": {
+      "eventos": 2348,
+      "pre30": 2342,
+      "pre60": 2341,
+      "pre120": 2171,
+      "post30": 2342,
+      "elegibles": 2171
+    },
+    "Londres": {
+      "eventos": 2348,
+      "pre30": 2342,
+      "pre60": 2342,
+      "pre120": 2342,
+      "post30": 2336,
+      "elegibles": 2336
+    },
+    "Nueva York": {
+      "eventos": 2348,
+      "pre30": 2336,
+      "pre60": 2336,
+      "pre120": 2335,
+      "post30": 2336,
+      "elegibles": 2335
+    }
+  },
+  "sha256_salidas": {
+    "cobertura.csv": "bbac826f2b3dca7672fc7dabf24bdd47a7c39aea90ba9289dcf9c63d0255876d",
+    "predictores_candidatos.csv": "5d1e6170747c4c6102b6f4368c402dc4cfad5fa1819cd0336cc374477a7be06c",
+    "objetivos_v2.csv": "7518958367494bca5631235f5ddd13444d5bbd8acfa9660eef4b27741478926e"
+  },
+  "notas": [
+    "Sin imputacion ni volumen; no exige nueve horas completas.",
+    "Predictores candidatos no seleccionados; signo posterior solo diagnostico.",
+    "Reserva no leida; no modelos ni operaciones."
+  ]
+}
