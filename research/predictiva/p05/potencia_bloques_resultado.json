@@ -1,0 +1,1946 @@
+{
+  "version": "P05.4B.1",
+  "input_sha256": "256e57d118cf44a563d428e612d4c302369b633388fe41769779897c7e4749e9",
+  "years_internal": [
+    2018,
+    2019
+  ],
+  "external_errors_accessed": false,
+  "holdout_accessed": false,
+  "alpha": 0.0011904761904761906,
+  "replicas_per_sample": 20000,
+  "sizes": [
+    262,
+    261,
+    260,
+    260,
+    262
+  ],
+  "counts": {
+    "5": 33,
+    "10": 33,
+    "20": 31
+  },
+  "group": [
+    {
+      "sesion": "Tokio",
+      "objetivo": "magnitud",
+      "total": 4,
+      "pasan": {
+        "5": 1,
+        "10": 1,
+        "20": 1
+      },
+      "minimo10": 0.15125
+    },
+    {
+      "sesion": "Tokio",
+      "objetivo": "forma",
+      "total": 10,
+      "pasan": {
+        "5": 10,
+        "10": 10,
+        "20": 8
+      },
+      "minimo10": 0.87735
+    },
+    {
+      "sesion": "Londres",
+      "objetivo": "magnitud",
+      "total": 4,
+      "pasan": {
+        "5": 0,
+        "10": 0,
+        "20": 0
+      },
+      "minimo10": 0.04505
+    },
+    {
+      "sesion": "Londres",
+      "objetivo": "forma",
+      "total": 10,
+      "pasan": {
+        "5": 10,
+        "10": 10,
+        "20": 10
+      },
+      "minimo10": 1
+    },
+    {
+      "sesion": "Nueva York",
+      "objetivo": "magnitud",
+      "total": 4,
+      "pasan": {
+        "5": 2,
+        "10": 2,
+        "20": 2
+      },
+      "minimo10": 0.20645
+    },
+    {
+      "sesion": "Nueva York",
+      "objetivo": "forma",
+      "total": 10,
+      "pasan": {
+        "5": 10,
+        "10": 10,
+        "20": 10
+      },
+      "minimo10": 0.98295
+    }
+  ],
+  "contrasts": [
+    {
+      "sesion": "Tokio",
+      "target": "d_pips",
+      "candidato": "M1",
+      "referencia": "B0",
+      "delta": 0.05148076923076923,
+      "diferencial_interno": 0.14157502179816434,
+      "soporte": [
+        260,
+        260
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.07315385885759591,
+          "potencia": 0.1808,
+          "wilson95": [
+            0.17552777385156898,
+            0.18619482196664816
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.07730306697007912,
+          "potencia": 0.15125,
+          "wilson95": [
+            0.14635140976942165,
+            0.1562825353797113
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.08649026289990379,
+          "potencia": 0.1017,
+          "wilson95": [
+            0.09758725061889469,
+            0.10596572530339825
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Tokio",
+      "target": "d_pips",
+      "candidato": "M1",
+      "referencia": "B1",
+      "delta": 0.04958846153846154,
+      "diferencial_interno": 0.04885194487508742,
+      "soporte": [
+        260,
+        260
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.061429132750607685,
+          "potencia": 0.27815,
+          "wilson95": [
+            0.27198298893162326,
+            0.2844022174664704
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.06317343965199448,
+          "potencia": 0.25185,
+          "wilson95": [
+            0.2458821730925662,
+            0.2579131344020786
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.06972194876280036,
+          "potencia": 0.1774,
+          "wilson95": [
+            0.17216784905467486,
+            0.1827560526087238
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Tokio",
+      "target": "d_pips",
+      "candidato": "M1",
+      "referencia": "B2",
+      "delta": 0.04873846153846155,
+      "diferencial_interno": 0.007201944875087421,
+      "soporte": [
+        260,
+        260
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.04972027465734659,
+          "potencia": 0.4775,
+          "wilson95": [
+            0.47058248475121556,
+            0.4844261568713091
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.05324864985649354,
+          "potencia": 0.3973,
+          "wilson95": [
+            0.39053857595991875,
+            0.40410086824600516
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.06267197425873612,
+          "potencia": 0.24815,
+          "wilson95": [
+            0.24221248013317337,
+            0.2541842484282865
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Tokio",
+      "target": "d_pips",
+      "candidato": "M1",
+      "referencia": "B3",
+      "delta": 0.04734155551133759,
+      "diferencial_interno": -0.061246450453986065,
+      "soporte": [
+        260,
+        260
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.022332217917843462,
+          "potencia": 0.99965,
+          "wilson95": [
+            0.9992776515467302,
+            0.9998304468224045
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.022887102257393255,
+          "potencia": 0.99925,
+          "wilson95": [
+            0.9987628321888334,
+            0.9995454198091459
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.02241472860875935,
+          "potencia": 0.99915,
+          "wilson95": [
+            0.9986390788900333,
+            0.9994692115151574
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_inf",
+      "candidato": "M2",
+      "referencia": "B0",
+      "delta": 0.005,
+      "diferencial_interno": -0.006379408003526899,
+      "soporte": [
+        260,
+        260
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0034422146355712,
+          "potencia": 0.9202,
+          "wilson95": [
+            0.916363231977177,
+            0.9238753809212726
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0034130034174716176,
+          "potencia": 0.91775,
+          "wilson95": [
+            0.9138615929303809,
+            0.9214779609447435
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0038491799014926317,
+          "potencia": 0.81565,
+          "wilson95": [
+            0.8102154475724899,
+            0.8209633200652913
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_inf",
+      "candidato": "M2",
+      "referencia": "B1",
+      "delta": 0.005,
+      "diferencial_interno": -0.008998121519536799,
+      "soporte": [
+        260,
+        260
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0034293947494429475,
+          "potencia": 0.9277,
+          "wilson95": [
+            0.9240280020218709,
+            0.9312077303357372
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.003659385279318246,
+          "potencia": 0.8817,
+          "wilson95": [
+            0.8771505726195995,
+            0.8861028270551702
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.004025915499860954,
+          "potencia": 0.7828,
+          "wilson95": [
+            0.7770313489807331,
+            0.7884600354259342
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_inf",
+      "candidato": "M2",
+      "referencia": "B2",
+      "delta": 0.005,
+      "diferencial_interno": -0.005340913191151824,
+      "soporte": [
+        260,
+        260
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0035657831266380003,
+          "potencia": 0.90575,
+          "wilson95": [
+            0.901622439248752,
+            0.9097217234917192
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.003202264105821739,
+          "potencia": 0.94845,
+          "wilson95": [
+            0.9452985008662401,
+            0.9514292619950396
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.003466942160900966,
+          "potencia": 0.908,
+          "wilson95": [
+            0.9039156459420497,
+            0.911927652636169
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_inf",
+      "candidato": "M2",
+      "referencia": "B3",
+      "delta": 0.005,
+      "diferencial_interno": -0.006259501669524423,
+      "soporte": [
+        260,
+        260
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0033486733029453515,
+          "potencia": 0.9445,
+          "wilson95": [
+            0.9412407199384373,
+            0.9475885600076858
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0031387566778026017,
+          "potencia": 0.96255,
+          "wilson95": [
+            0.9598286256486211,
+            0.9650937217958765
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.00317538771225579,
+          "potencia": 0.95205,
+          "wilson95": [
+            0.9490010734474085,
+            0.9549253067542672
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_inf",
+      "candidato": "M2",
+      "referencia": "M1",
+      "delta": 0.005,
+      "diferencial_interno": -0.006364073980658736,
+      "soporte": [
+        260,
+        260
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.002326361239062721,
+          "potencia": 0.99955,
+          "wilson95": [
+            0.9991449078924859,
+            0.99976322888386
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0022281682388852002,
+          "potencia": 0.99985,
+          "wilson95": [
+            0.9995590363727073,
+            0.999948985182005
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0023098606755786004,
+          "potencia": 0.999,
+          "wilson95": [
+            0.9984558140624349,
+            0.9993525339535727
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_sup",
+      "candidato": "M2",
+      "referencia": "B0",
+      "delta": 0.005,
+      "diferencial_interno": -0.006849935467582259,
+      "soporte": [
+        260,
+        260
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0034913324686247664,
+          "potencia": 0.9182,
+          "wilson95": [
+            0.9143210013182471,
+            0.9219183797244269
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0033898356522706285,
+          "potencia": 0.9231,
+          "wilson95": [
+            0.9193257090616458,
+            0.9267117900276785
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0038918670830350908,
+          "potencia": 0.8083,
+          "wilson95": [
+            0.8027855496201548,
+            0.813696040947651
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_sup",
+      "candidato": "M2",
+      "referencia": "B1",
+      "delta": 0.005,
+      "diferencial_interno": -0.009120844456935123,
+      "soporte": [
+        260,
+        260
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0034903426734347667,
+          "potencia": 0.9154,
+          "wilson95": [
+            0.9114630036885575,
+            0.9191774527560307
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.003651251181066758,
+          "potencia": 0.87735,
+          "wilson95": [
+            0.87273114423914,
+            0.8818239261493178
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.004237219598261144,
+          "potencia": 0.7254,
+          "wilson95": [
+            0.7191716956667678,
+            0.7315417344791404
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_sup",
+      "candidato": "M2",
+      "referencia": "B2",
+      "delta": 0.005,
+      "diferencial_interno": -0.00585004096472228,
+      "soporte": [
+        260,
+        260
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.003482616648222045,
+          "potencia": 0.9222,
+          "wilson95": [
+            0.9184061585515993,
+            0.925831686202626
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0031055953050617936,
+          "potencia": 0.96165,
+          "wilson95": [
+            0.9588986392038152,
+            0.9642240539055833
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0033111183460503998,
+          "potencia": 0.93015,
+          "wilson95": [
+            0.9265341827401457,
+            0.9336006086407875
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_sup",
+      "candidato": "M2",
+      "referencia": "B3",
+      "delta": 0.005,
+      "diferencial_interno": -0.006558185449811712,
+      "soporte": [
+        260,
+        260
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.003304317333719587,
+          "potencia": 0.95055,
+          "wilson95": [
+            0.9474578030633716,
+            0.9534691532464725
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0030621242180428627,
+          "potencia": 0.96915,
+          "wilson95": [
+            0.9666620605484075,
+            0.9714577520201493
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0032852638790978176,
+          "potencia": 0.93795,
+          "wilson95": [
+            0.934521718873155,
+            0.9412100767453028
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Tokio",
+      "target": "u_sup",
+      "candidato": "M2",
+      "referencia": "M1",
+      "delta": 0.005,
+      "diferencial_interno": -0.005791552964065685,
+      "soporte": [
+        260,
+        260
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.002365489189852954,
+          "potencia": 0.9991,
+          "wilson95": [
+            0.9985777005831638,
+            0.9994306090256326
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0022872040156129204,
+          "potencia": 0.99955,
+          "wilson95": [
+            0.9991449078924859,
+            0.99976322888386
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0025133514262037937,
+          "potencia": 0.9976,
+          "wilson95": [
+            0.9968196716746093,
+            0.9981892140423555
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Londres",
+      "target": "d_pips",
+      "candidato": "M1",
+      "referencia": "B0",
+      "delta": 0.09594980694980694,
+      "diferencial_interno": 0.2701339415214011,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.19820071623306118,
+          "potencia": 0.0607,
+          "wilson95": [
+            0.0574743538065765,
+            0.06409436907231701
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.21344070016227468,
+          "potencia": 0.04505,
+          "wilson95": [
+            0.04226175910621945,
+            0.04801297450123015
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.2439876204856763,
+          "potencia": 0.02755,
+          "wilson95": [
+            0.02537069021773918,
+            0.02991076465167408
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Londres",
+      "target": "d_pips",
+      "candidato": "M1",
+      "referencia": "B1",
+      "delta": 0.09181467181467182,
+      "diferencial_interno": 0.06751231989977932,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.17449943709201868,
+          "potencia": 0.07315,
+          "wilson95": [
+            0.06962273429621305,
+            0.0768412068848835
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.1730170412683702,
+          "potencia": 0.07785,
+          "wilson95": [
+            0.07421721275339457,
+            0.08164492328877457
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.17671623577036494,
+          "potencia": 0.07575,
+          "wilson95": [
+            0.07216384891575683,
+            0.07949909367784794
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Londres",
+      "target": "d_pips",
+      "candidato": "M1",
+      "referencia": "B2",
+      "delta": 0.09265637065637067,
+      "diferencial_interno": 0.10875556314302251,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.141795102427222,
+          "potencia": 0.1444,
+          "wilson95": [
+            0.13959689635011052,
+            0.14933967969299106
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.14483603597809744,
+          "potencia": 0.1338,
+          "wilson95": [
+            0.12915211888756448,
+            0.13858852831992655
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.15123506904289816,
+          "potencia": 0.1072,
+          "wilson95": [
+            0.10298764590831165,
+            0.11156321761736414
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Londres",
+      "target": "d_pips",
+      "candidato": "M1",
+      "referencia": "B3",
+      "delta": 0.09255035096079305,
+      "diferencial_interno": 0.10356059805971932,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.1191545722519147,
+          "potencia": 0.24695,
+          "wilson95": [
+            0.24102243537489637,
+            0.25297475407309816
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.11467210941178123,
+          "potencia": 0.2905,
+          "wilson95": [
+            0.28424879911808176,
+            0.29683166398942606
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.11919333381151491,
+          "potencia": 0.2429,
+          "wilson95": [
+            0.23700649525240894,
+            0.24889224968764004
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_inf",
+      "candidato": "M2",
+      "referencia": "B0",
+      "delta": 0.005,
+      "diferencial_interno": -0.0040128091717519425,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0015314563261072112,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0014586538314412894,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0015655636116654798,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_inf",
+      "candidato": "M2",
+      "referencia": "B1",
+      "delta": 0.005,
+      "diferencial_interno": -0.006135931751971586,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0015871269243757954,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0014589926627764649,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0013298381716095324,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_inf",
+      "candidato": "M2",
+      "referencia": "B2",
+      "delta": 0.005,
+      "diferencial_interno": -0.0038923130670131655,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0016456297511135223,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0015452314643454458,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0014474206059394623,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_inf",
+      "candidato": "M2",
+      "referencia": "B3",
+      "delta": 0.005,
+      "diferencial_interno": -0.0035133352139044174,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.001366188603043383,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0013085552951125384,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.001396018408844402,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_inf",
+      "candidato": "M2",
+      "referencia": "M1",
+      "delta": 0.005,
+      "diferencial_interno": -0.003936111070985613,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0009218031449148283,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0009885525133892519,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0010258666660032543,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_sup",
+      "candidato": "M2",
+      "referencia": "B0",
+      "delta": 0.005,
+      "diferencial_interno": -0.0037656880750527692,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0013250930622818046,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0012824971267956793,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0013701851021002888,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_sup",
+      "candidato": "M2",
+      "referencia": "B1",
+      "delta": 0.005,
+      "diferencial_interno": -0.006254859308591355,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.001463906094974993,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0013537459619810221,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0011479812238659169,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_sup",
+      "candidato": "M2",
+      "referencia": "B2",
+      "delta": 0.005,
+      "diferencial_interno": -0.004486288874568154,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0013357729928805367,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0012194307440606417,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0011362505481910341,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_sup",
+      "candidato": "M2",
+      "referencia": "B3",
+      "delta": 0.005,
+      "diferencial_interno": -0.003442989103626522,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0014115589568203268,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0013895660564663265,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0014634335600359602,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Londres",
+      "target": "u_sup",
+      "candidato": "M2",
+      "referencia": "M1",
+      "delta": 0.005,
+      "diferencial_interno": -0.00419161362545948,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0009280918304049261,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0009321191341665148,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0009980220259921276,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "d_pips",
+      "candidato": "M1",
+      "referencia": "B0",
+      "delta": 0.07564478764478764,
+      "diferencial_interno": 0.07626271054779261,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.10001009037237163,
+          "potencia": 0.2221,
+          "wilson95": [
+            0.21639305235218664,
+            0.22791368128779627
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.10114297373401056,
+          "potencia": 0.20645,
+          "wilson95": [
+            0.20089708192996814,
+            0.21211566243857083
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.09697582312785902,
+          "potencia": 0.2354,
+          "wilson95": [
+            0.22957148073426245,
+            0.2413301447466281
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "d_pips",
+      "candidato": "M1",
+      "referencia": "B1",
+      "delta": 0.07471042471042472,
+      "diferencial_interno": 0.030478926764008797,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.08900236138092395,
+          "potencia": 0.30415,
+          "wilson95": [
+            0.29781230957645133,
+            0.31056291094672483
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.08433276873024226,
+          "potencia": 0.36065,
+          "wilson95": [
+            0.3540223862596418,
+            0.3673311341891946
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0802307825344108,
+          "potencia": 0.41555,
+          "wilson95": [
+            0.4087368899665797,
+            0.4223955449232963
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "d_pips",
+      "candidato": "M1",
+      "referencia": "B2",
+      "delta": 0.07271235521235521,
+      "diferencial_interno": -0.06742647864139663,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.05291072673819398,
+          "potencia": 0.86885,
+          "wilson95": [
+            0.8641007635095513,
+            0.8734575714918603
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.04736067708168263,
+          "potencia": 0.9422,
+          "wilson95": [
+            0.9388800648970973,
+            0.9453500984148838
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.048029566612187116,
+          "potencia": 0.9495,
+          "wilson95": [
+            0.9463779703107361,
+            0.9524493892748259
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "d_pips",
+      "candidato": "M1",
+      "referencia": "B3",
+      "delta": 0.07246218606539548,
+      "diferencial_interno": -0.07968476684242345,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.01509490871041245,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.014106630437814113,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0130916818488797,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_inf",
+      "candidato": "M2",
+      "referencia": "B0",
+      "delta": 0.005,
+      "diferencial_interno": -0.005526148055822794,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.002799313690706794,
+          "potencia": 0.991,
+          "wilson95": [
+            0.9895935898246238,
+            0.9922178307682814
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0029114879495074257,
+          "potencia": 0.98295,
+          "wilson95": [
+            0.9810608734853044,
+            0.9846536388881042
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.00317525433752543,
+          "potencia": 0.9636,
+          "wilson95": [
+            0.9609141281693518,
+            0.9661078159994279
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_inf",
+      "candidato": "M2",
+      "referencia": "B1",
+      "delta": 0.005,
+      "diferencial_interno": -0.005461667669689467,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0027444591975090194,
+          "potencia": 0.9929,
+          "wilson95": [
+            0.9916379830382978,
+            0.9939727078175944
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0028767629849427608,
+          "potencia": 0.98655,
+          "wilson95": [
+            0.9848575416307004,
+            0.9880555880831043
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0031991225884842856,
+          "potencia": 0.96335,
+          "wilson95": [
+            0.9606556234386426,
+            0.9658664167481653
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_inf",
+      "candidato": "M2",
+      "referencia": "B2",
+      "delta": 0.005,
+      "diferencial_interno": -0.005665228934197744,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.002625403339298248,
+          "potencia": 0.99725,
+          "wilson95": [
+            0.9964225502305817,
+            0.9978864699116221
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0026315991568711316,
+          "potencia": 0.9959,
+          "wilson95": [
+            0.9949141579643698,
+            0.9966953806751856
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.002708450986594676,
+          "potencia": 0.99435,
+          "wilson95": [
+            0.9932120493703004,
+            0.9952980845810288
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_inf",
+      "candidato": "M2",
+      "referencia": "B3",
+      "delta": 0.005,
+      "diferencial_interno": -0.005781963130272769,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0014874242284220547,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.001452503187143402,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0014363048935291044,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_inf",
+      "candidato": "M2",
+      "referencia": "M1",
+      "delta": 0.005,
+      "diferencial_interno": -0.006020363694997496,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0015779473653395124,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0016515005490748535,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0016885612416158986,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_sup",
+      "candidato": "M2",
+      "referencia": "B0",
+      "delta": 0.005,
+      "diferencial_interno": -0.0048428366678440506,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.002407835382452519,
+          "potencia": 0.999,
+          "wilson95": [
+            0.9984558140624349,
+            0.9993525339535727
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.002491661844114667,
+          "potencia": 0.9987,
+          "wilson95": [
+            0.998095808650383,
+            0.9991126545872582
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0025718721617842264,
+          "potencia": 0.9979,
+          "wilson95": [
+            0.9971628472365731,
+            0.9984459232587578
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_sup",
+      "candidato": "M2",
+      "referencia": "B1",
+      "delta": 0.005,
+      "diferencial_interno": -0.004933522005219843,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.002360746138144657,
+          "potencia": 0.99975,
+          "wilson95": [
+            0.9994148495964674,
+            0.9998932103654561
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.002437127635914385,
+          "potencia": 0.99935,
+          "wilson95": [
+            0.9988881316487883,
+            0.9996200819419798
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.002571336560333427,
+          "potencia": 0.99875,
+          "wilson95": [
+            0.9981553047535189,
+            0.9991531392805167
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_sup",
+      "candidato": "M2",
+      "referencia": "B2",
+      "delta": 0.005,
+      "diferencial_interno": -0.004953900094483585,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0022903267426834357,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.002342813414965142,
+          "potencia": 0.99975,
+          "wilson95": [
+            0.9994148495964674,
+            0.9998932103654561
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0021331070649300587,
+          "potencia": 0.99995,
+          "wilson95": [
+            0.9997168094297738,
+            0.9999911737177268
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_sup",
+      "candidato": "M2",
+      "referencia": "B3",
+      "delta": 0.005,
+      "diferencial_interno": -0.005189432917975778,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.001482946513615393,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0013946211280757629,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0012266172906848353,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    },
+    {
+      "sesion": "Nueva York",
+      "target": "u_sup",
+      "candidato": "M2",
+      "referencia": "M1",
+      "delta": 0.005,
+      "diferencial_interno": -0.005770200635203497,
+      "soporte": [
+        259,
+        259
+      ],
+      "bloques": {
+        "5": {
+          "estado": "ok",
+          "critico": 0.0013958173264299874,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "10": {
+          "estado": "ok",
+          "critico": 0.0014244166629311268,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        },
+        "20": {
+          "estado": "ok",
+          "critico": 0.0013050872365622606,
+          "potencia": 1,
+          "wilson95": [
+            0.9998079639438954,
+            0.9999999999999999
+          ],
+          "tasa_nula_simulada": 0.00115
+        }
+      }
+    }
+  ],
+  "estado": "potencia simulada condicional; puerta externa no automatica",
+  "github_run": 49354336359,
+  "github_job": 151883933521,
+  "commit_ejecucion": "7429eee504acd4333b92c4eff3dbe9450dc17a76"
+}
