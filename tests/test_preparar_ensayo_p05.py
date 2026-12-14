@@ -1,5 +1,7 @@
 import unittest
-from caracterizacion.preparar_ensayo_p05 import entradas,resultados,FEATURES
+import tempfile
+from pathlib import Path
+from caracterizacion.preparar_ensayo_p05 import entradas,resultados,FEATURES,ejecutar
 
 def ejemplo():
     c=dict(fecha="2020-01-02",sesion="Tokio",
@@ -59,3 +61,15 @@ class TestP05(unittest.TestCase):
         c["prediccion_utc"]=c["apertura_utc"]
         with self.assertRaises(ValueError):
             entradas(c,x)
+
+    def test_integracion_fuente_congelada(self):
+        source=Path(__file__).resolve().parents[1]/"research/predictiva/p01"
+        with tempfile.TemporaryDirectory() as tmp:
+            salida=Path(tmp)/"ensayo"
+            r=ejecutar(source,salida)
+            self.assertEqual((r["agenda"],r["emision_teorica"],r["puntuables"]),(7044,7019,7013))
+            self.assertEqual([f["test"]["puntuables"] for f in r["folds"]],[778,778,781,780,780,777,781])
+            self.assertTrue(all(not f["purged_dates"] for f in r["folds"]))
+            self.assertFalse(r["reloj_confirmado"])
+            self.assertFalse(r["recepcion_historica_confirmada"])
+            self.assertEqual(set(r["sha256_salidas"]),{"entradas.csv","objetivos.csv"})
