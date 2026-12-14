@@ -1,0 +1,349 @@
+{
+  "repositorio": "manuelrinconm/svm-forex-aperturas",
+  "commit": "523ee325e1044a806504baf19b2998e593aac632",
+  "arbol": "5a755cf83d2252a4ee07967b3abcbded0fa90e7e",
+  "archivos": [
+    {
+      "ruta": ".github/workflows/test.yml",
+      "git_blob": "a7908bca59f31e9725a6e350b074924ac93ec725",
+      "bytes": 377,
+      "sha256": "e71676f9ff1b429e3896190bf9e17f7da78ab71db63961cf5bbd706403d049e4"
+    },
+    {
+      "ruta": "README.md",
+      "git_blob": "2994efb60eb29a3d6625b302a5f85e55230d9a77",
+      "bytes": 11214,
+      "sha256": "c0a6009638df2b434f6e1bb4567b6dbc6c840dab1c10c3490931dcdb3be74d9e"
+    },
+    {
+      "ruta": "analizar_aperturas.py",
+      "git_blob": "9d818c810c48d0c29b9d2f4edffe07690a3bd00b",
+      "bytes": 10659,
+      "sha256": "b5fbef3bec2fafaabb2f38163c2a2fe7e534dae5bc57b538cf558ef60aaef66a"
+    },
+    {
+      "ruta": "analizar_multianual.py",
+      "git_blob": "f4dcd2b1bb0e2923e50421ef5370d0dd5eea4eec",
+      "bytes": 9841,
+      "sha256": "6ad2400f1610ec773e416d91c16d735fb801c7f286d8f502e6de60fb849392ca"
+    },
+    {
+      "ruta": "caracterizacion/auditar_datos.py",
+      "git_blob": "a653edad5de9ecb2edc4096882f4056f6fd77e8a",
+      "bytes": 8265,
+      "sha256": "1e426aaf6b4995957e5890b815b1f068dbdd9e41c704bc1513b18cfaba73efb7"
+    },
+    {
+      "ruta": "caracterizacion/calificar_sesiones_v2.py",
+      "git_blob": "2cb7b32e627dbe58840cd8a079ab015f966638c7",
+      "bytes": 8472,
+      "sha256": "28af18cc602802300c09f59e7d0c403f9e15ff673b28863df569f78efc1b65d8"
+    },
+    {
+      "ruta": "caracterizacion/caracterizar_sesiones.py",
+      "git_blob": "6866314641305c2acec1ebc5e2042c850511dd46",
+      "bytes": 15482,
+      "sha256": "bebea37f6a41468b361b5b988e54a9c14354d3f3c8721e6ec6b39f9031d3845b"
+    },
+    {
+      "ruta": "caracterizacion/clasificar_calidad_v2.py",
+      "git_blob": "6014107931da74bd6739d4c24540a13988ef4cca",
+      "bytes": 5506,
+      "sha256": "9d5540f15cd2d149413060938c8f27fd302b36344a2fd8dcd1079e28d8d9c7f1"
+    },
+    {
+      "ruta": "caracterizacion/perfiles_sesion.py",
+      "git_blob": "abd6edbe4ca81949e4d39d3731a5cc788a60ac65",
+      "bytes": 11045,
+      "sha256": "f24fb91c813499bf8cda688744a71900f82e69944b5a5c37eb86c5d8c8225830"
+    },
+    {
+      "ruta": "caracterizacion/preparar_aperturas.py",
+      "git_blob": "28da161771f0def2c4e69629e7f9f621e9153f56",
+      "bytes": 9144,
+      "sha256": "0155e1d08287d842553af7c7550aa0bb2893b2887bb184a7958f381dbf8c27cf"
+    },
+    {
+      "ruta": "caracterizacion/preparar_estructura.py",
+      "git_blob": "7ec79ce9466903e811c4e81e3daf77b3310f85b8",
+      "bytes": 5218,
+      "sha256": "cc378ce7890d4dc24519e9db091c27e904466a3c52094c3d2b72ef2139f641ca"
+    },
+    {
+      "ruta": "construir_preapertura.py",
+      "git_blob": "85636032eca9e282fc1bd6ab806e6dee3fa41a63",
+      "bytes": 11551,
+      "sha256": "41d858aa314fdc06184fb5a68f65e271d25304fef94bcf7d1359a52c98f42b9c"
+    },
+    {
+      "ruta": "docs/CALIFICACION_DESCRIPTIVA_V2.md",
+      "git_blob": "6e893cefe6a1c73d843c226e74bef1613d6cfbf7",
+      "bytes": 4983,
+      "sha256": "b45208f969fb228ef85c87ab9ea17e099e9fe030f1fa0b5ae443991c5c1bb880"
+    },
+    {
+      "ruta": "docs/CLASIFICACION_ORDINAL_V2_1.md",
+      "git_blob": "9f6bdd618d2a857c5c0d54ed7c08090477240262",
+      "bytes": 5677,
+      "sha256": "a94a44c6a6099dde19204fe04e002d70083a89702c439f3c2084cdc57e5affed"
+    },
+    {
+      "ruta": "docs/FASE_PREDICTIVA_P01.md",
+      "git_blob": "ac93699ec46dad14aeb5383253f2473b36474fe3",
+      "bytes": 5010,
+      "sha256": "b632bf2bbdc3f7dfd12046e896f7e334d86b8171cc99da4aec708b0461728a28"
+    },
+    {
+      "ruta": "docs/FASE_PREDICTIVA_P02.md",
+      "git_blob": "3c2d7a66c1e068f69d857049fc3f3459bfe7f29e",
+      "bytes": 4839,
+      "sha256": "7ab4207b26af5a7cb6874478121c6b355678ed9cefff2ae7764ab98a18c0e133"
+    },
+    {
+      "ruta": "docs/FASE_PREDICTIVA_P03.md",
+      "git_blob": "0b833b3715d03287f0ce91971f40c6c2e9962d2b",
+      "bytes": 4278,
+      "sha256": "6c01043a60d9d6f6fb421d40d1cfdbb46a5676e801b82b7e758acfef638c547b"
+    },
+    {
+      "ruta": "docs/FASE_PREDICTIVA_P04.md",
+      "git_blob": "9510455b549aefb7876098ae27aac12600cd42df",
+      "bytes": 4958,
+      "sha256": "91da51a56c527807f6853ce54908dfe6203c525871aeb4d8e9135a69b73a6870"
+    },
+    {
+      "ruta": "docs/INFORME_MAESTRO_CARACTERIZACION_SESIONES.md",
+      "git_blob": "05685872c0147c55c44bbfd9aa8e77e73e283d9e",
+      "bytes": 12704,
+      "sha256": "bdd128d57082a8f5419163b1dd5112070ddffbbfa76ab6494979a197f42b73ac"
+    },
+    {
+      "ruta": "docs/VALIDACION_V2_Y_OBJETIVO_CANDIDATO.md",
+      "git_blob": "f674ad1302d5b743d15c2508d87846c6033fb995",
+      "bytes": 5677,
+      "sha256": "fb9cd4da755041adb9a40ac436325890a62474485f7d2831f4f7318d36e3e89b"
+    },
+    {
+      "ruta": "docs/revision_v2_1/CONCLUSIONES.md",
+      "git_blob": "803303997a4ab18d091c6e2650bc54929f9ccbca",
+      "bytes": 5053,
+      "sha256": "08daa5ca6c34082b4398cd987ef9938212d1829589b945843a244a83a2a42170"
+    },
+    {
+      "ruta": "docs/revision_v2_1/Dictamen_final_EURUSD_V2_1.pdf",
+      "git_blob": "c9dc05ace645e48ee2f2de6742837975f83a8cfb",
+      "bytes": 205916,
+      "sha256": "0bd648655a3e619fd2abd67342138b04d391e5335caa53bf661aeda80872e033"
+    },
+    {
+      "ruta": "docs/revision_v2_1/README.md",
+      "git_blob": "6c2ba462cccd27453dabc0f472fc56fdcb7aee62",
+      "bytes": 7009,
+      "sha256": "62da29e80a33c91c1d051c4b9915cd3f2a78320dd9175bff978d0ed39db16b8d"
+    },
+    {
+      "ruta": "docs/revision_v2_1/apertura_vs_sesion.csv",
+      "git_blob": "4cb05beac174a5c7bcb6f5962091371e980d8b74",
+      "bytes": 2620,
+      "sha256": "84f524b33ce66066c30b853eaa4234fcffc0a17b9cfa2d5336be986b6af8dac6"
+    },
+    {
+      "ruta": "docs/revision_v2_1/estabilidad_anual.csv",
+      "git_blob": "0496b976a6243a2727666d5bd1fc0536ad293481",
+      "bytes": 8969,
+      "sha256": "0c8a141c5a32650634218c5185a913387934567b3b0d918249d2f7194cc12171"
+    },
+    {
+      "ruta": "docs/revision_v2_1/frecuencias_anuales.csv",
+      "git_blob": "380a53c926925abc6d296ec55b640313a5e689b0",
+      "bytes": 14310,
+      "sha256": "66f9e9d66a28743ddf9fb4712f8e910283213d9fa6ccc300660d815a718ea589"
+    },
+    {
+      "ruta": "docs/revision_v2_1/manifiesto_clasificacion.json",
+      "git_blob": "f0d0de2f32bf292d7d02e6d9d308bb2a7fdb5050",
+      "bytes": 685,
+      "sha256": "a89b66a8d9f1f7c153d3365a0c60a0c7506e6f7bb72c0105efa52d8dd165fab0"
+    },
+    {
+      "ruta": "docs/revision_v2_1/manifiesto_v2.json",
+      "git_blob": "9c5a19f760f717a768cbecf25f62039e9905daeb",
+      "bytes": 1842,
+      "sha256": "0b5106dfd84377f9b7ebbfe5c6caf8ea4829bc8ca56251ed395375634776ce14"
+    },
+    {
+      "ruta": "docs/revision_v2_1/referencias_cronologicas.csv",
+      "git_blob": "22f9d5144a6b14aeeb5fbe7f690d13fa2f7901c5",
+      "bytes": 51669,
+      "sha256": "937e5003e8d5cd124440b800c49102193f69a1298f3e4c4c5e92d006c6905778"
+    },
+    {
+      "ruta": "docs/revision_v2_1/sensibilidad.csv",
+      "git_blob": "29d813299a93c1ce93b10ee968bc0d61b4a73afd",
+      "bytes": 12648,
+      "sha256": "e2e410d7201e417502af1d0e6e416ac03a27b1e673e63309d405353b1b78784e"
+    },
+    {
+      "ruta": "docs/revision_v2_1/sensibilidad_fases.csv",
+      "git_blob": "a387d6e0aa9a3f04ccfb9c6142be960d49373a02",
+      "bytes": 37750,
+      "sha256": "ee76974927d311824b694f617d6df8083862f269cea4c307e8872209c328a451"
+    },
+    {
+      "ruta": "potencial_eurusd.py",
+      "git_blob": "73a603fbc4fa8278cab0744f22bb6c87ad61e5bc",
+      "bytes": 12928,
+      "sha256": "125af6414be270d943f81b4b0efabd96a4d4b3a9000d9a43c108ecf9e49416e8"
+    },
+    {
+      "ruta": "requirements-ml.txt",
+      "git_blob": "f8c52fbb464d1ce17380b1450a954b25918e7459",
+      "bytes": 47,
+      "sha256": "cfa889a8d30e9997012f953793fae40cb3bed01d74c29f5dea7b986387bdeea2"
+    },
+    {
+      "ruta": "research/predictiva/p01/cobertura.csv",
+      "git_blob": "3caade7e95ffa37c5e38624ed0306c2c8f3232cb",
+      "bytes": 988772,
+      "sha256": "bbac826f2b3dca7672fc7dabf24bdd47a7c39aea90ba9289dcf9c63d0255876d"
+    },
+    {
+      "ruta": "research/predictiva/p01/manifiesto.json",
+      "git_blob": "264abd031d296a6a644cef57f038e413eabc9db9",
+      "bytes": 1426,
+      "sha256": "fdc41513a8e840d6b8230b4c3770b21366c0d39636c6c6330dc1a8a052eacf35"
+    },
+    {
+      "ruta": "research/predictiva/p01/objetivos_v2.csv",
+      "git_blob": "0c6bde01bbc8259011b1f484b4b970369310129b",
+      "bytes": 685833,
+      "sha256": "7518958367494bca5631235f5ddd13444d5bbd8acfa9660eef4b27741478926e"
+    },
+    {
+      "ruta": "research/predictiva/p01/predictores_candidatos.csv",
+      "git_blob": "696cd9646e377fae8f17205b80df2cb403f46ab4",
+      "bytes": 2883440,
+      "sha256": "5d1e6170747c4c6102b6f4368c402dc4cfad5fa1819cd0336cc374477a7be06c"
+    },
+    {
+      "ruta": "research/predictiva/p02/asociaciones.csv",
+      "git_blob": "b190db92be0732d640665bb9acbde65ad82cd01b",
+      "bytes": 216368,
+      "sha256": "42009c6d27c761973808a0b0c98164cec6a1e2c58a6d7a40f5082f26cd45b8c6"
+    },
+    {
+      "ruta": "research/predictiva/p02/redundancia.csv",
+      "git_blob": "b6d2941f914a5796f344244f71167a4b786330b9",
+      "bytes": 268499,
+      "sha256": "32571b06a10cc28cb20f456eec8b0db16851ac1490074329961603b9a31d3c5c"
+    },
+    {
+      "ruta": "research/predictiva/p02/resumen.json",
+      "git_blob": "e5c84184d919e2cc0bba5fc431a609e8b776a57c",
+      "bytes": 20129,
+      "sha256": "97ad07d55f620db8bdd68e7dc5a65de18b091803d5a1d8f45618c8d895e610da"
+    },
+    {
+      "ruta": "research/predictiva/p03/asociaciones.csv",
+      "git_blob": "f47407a1df7279541187bc02dba04248d22f2656",
+      "bytes": 95641,
+      "sha256": "373649ebe9702c97ac6956cca9b5c3ece235fca2390d0a7b5bb2aa70f749e03a"
+    },
+    {
+      "ruta": "research/predictiva/p03/asociaciones_derivadas.csv",
+      "git_blob": "d45b9a4b402e361d815681e8b02286a2135efdb3",
+      "bytes": 90404,
+      "sha256": "22215173f9ee0c80e56ec47fb50d18d416968c5bf7303ec232088e2b82d4caf6"
+    },
+    {
+      "ruta": "research/predictiva/p03b/manifiesto.json",
+      "git_blob": "771cc9e991ad4adc85356553e3860b9db24ddd4c",
+      "bytes": 2726,
+      "sha256": "326cc3d161c2b5a4f244cdcd97a5dc9ceabdc0e39327462597d3d92bc7e7b0eb"
+    },
+    {
+      "ruta": "research/predictiva/p03b/predictores_estructura.csv",
+      "git_blob": "db8537ded3dfa2369702496f597253d852552159",
+      "bytes": 2335598,
+      "sha256": "261ef0dd926226ee6e89f99677f9b7e26d70c40b1d9ed27ccc3e73a9424e4de9"
+    },
+    {
+      "ruta": "research/predictiva/p04/asociaciones.csv",
+      "git_blob": "c5be4049dc1d6bdf9ea4a34331fa029d52facb94",
+      "bytes": 891153,
+      "sha256": "a92c7f9364793852103e90ad1f02a3e2d6c9a5bf49a1de8d06c80d4801adbc49"
+    },
+    {
+      "ruta": "research/predictiva/p04/conjunto_actividad_forma.csv",
+      "git_blob": "182d85dcedbdc76e1a1947550f41eb927542b771",
+      "bytes": 4539,
+      "sha256": "8ed90c6d2babced781ee52b67e78b1ad6febbb1f2ee11a398086e2f0e17b40b4"
+    },
+    {
+      "ruta": "research/predictiva/p04/quintiles.csv",
+      "git_blob": "30b797154c6cfe8ec1eda44cfa203c8e9f4c8ac1",
+      "bytes": 307397,
+      "sha256": "b7cb9954f48793b05ffed0a57a21a80c5570d243944c8d06236f625c44faf5ef"
+    },
+    {
+      "ruta": "research/predictiva/p04/resumen.json",
+      "git_blob": "381ad6547f9b966be2186a0b74c6ca52c48b87ca",
+      "bytes": 22262,
+      "sha256": "9ef46cf151e677813237633fa2eeeed2e335266bc631cb2cbb1330849a97d0e8"
+    },
+    {
+      "ruta": "resumir_anual.py",
+      "git_blob": "87e7fb68eede1df6b033aedb3672b09be9e36fe4",
+      "bytes": 5772,
+      "sha256": "719cfbbdcb826d1bafcf0f63a8decd4926bdb437f55e9603e950a79bc29c0b2c"
+    },
+    {
+      "ruta": "tests/test_auditoria_sesiones.py",
+      "git_blob": "034e8e22fab75503087922ff224e55064ce9fb78",
+      "bytes": 2236,
+      "sha256": "6d8d1a8f76cdee094c82a2d63b34a9174910a305d93af3e2b46e30b154246088"
+    },
+    {
+      "ruta": "tests/test_calificar_sesiones_v2.py",
+      "git_blob": "ac997efa17984b071b10f50e7b800134f94cbd81",
+      "bytes": 2219,
+      "sha256": "6fce4a184216d494b32eacf1b82d8fe6d94a747fef8c8ac37b56edbd032a750e"
+    },
+    {
+      "ruta": "tests/test_caracterizacion_sesiones.py",
+      "git_blob": "acb0ec9148ffa44921870094d7d33daee303eb30",
+      "bytes": 3925,
+      "sha256": "dff5b69e192def6b2a176c5ac40f330aed891a397e7a980c05d69d6bf3b5f8f8"
+    },
+    {
+      "ruta": "tests/test_clasificar_calidad_v2.py",
+      "git_blob": "fff0bae76e2f1950ffda54a4fed554b7ab3a3e2f",
+      "bytes": 1435,
+      "sha256": "b4ed5e38119a1d4fe9ec9231071e77419602ff1de37504b8c505f9950ee6082c"
+    },
+    {
+      "ruta": "tests/test_perfiles_sesion.py",
+      "git_blob": "58c240e2c1f49b53626656126429b88993e46e7a",
+      "bytes": 3617,
+      "sha256": "4d98a9fd7f4e09eee5fe7bb0b0b2d18eb1eb7aa784e4293b19fe009000509e59"
+    },
+    {
+      "ruta": "tests/test_preapertura.py",
+      "git_blob": "3ec47707da56e9e1fc5486fc7655ddcdc44ad2ca",
+      "bytes": 5396,
+      "sha256": "a938594008c8af705d2a8692b4b81ef5c0616364be19bef35257af5c073672aa"
+    },
+    {
+      "ruta": "tests/test_preparar_aperturas.py",
+      "git_blob": "0138e056cc4b8dfc6a3f5d6a21aa59441c240fb2",
+      "bytes": 2285,
+      "sha256": "7dca21d88b2dc5039c16dd896af619e8b72898c788afda07a1f4dbba92b087c3"
+    },
+    {
+      "ruta": "tests/test_preparar_estructura.py",
+      "git_blob": "f7cc9ebc3fe934eb1a8b9a1882fba7fd23ef5eb6",
+      "bytes": 1926,
+      "sha256": "14b84455f62c110d91a6a76e263eca52ba22d4ffb3dc3d074a9d0f81d4fd81cf"
+    }
+  ]
+}
