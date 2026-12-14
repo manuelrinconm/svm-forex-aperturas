@@ -1,0 +1,7 @@
+# P05.0 — Resultado parcial del contraste local
+
+Fuente: salida de Ubuntu compartida por el propietario; pendiente de publicar y verificar los archivos originales de resultados. Prefijo SHA-256 77f41f977529ed9636dca7e630cdb4b9d6dd2517710bb0ccdde26f943448ec15.
+
+3 de 9 descargas externas exitosas (2016-10-31, 2024-01-08, 2024-03-11); seis fallaron por conectividad o HTTP 503. Las tres fechas están en UTC+2 bajo Helsinki. 2520/2520 OHLC exactos bajo EET_EU/inicio y UTC+2/inicio; ambas hipótesis indistinguibles en esas fechas. EET_DST_US/inicio: 840/2520; sello cierre en EET_EU: 3/2520. Evidencia fuerte de procedencia Dukascopy BID y sello de inicio en la muestra, no certificación de todo el histórico. Los 161 lunes con un único minuto ausente tienen exactamente T−121 ausente y corresponden a invierno NY; consistente con reapertura semanal.
+
+Reintentar exclusivamente fechas originales 2016-03-28 y 2024-07-08 (verano europeo), hasta tres intentos por fecha. No alterar resultados del contraste original; usar salida separada. Si se logra coincidencia estacional, registrar el alcance del contraste y las fechas fallidas; no afirmar recepción efectiva histórica. Se debe decidir explícitamente si el ensayo se limita a datos ideales o si se requiere captura prospectiva separada. No entrenar todavía ni tocar reserva 2025–2026. Autorización del propietario para entrenamiento registrada, condicionada a resolver estas puertas.
