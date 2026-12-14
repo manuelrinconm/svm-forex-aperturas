@@ -1,0 +1,272 @@
+{
+  "source": "c36d82f003c9cdbfef264e93e00f83880e13c795",
+  "estado": "Soporte de datos, no soporte de modelos ni potencia.",
+  "summary": [
+    {
+      "year": 2018,
+      "s": "Tokio",
+      "agenda": 261,
+      "emision": 260,
+      "puntuables": 260,
+      "lunes": {
+        "invierno": {
+          "agenda": 19,
+          "emision": 18,
+          "puntuables": 18
+        },
+        "verano": {
+          "agenda": 34,
+          "emision": 34,
+          "puntuables": 34
+        }
+      },
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2018,
+      "s": "Londres",
+      "agenda": 261,
+      "emision": 260,
+      "puntuables": 259,
+      "lunes": null,
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2018,
+      "s": "Nueva York",
+      "agenda": 261,
+      "emision": 259,
+      "puntuables": 259,
+      "lunes": null,
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2019,
+      "s": "Tokio",
+      "agenda": 261,
+      "emision": 260,
+      "puntuables": 260,
+      "lunes": {
+        "invierno": {
+          "agenda": 18,
+          "emision": 18,
+          "puntuables": 18
+        },
+        "verano": {
+          "agenda": 34,
+          "emision": 34,
+          "puntuables": 34
+        }
+      },
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2019,
+      "s": "Londres",
+      "agenda": 261,
+      "emision": 260,
+      "puntuables": 259,
+      "lunes": null,
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2019,
+      "s": "Nueva York",
+      "agenda": 261,
+      "emision": 259,
+      "puntuables": 259,
+      "lunes": null,
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2020,
+      "s": "Tokio",
+      "agenda": 262,
+      "emision": 261,
+      "puntuables": 261,
+      "lunes": {
+        "invierno": {
+          "agenda": 18,
+          "emision": 18,
+          "puntuables": 18
+        },
+        "verano": {
+          "agenda": 34,
+          "emision": 34,
+          "puntuables": 34
+        }
+      },
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2020,
+      "s": "Londres",
+      "agenda": 262,
+      "emision": 261,
+      "puntuables": 260,
+      "lunes": null,
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2020,
+      "s": "Nueva York",
+      "agenda": 262,
+      "emision": 260,
+      "puntuables": 260,
+      "lunes": null,
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2021,
+      "s": "Tokio",
+      "agenda": 261,
+      "emision": 260,
+      "puntuables": 260,
+      "lunes": {
+        "invierno": {
+          "agenda": 18,
+          "emision": 18,
+          "puntuables": 18
+        },
+        "verano": {
+          "agenda": 34,
+          "emision": 34,
+          "puntuables": 34
+        }
+      },
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2021,
+      "s": "Londres",
+      "agenda": 261,
+      "emision": 260,
+      "puntuables": 260,
+      "lunes": null,
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2021,
+      "s": "Nueva York",
+      "agenda": 261,
+      "emision": 260,
+      "puntuables": 260,
+      "lunes": null,
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2022,
+      "s": "Tokio",
+      "agenda": 260,
+      "emision": 260,
+      "puntuables": 260,
+      "lunes": {
+        "invierno": {
+          "agenda": 18,
+          "emision": 18,
+          "puntuables": 18
+        },
+        "verano": {
+          "agenda": 34,
+          "emision": 34,
+          "puntuables": 34
+        }
+      },
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2022,
+      "s": "Londres",
+      "agenda": 260,
+      "emision": 260,
+      "puntuables": 260,
+      "lunes": null,
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2022,
+      "s": "Nueva York",
+      "agenda": 260,
+      "emision": 260,
+      "puntuables": 260,
+      "lunes": null,
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2023,
+      "s": "Tokio",
+      "agenda": 260,
+      "emision": 259,
+      "puntuables": 259,
+      "lunes": {
+        "invierno": {
+          "agenda": 18,
+          "emision": 17,
+          "puntuables": 17
+        },
+        "verano": {
+          "agenda": 34,
+          "emision": 34,
+          "puntuables": 34
+        }
+      },
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2023,
+      "s": "Londres",
+      "agenda": 260,
+      "emision": 260,
+      "puntuables": 259,
+      "lunes": null,
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2023,
+      "s": "Nueva York",
+      "agenda": 260,
+      "emision": 259,
+      "puntuables": 259,
+      "lunes": null,
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2024,
+      "s": "Tokio",
+      "agenda": 262,
+      "emision": 261,
+      "puntuables": 261,
+      "lunes": {
+        "invierno": {
+          "agenda": 19,
+          "emision": 18,
+          "puntuables": 18
+        },
+        "verano": {
+          "agenda": 34,
+          "emision": 34,
+          "puntuables": 34
+        }
+      },
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2024,
+      "s": "Londres",
+      "agenda": 262,
+      "emision": 261,
+      "puntuables": 260,
+      "lunes": null,
+      "soporte_preliminar": true
+    },
+    {
+      "year": 2024,
+      "s": "Nueva York",
+      "agenda": 262,
+      "emision": 260,
+      "puntuables": 260,
+      "lunes": null,
+      "soporte_preliminar": true
+    }
+  ]
+}
