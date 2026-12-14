@@ -1,0 +1,178 @@
+{
+  "version": "P05.1-previo",
+  "source": "c36d82f003c9cdbfef264e93e00f83880e13c795",
+  "periodo": "2016-2024",
+  "clock": "provisional EET/inicio, recepcion no acreditada",
+  "features": [
+    "A30",
+    "R",
+    "E30",
+    "X30"
+  ],
+  "total": {
+    "agenda": 7044,
+    "emision_teorica": 7019,
+    "objetivo_observable": 7014,
+    "puntuables": 7013
+  },
+  "by_session": {
+    "Tokio": {
+      "agenda": 2348,
+      "emision_teorica": 2341,
+      "objetivo_observable": 2342,
+      "puntuables": 2341
+    },
+    "Londres": {
+      "agenda": 2348,
+      "emision_teorica": 2342,
+      "objetivo_observable": 2336,
+      "puntuables": 2336
+    },
+    "Nueva York": {
+      "agenda": 2348,
+      "emision_teorica": 2336,
+      "objetivo_observable": 2336,
+      "puntuables": 2336
+    }
+  },
+  "folds": [
+    {
+      "year": 2018,
+      "role": "interno inicial",
+      "train": {
+        "agenda": 1563,
+        "emision_teorica": 1559,
+        "objetivo_observable": 1558,
+        "puntuables": 1558
+      },
+      "test": {
+        "agenda": 783,
+        "emision_teorica": 779,
+        "objetivo_observable": 778,
+        "puntuables": 778
+      },
+      "purged_dates": [],
+      "last_train_label": "2017-12-29T13:30:00.000Z",
+      "first_test_input": "2017-12-31T22:59:00.000Z"
+    },
+    {
+      "year": 2019,
+      "role": "interno inicial",
+      "train": {
+        "agenda": 2346,
+        "emision_teorica": 2338,
+        "objetivo_observable": 2336,
+        "puntuables": 2336
+      },
+      "test": {
+        "agenda": 783,
+        "emision_teorica": 779,
+        "objetivo_observable": 778,
+        "puntuables": 778
+      },
+      "purged_dates": [],
+      "last_train_label": "2018-12-31T13:30:00.000Z",
+      "first_test_input": "2018-12-31T22:59:00.000Z"
+    },
+    {
+      "year": 2020,
+      "role": "externo retrospectivo y validacion interna posterior",
+      "train": {
+        "agenda": 3129,
+        "emision_teorica": 3117,
+        "objetivo_observable": 3114,
+        "puntuables": 3114
+      },
+      "test": {
+        "agenda": 786,
+        "emision_teorica": 782,
+        "objetivo_observable": 781,
+        "puntuables": 781
+      },
+      "purged_dates": [],
+      "last_train_label": "2019-12-31T13:30:00.000Z",
+      "first_test_input": "2019-12-31T22:59:00.000Z"
+    },
+    {
+      "year": 2021,
+      "role": "externo retrospectivo y validacion interna posterior",
+      "train": {
+        "agenda": 3915,
+        "emision_teorica": 3899,
+        "objetivo_observable": 3895,
+        "puntuables": 3895
+      },
+      "test": {
+        "agenda": 783,
+        "emision_teorica": 780,
+        "objetivo_observable": 780,
+        "puntuables": 780
+      },
+      "purged_dates": [],
+      "last_train_label": "2020-12-31T13:30:00.000Z",
+      "first_test_input": "2020-12-31T22:59:00.000Z"
+    },
+    {
+      "year": 2022,
+      "role": "externo retrospectivo y validacion interna posterior",
+      "train": {
+        "agenda": 4698,
+        "emision_teorica": 4679,
+        "objetivo_observable": 4675,
+        "puntuables": 4675
+      },
+      "test": {
+        "agenda": 780,
+        "emision_teorica": 780,
+        "objetivo_observable": 780,
+        "puntuables": 780
+      },
+      "purged_dates": [],
+      "last_train_label": "2021-12-31T13:30:00.000Z",
+      "first_test_input": "2022-01-02T22:59:00.000Z"
+    },
+    {
+      "year": 2023,
+      "role": "externo retrospectivo y validacion interna posterior",
+      "train": {
+        "agenda": 5478,
+        "emision_teorica": 5459,
+        "objetivo_observable": 5455,
+        "puntuables": 5455
+      },
+      "test": {
+        "agenda": 780,
+        "emision_teorica": 778,
+        "objetivo_observable": 778,
+        "puntuables": 777
+      },
+      "purged_dates": [],
+      "last_train_label": "2022-12-30T13:30:00.000Z",
+      "first_test_input": "2023-01-01T22:59:00.000Z"
+    },
+    {
+      "year": 2024,
+      "role": "externo retrospectivo y validacion interna posterior",
+      "train": {
+        "agenda": 6258,
+        "emision_teorica": 6237,
+        "objetivo_observable": 6233,
+        "puntuables": 6232
+      },
+      "test": {
+        "agenda": 786,
+        "emision_teorica": 782,
+        "objetivo_observable": 781,
+        "puntuables": 781
+      },
+      "purged_dates": [],
+      "last_train_label": "2023-12-29T13:30:00.000Z",
+      "first_test_input": "2023-12-31T22:59:00.000Z"
+    }
+  ],
+  "notes": [
+    "Verificacion de mascaras y limites desde derivados P01, no certificacion de datos brutos.",
+    "Purga conservadora por fecha UTC: envolvente entrada a fin de etiqueta; sin ajuste ni transformacion aprendida.",
+    "No se exportan predicciones ni modelos; no se toca reserva."
+  ]
+}
