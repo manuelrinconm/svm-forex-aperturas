@@ -13,7 +13,9 @@ class TestEstructura(unittest.TestCase):
     def test_monotona(self):
         b=[(100000+i,100001+i,100000+i,100001+i) for i in range(30)]
         r=estructura(b)
-        self.assertEqual(r["pre30_forma_inf"],1.)
+        # Cota conservadora V2 incluye el rango intravela de un tick.
+        self.assertAlmostEqual(r["pre30_forma_inf"],30/31)
+        self.assertEqual(r["pre30_retroceso_sup_pips"],0.1)
         self.assertEqual(r["pre30_forma_sup"],1.)
         self.assertAlmostEqual(r["pre30_concentracion_actividad"],1/6)
         self.assertEqual(r["pre30_persistencia_5m"],1.)
