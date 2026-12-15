@@ -1,0 +1,22 @@
+{
+  "version": "P06-v1",
+  "estado": "ratificado_para_p061",
+  "fecha": "2026-12-15",
+  "contrato_sha256": "2ed87ed5c367f477bf61add67d124dcb5804f5b354370caacd638b6575d69447",
+  "historico_autorizado": [
+    2016,
+    2019
+  ],
+  "idealizado": true,
+  "reloj_confirmado": false,
+  "recepcion_confirmada": false,
+  "permisos": {
+    "preparacion_p061": true,
+    "entrenamiento_p062": false,
+    "potencia_p063": false,
+    "evaluacion_externa": false,
+    "reserva": false,
+    "backtesting": false
+  },
+  "documento": "docs/P06_0_RATIFICACION_P061.md"
+}
