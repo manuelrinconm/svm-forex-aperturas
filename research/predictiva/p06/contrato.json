@@ -1,0 +1,163 @@
+{
+  "version": "P06-v1-propuesta",
+  "estado": "propuesto",
+  "ratificado": false,
+  "alcance": "P06.0 exclusivamente sintetico",
+  "fuente": {
+    "commit": "c36d82f003c9cdbfef264e93e00f83880e13c795",
+    "sha256": {
+      "cobertura.csv": "bbac826f2b3dca7672fc7dabf24bdd47a7c39aea90ba9289dcf9c63d0255876d",
+      "predictores_candidatos.csv": "5d1e6170747c4c6102b6f4368c402dc4cfad5fa1819cd0336cc374477a7be06c",
+      "objetivos_v2.csv": "7518958367494bca5631235f5ddd13444d5bbd8acfa9660eef4b27741478926e"
+    },
+    "reloj": "Europe/Helsinki",
+    "sello": "inicio",
+    "reloj_confirmado": false,
+    "recepcion_confirmada": false
+  },
+  "plazas": {
+    "Tokio": {
+      "zona": "Asia/Tokyo",
+      "hora": "09:00",
+      "a_pips": "11/2",
+      "b_pips": "23/5",
+      "n_anclaje": 520
+    },
+    "Londres": {
+      "zona": "Europe/London",
+      "hora": "08:00",
+      "a_pips": "10",
+      "b_pips": "17/2",
+      "n_anclaje": 519
+    },
+    "Nueva York": {
+      "zona": "America/New_York",
+      "hora": "08:00",
+      "a_pips": "113/15",
+      "b_pips": "77/10",
+      "n_anclaje": 519
+    }
+  },
+  "anclas": {
+    "periodo": [
+      2016,
+      2017
+    ],
+    "a": "cuantil 2/3 de d, interpolacion lineal",
+    "b": "mediana m_sup condicionada a d>0",
+    "estado": "valores reportados por Astra, verificar desde fuente solo en P06.1 autorizada"
+  },
+  "corte_minutos_antes": 1,
+  "ventana": 60,
+  "horizonte": 30,
+  "variables": [
+    "A30",
+    "R",
+    "E30",
+    "X30"
+  ],
+  "modelos": {
+    "P0": "Jeffreys",
+    "P1": "terciles A30, fallback n<30",
+    "P2": "logistica ridge actividad",
+    "P3": "P2 + E30 + X30",
+    "lambda": "0.01",
+    "gradiente_max": "0.0000001",
+    "iteraciones_max": 5000
+  },
+  "seleccion": {
+    "memoria": 60,
+    "superiores_max": 11,
+    "objetivo": "0.20",
+    "min": "0.15",
+    "max": "0.25",
+    "diferencia_max": "0.02",
+    "empate": "SHA256 UTF8 P06-v1|plaza|T_UTC ISO Z segundos",
+    "calentamiento": "excluir de G1/G2 y prevalencia comparada; incluir en Brier; propuesta de aclaracion"
+  },
+  "inferencia": {
+    "delta_ppv": "0.05",
+    "brier_margen": "0",
+    "alpha": "0.05",
+    "metodo": "max p de cuatro componentes por plaza; Holm entre tres",
+    "replicas": 49999,
+    "bloques": [
+      5,
+      10,
+      20,
+      60
+    ],
+    "semilla_base": 60600,
+    "potencia_min": "0.80",
+    "simulacion_inicial": 10000,
+    "escenario_ppv": "0.10",
+    "escenario_brier": "0.0025",
+    "error_familiar_max": "0.05",
+    "wilson_superior_max": "0.055",
+    "presupuesto_computo": "pendiente de dimensionar antes de P06.3"
+  },
+  "soporte": {
+    "min_pares": 200,
+    "min_agenda": "0.90",
+    "min_lunes_tokio": "0.80"
+  },
+  "permisos": {
+    "historico": false,
+    "entrenamiento": false,
+    "evaluacion_externa": false,
+    "reserva": false,
+    "backtesting": false
+  },
+  "tablas": {
+    "clave": [
+      "fecha_local",
+      "plaza",
+      "apertura_utc"
+    ],
+    "entrada": [
+      "clave",
+      "fuente",
+      "corte_utc",
+      "cobertura_previa",
+      "A30",
+      "R",
+      "E30",
+      "X30"
+    ],
+    "emision": [
+      "clave",
+      "metodo",
+      "version",
+      "corte_ajuste",
+      "corte_utc",
+      "p_inf_cruda",
+      "p_sup_cruda",
+      "p_inf",
+      "p_sup",
+      "historia_previa",
+      "desempate",
+      "estado",
+      "sello"
+    ],
+    "resultado": [
+      "clave",
+      "madurez_utc",
+      "d",
+      "m_inf",
+      "m_sup",
+      "u_inf",
+      "u_sup",
+      "Y_inf",
+      "Y_sup",
+      "estado"
+    ],
+    "evaluacion": [
+      "clave",
+      "metodo",
+      "sello",
+      "resultado",
+      "soporte_seleccion",
+      "soporte_probabilidad"
+    ]
+  }
+}
