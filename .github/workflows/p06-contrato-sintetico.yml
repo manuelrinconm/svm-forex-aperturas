@@ -6,6 +6,8 @@ on:
       - '.github/workflows/p06-contrato-sintetico.yml'
       - 'caracterizacion/contrato_p06.py'
       - 'tests/test_contrato_p06.py'
+      - 'caracterizacion/controles_p06.py'
+      - 'tests/test_controles_p06.py'
       - 'research/predictiva/p06/contrato.json'
 permissions:
   contents: read
@@ -19,6 +21,8 @@ jobs:
           sparse-checkout: |
             caracterizacion/contrato_p06.py
             tests/test_contrato_p06.py
+            caracterizacion/controles_p06.py
+            tests/test_controles_p06.py
             research/predictiva/p06/contrato.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
@@ -39,4 +43,4 @@ jobs:
           assert {p:(Fraction(v['a_pips']),Fraction(v['b_pips'])) for p,v in c['plazas'].items()}==ANCHORS
           PY
       - name: Pruebas exclusivamente sinteticas
-        run: python -m unittest discover -s tests -p 'test_contrato_p06.py' -v
+        run: python -m unittest discover -s tests -p 'test_cont*06.py' -v
