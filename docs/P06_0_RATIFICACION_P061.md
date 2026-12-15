@@ -1,0 +1,8 @@
+# P06.0 — Ratificación y autorización de preparación P06.1
+
+15 diciembre 2026. El propietario respondió «autorizo» a la solicitud expresa de ratificar la configuración experimental y comenzar P06.1 con datos 2016–2019. Queda aprobada la versión propuesta en [contrato.json](../research/predictiva/p06/contrato.json), SHA-256 2ed87ed5c367f477bf61add67d124dcb5804f5b354370caacd638b6575d69447, y su aclaración de población común posterior a calentamiento. Se conserva el archivo original sin editar para reproducir P06.0; el permiso efectivo se registra por separado en [autorizacion_p061.json](../research/predictiva/p06/autorizacion_p061.json).
+
+- Objetivo experimental: evento conjunto de amplitud y retroceso absoluto acotado, con etiquetas anidadas; anclas Astra 2016–2017 fijas; 60 minutos previos, corte T−1, horizonte 30; A30/R/E30/X30, P0–P3, lambda .01, memoria 60, cuota 20%, tolerancia 15–25%, diferencia de cuotas <=2 puntos, margen estricto >5 puntos porcentuales, Brier superior a controles.
+- Alcance idealizado, sin certificar reloj ni recepción. P06.1 sólo prepara y verifica derivados P01 de 2016–2019. Verificación de hashes puede leer bytes de los archivos P01 completos (2016–24), sin interpretar filas de años posteriores. No acceso a fuente original ni a reserva 2025–26.
+- P06.2 entrenamiento no autorizado todavía; P06.3 potencia y presupuesto pendientes; P06.4 y P05.5 cerradas. No operaciones ni backtesting.
+- Si difieren anclas, recuentos o claves, detener y documentar; no cambiar umbrales.
