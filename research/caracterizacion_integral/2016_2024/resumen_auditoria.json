@@ -1,0 +1,428 @@
+{
+  "meta": {
+    "archivo": "prefijo.csv",
+    "lado": "BID (declarado)",
+    "zona": "Europe/Helsinki",
+    "sello": "inicio",
+    "inicio": "2016-01-01",
+    "fin": "2024-12-31",
+    "primera_utc": "2016-01-03T22:00:00+00:00",
+    "ultima_utc": "2024-12-31T21:59:00+00:00",
+    "sha256_prefijo": "77f41f977529ed9636dca7e630cdb4b9d6dd2517710bb0ccdde26f943448ec15",
+    "bytes_prefijo": 198495104,
+    "volumen_usado": false,
+    "reserva": "No se interpretan precios posteriores al límite",
+    "notas": [
+      "Zona EET/EEST y sello de inicio son convenciones pendientes de confirmación del proveedor.",
+      "Sesiones de lunes a viernes, nueve horas locales desde el ancla; cierres convencionales.",
+      "Ausentes no equivalen necesariamente a errores: incluyen festivos y cierres del proveedor.",
+      "Las sesiones solapadas comparten barras; las coberturas no representan minutos independientes.",
+      "El hash corresponde al prefijo leído, no al archivo íntegro."
+    ]
+  },
+  "archivo": {
+    "total": {
+      "filas": 3367377,
+      "minutos_unicos": 3367377,
+      "minutos_validos": 3367370,
+      "minutos_invalidos": 7,
+      "filas_ohlc_invalidas": 7,
+      "filas_duplicadas": 0,
+      "minutos_duplicados_identicos": 0,
+      "minutos_duplicados_conflictivos": 0
+    },
+    "por_anio": {
+      "2016": {
+        "filas": 374400,
+        "minutos_unicos": 374400,
+        "minutos_validos": 374400,
+        "minutos_invalidos": 0,
+        "filas_ohlc_invalidas": 0,
+        "filas_duplicadas": 0,
+        "minutos_duplicados_identicos": 0,
+        "minutos_duplicados_conflictivos": 0
+      },
+      "2017": {
+        "filas": 373560,
+        "minutos_unicos": 373560,
+        "minutos_validos": 373560,
+        "minutos_invalidos": 0,
+        "filas_ohlc_invalidas": 0,
+        "filas_duplicadas": 0,
+        "minutos_duplicados_identicos": 0,
+        "minutos_duplicados_conflictivos": 0
+      },
+      "2018": {
+        "filas": 373560,
+        "minutos_unicos": 373560,
+        "minutos_validos": 373560,
+        "minutos_invalidos": 0,
+        "filas_ohlc_invalidas": 0,
+        "filas_duplicadas": 0,
+        "minutos_duplicados_identicos": 0,
+        "minutos_duplicados_conflictivos": 0
+      },
+      "2019": {
+        "filas": 373560,
+        "minutos_unicos": 373560,
+        "minutos_validos": 373560,
+        "minutos_invalidos": 0,
+        "filas_ohlc_invalidas": 0,
+        "filas_duplicadas": 0,
+        "minutos_duplicados_identicos": 0,
+        "minutos_duplicados_conflictivos": 0
+      },
+      "2020": {
+        "filas": 375000,
+        "minutos_unicos": 375000,
+        "minutos_validos": 374998,
+        "minutos_invalidos": 2,
+        "filas_ohlc_invalidas": 2,
+        "filas_duplicadas": 0,
+        "minutos_duplicados_identicos": 0,
+        "minutos_duplicados_conflictivos": 0
+      },
+      "2021": {
+        "filas": 374400,
+        "minutos_unicos": 374400,
+        "minutos_validos": 374400,
+        "minutos_invalidos": 0,
+        "filas_ohlc_invalidas": 0,
+        "filas_duplicadas": 0,
+        "minutos_duplicados_identicos": 0,
+        "minutos_duplicados_conflictivos": 0
+      },
+      "2022": {
+        "filas": 374400,
+        "minutos_unicos": 374400,
+        "minutos_validos": 374397,
+        "minutos_invalidos": 3,
+        "filas_ohlc_invalidas": 3,
+        "filas_duplicadas": 0,
+        "minutos_duplicados_identicos": 0,
+        "minutos_duplicados_conflictivos": 0
+      },
+      "2023": {
+        "filas": 373497,
+        "minutos_unicos": 373497,
+        "minutos_validos": 373495,
+        "minutos_invalidos": 2,
+        "filas_ohlc_invalidas": 2,
+        "filas_duplicadas": 0,
+        "minutos_duplicados_identicos": 0,
+        "minutos_duplicados_conflictivos": 0
+      },
+      "2024": {
+        "filas": 375000,
+        "minutos_unicos": 375000,
+        "minutos_validos": 375000,
+        "minutos_invalidos": 0,
+        "filas_ohlc_invalidas": 0,
+        "filas_duplicadas": 0,
+        "minutos_duplicados_identicos": 0,
+        "minutos_duplicados_conflictivos": 0
+      }
+    }
+  },
+  "cobertura_total": {
+    "sesiones": 7044,
+    "completas": 6998,
+    "sin_barras": 30,
+    "minutos_esperados": 3803760,
+    "minutos_validos": 3787189,
+    "minutos_invalidos": 9,
+    "minutos_ausentes": 16562
+  },
+  "por_sesion": {
+    "Tokio": {
+      "sesiones": 2348,
+      "completas": 2334,
+      "sin_barras": 6,
+      "minutos_esperados": 1267920,
+      "minutos_validos": 1264317,
+      "minutos_invalidos": 2,
+      "minutos_ausentes": 3601
+    },
+    "Londres": {
+      "sesiones": 2348,
+      "completas": 2333,
+      "sin_barras": 12,
+      "minutos_esperados": 1267920,
+      "minutos_validos": 1261437,
+      "minutos_invalidos": 3,
+      "minutos_ausentes": 6480
+    },
+    "Nueva York": {
+      "sesiones": 2348,
+      "completas": 2331,
+      "sin_barras": 12,
+      "minutos_esperados": 1267920,
+      "minutos_validos": 1261435,
+      "minutos_invalidos": 4,
+      "minutos_ausentes": 6481
+    }
+  },
+  "por_anio": {
+    "2016": {
+      "Tokio": {
+        "sesiones": 261,
+        "completas": 260,
+        "sin_barras": 1,
+        "minutos_esperados": 140940,
+        "minutos_validos": 140400,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 540
+      },
+      "Londres": {
+        "sesiones": 261,
+        "completas": 260,
+        "sin_barras": 1,
+        "minutos_esperados": 140940,
+        "minutos_validos": 140400,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 540
+      },
+      "Nueva York": {
+        "sesiones": 261,
+        "completas": 260,
+        "sin_barras": 1,
+        "minutos_esperados": 140940,
+        "minutos_validos": 140400,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 540
+      }
+    },
+    "2017": {
+      "Tokio": {
+        "sesiones": 260,
+        "completas": 259,
+        "sin_barras": 0,
+        "minutos_esperados": 140400,
+        "minutos_validos": 140340,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 60
+      },
+      "Londres": {
+        "sesiones": 260,
+        "completas": 259,
+        "sin_barras": 1,
+        "minutos_esperados": 140400,
+        "minutos_validos": 139860,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 540
+      },
+      "Nueva York": {
+        "sesiones": 260,
+        "completas": 259,
+        "sin_barras": 1,
+        "minutos_esperados": 140400,
+        "minutos_validos": 139860,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 540
+      }
+    },
+    "2018": {
+      "Tokio": {
+        "sesiones": 261,
+        "completas": 259,
+        "sin_barras": 1,
+        "minutos_esperados": 140940,
+        "minutos_validos": 140340,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 600
+      },
+      "Londres": {
+        "sesiones": 261,
+        "completas": 259,
+        "sin_barras": 2,
+        "minutos_esperados": 140940,
+        "minutos_validos": 139860,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 1080
+      },
+      "Nueva York": {
+        "sesiones": 261,
+        "completas": 259,
+        "sin_barras": 2,
+        "minutos_esperados": 140940,
+        "minutos_validos": 139860,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 1080
+      }
+    },
+    "2019": {
+      "Tokio": {
+        "sesiones": 261,
+        "completas": 259,
+        "sin_barras": 1,
+        "minutos_esperados": 140940,
+        "minutos_validos": 140340,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 600
+      },
+      "Londres": {
+        "sesiones": 261,
+        "completas": 259,
+        "sin_barras": 2,
+        "minutos_esperados": 140940,
+        "minutos_validos": 139860,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 1080
+      },
+      "Nueva York": {
+        "sesiones": 261,
+        "completas": 259,
+        "sin_barras": 2,
+        "minutos_esperados": 140940,
+        "minutos_validos": 139860,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 1080
+      }
+    },
+    "2020": {
+      "Tokio": {
+        "sesiones": 262,
+        "completas": 260,
+        "sin_barras": 1,
+        "minutos_esperados": 141480,
+        "minutos_validos": 140880,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 600
+      },
+      "Londres": {
+        "sesiones": 262,
+        "completas": 258,
+        "sin_barras": 2,
+        "minutos_esperados": 141480,
+        "minutos_validos": 140398,
+        "minutos_invalidos": 2,
+        "minutos_ausentes": 1080
+      },
+      "Nueva York": {
+        "sesiones": 262,
+        "completas": 259,
+        "sin_barras": 2,
+        "minutos_esperados": 141480,
+        "minutos_validos": 140399,
+        "minutos_invalidos": 1,
+        "minutos_ausentes": 1080
+      }
+    },
+    "2021": {
+      "Tokio": {
+        "sesiones": 261,
+        "completas": 260,
+        "sin_barras": 1,
+        "minutos_esperados": 140940,
+        "minutos_validos": 140400,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 540
+      },
+      "Londres": {
+        "sesiones": 261,
+        "completas": 260,
+        "sin_barras": 1,
+        "minutos_esperados": 140940,
+        "minutos_validos": 140400,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 540
+      },
+      "Nueva York": {
+        "sesiones": 261,
+        "completas": 260,
+        "sin_barras": 1,
+        "minutos_esperados": 140940,
+        "minutos_validos": 140400,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 540
+      }
+    },
+    "2022": {
+      "Tokio": {
+        "sesiones": 260,
+        "completas": 259,
+        "sin_barras": 0,
+        "minutos_esperados": 140400,
+        "minutos_validos": 140399,
+        "minutos_invalidos": 1,
+        "minutos_ausentes": 0
+      },
+      "Londres": {
+        "sesiones": 260,
+        "completas": 259,
+        "sin_barras": 0,
+        "minutos_esperados": 140400,
+        "minutos_validos": 140399,
+        "minutos_invalidos": 1,
+        "minutos_ausentes": 0
+      },
+      "Nueva York": {
+        "sesiones": 260,
+        "completas": 258,
+        "sin_barras": 0,
+        "minutos_esperados": 140400,
+        "minutos_validos": 140398,
+        "minutos_invalidos": 2,
+        "minutos_ausentes": 0
+      }
+    },
+    "2023": {
+      "Tokio": {
+        "sesiones": 260,
+        "completas": 258,
+        "sin_barras": 0,
+        "minutos_esperados": 140400,
+        "minutos_validos": 140338,
+        "minutos_invalidos": 1,
+        "minutos_ausentes": 61
+      },
+      "Londres": {
+        "sesiones": 260,
+        "completas": 259,
+        "sin_barras": 1,
+        "minutos_esperados": 140400,
+        "minutos_validos": 139860,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 540
+      },
+      "Nueva York": {
+        "sesiones": 260,
+        "completas": 257,
+        "sin_barras": 1,
+        "minutos_esperados": 140400,
+        "minutos_validos": 139858,
+        "minutos_invalidos": 1,
+        "minutos_ausentes": 541
+      }
+    },
+    "2024": {
+      "Tokio": {
+        "sesiones": 262,
+        "completas": 260,
+        "sin_barras": 1,
+        "minutos_esperados": 141480,
+        "minutos_validos": 140880,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 600
+      },
+      "Londres": {
+        "sesiones": 262,
+        "completas": 260,
+        "sin_barras": 2,
+        "minutos_esperados": 141480,
+        "minutos_validos": 140400,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 1080
+      },
+      "Nueva York": {
+        "sesiones": 262,
+        "completas": 260,
+        "sin_barras": 2,
+        "minutos_esperados": 141480,
+        "minutos_validos": 140400,
+        "minutos_invalidos": 0,
+        "minutos_ausentes": 1080
+      }
+    }
+  }
+}
