@@ -1,0 +1,50 @@
+name: P06.2 piloto probabilistico autorizado
+on:
+  push:
+    branches: [research/caracterizacion-sesiones]
+    paths: ['.github/workflows/p062-piloto.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  piloto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            caracterizacion/contrato_p06.py
+            caracterizacion/controles_p06.py
+            caracterizacion/piloto_p062.py
+            tests/test_piloto_p062.py
+            tests/test_contrato_p06.py
+            tests/test_controles_p06.py
+            requirements-ml.txt
+            docs/P06_2_AUTORIZACION_PILOTO.md
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-ml.txt
+      - name: Pruebas previas sin historico
+        run: |
+          test ! -e research/predictiva/p01
+          python -m unittest discover -s tests -p 'test_cont*06.py' -v
+          python -m unittest discover -s tests -p 'test_piloto_p062.py' -v
+      - uses: actions/download-artifact@v4
+        with:
+          name: p061-etiquetas
+          run-id: 49600266240
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: preparado
+      - name: Ajuste interno 2018-2019
+        run: python -m caracterizacion.piloto_p062 --source preparado --out outputs/p062
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p062-piloto
+          path: outputs/p062/
+          retention-days: 30
