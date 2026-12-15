@@ -1,0 +1,42 @@
+name: P06.0 contrato sintetico
+on:
+  push:
+    branches: [research/caracterizacion-sesiones]
+    paths:
+      - '.github/workflows/p06-contrato-sintetico.yml'
+      - 'caracterizacion/contrato_p06.py'
+      - 'tests/test_contrato_p06.py'
+      - 'research/predictiva/p06/contrato.json'
+permissions:
+  contents: read
+jobs:
+  contrato:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            caracterizacion/contrato_p06.py
+            tests/test_contrato_p06.py
+            research/predictiva/p06/contrato.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Contrato propuesto e integridad
+        run: |
+          test ! -e research/predictiva/p01
+          sha256sum research/predictiva/p06/contrato.json
+          python - <<'PY'
+          import json
+          from fractions import Fraction
+          from caracterizacion.contrato_p06 import ANCHORS
+          with open('research/predictiva/p06/contrato.json') as f:
+              c=json.load(f)
+          assert c['estado']=='propuesto' and not c['ratificado']
+          assert not any(c['permisos'].values())
+          assert {p:(Fraction(v['a_pips']),Fraction(v['b_pips'])) for p,v in c['plazas'].items()}==ANCHORS
+          PY
+      - name: Pruebas exclusivamente sinteticas
+        run: python -m unittest discover -s tests -p 'test_contrato_p06.py' -v
