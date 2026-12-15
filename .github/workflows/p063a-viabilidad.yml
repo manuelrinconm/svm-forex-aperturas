@@ -1,0 +1,46 @@
+name: P06.3A viabilidad condicional
+on:
+  push:
+    branches: [research/caracterizacion-sesiones]
+    paths: ['.github/workflows/p063a-viabilidad.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  viabilidad:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            caracterizacion/contrato_p06.py
+            caracterizacion/controles_p06.py
+            caracterizacion/viabilidad_p063a.py
+            tests/test_viabilidad_p063a.py
+            requirements-ml.txt
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-ml.txt
+      - name: Pruebas sinteticas
+        run: |
+          test ! -e research/predictiva/p01
+          python -m unittest discover -s tests -p 'test_viabilidad_p063a.py' -v
+      - uses: actions/download-artifact@v4
+        with:
+          name: p062-piloto
+          run-id: 49601628680
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: piloto
+      - name: Diagnostico y planificacion condicional
+        run: python -m caracterizacion.viabilidad_p063a --source piloto --out outputs/p063a
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p063a-diagnostico
+          path: outputs/p063a/
+          retention-days: 30
