@@ -52,6 +52,7 @@ def label(plaza,d_ticks,lo_ticks,hi_ticks,complete=True):
 def prewindow(t,bars,require_receipt=False):
     """Synthetic (UTC start, valid flag, receipt UTC or None) triples."""
     iso(t)
+    bars=list(bars)
     c=t-MIN
     expected={c-i*MIN for i in range(1,61)}
     seen=set()
@@ -103,6 +104,11 @@ class Selector:
             raise ValueError("Synthetic pilot scope")
         if set(features)!=set(FEATURES) or not all(math.isfinite(v) for v in features.values()):
             raise ValueError("Forbidden or missing input")
+        iso(t)
+        iso(cut_fit)
+        local=t.astimezone(ZoneInfo(CLOCK[plaza][0])).date()
+        if anchor(local,plaza)[0]!=t:
+            raise ValueError("Not a scheduled opening")
         if cut_fit>t-MIN:
             raise ValueError("Immature fit")
         k=(plaza,method)
@@ -130,6 +136,7 @@ def evaluate(p2,p3,outcome,asof):
     if (p2["method"],p3["method"])!=("P2","P3") or any(p2[k]!=p3[k] for k in ("plaza","t","corte","inputs")):
         raise ValueError("Non-comparable emissions")
     t=datetime.fromisoformat(p2["t"].replace("Z","+00:00"))
+    iso(asof)
     if asof<t+30*MIN:
         raise ValueError("Label immature")
     if outcome is not None and outcome not in ((0,0),(0,1),(1,1)):
