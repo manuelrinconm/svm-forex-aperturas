@@ -5,6 +5,7 @@ import os
 import shutil
 import sys
 import tempfile
+import subprocess
 from pathlib import Path
 from .calendario_c02 import cargar_zonas
 from .integracion_c023 import TABLAS, CLAVES, iterar_fechas, validar_tablas
@@ -57,6 +58,33 @@ def verificar_publicacion(path):
         if hash_file(p/name)!=h:raise ValueError("Hash distinto: "+name)
     return m
 
+def revision_verificada(revision):
+    """Bind the executing source files to the local Git HEAD (synthetic checkout only)."""
+    raiz=Path(__file__).resolve().parents[1]
+    def git(*args):
+        return subprocess.check_output(["git","-C",str(raiz),*args],stderr=subprocess.DEVNULL)
+    try:
+        head=git("rev-parse","HEAD").decode().strip()
+        if revision!=head:raise ValueError("Revisión distinta de HEAD")
+        for nombre in ("calendario_c02","medicion_c02","lector_c023","integracion_c023","publicacion_c023","estadistica_c023"):
+            rel="caracterizacion/"+nombre+".py"
+            if (raiz/rel).read_bytes()!=git("show",head+":"+rel):
+                raise ValueError("Código distinto de revisión: "+rel)
+    except (OSError,subprocess.CalledProcessError) as exc:
+        raise ValueError("No se puede verificar la revisión ejecutada") from exc
+    return head
+
+def cerrar_escritores(writers):
+    errores=[]
+    for k,w in list(writers.items()):
+        try:w.close()
+        except BaseException as e:errores.append((k,e))
+        finally:writers.pop(k)
+    if errores:
+        primero=errores[0][1]
+        for k,e in errores[1:]:primero.add_note("Cierre adicional "+k+": "+repr(e))
+        raise primero
+
 def publicar_sintetico(origen,m,destino,revision,*,iterador=iterar_fechas):
     """Do not call with historical inputs. No C03 permission exists in this module.
     Lock serializes cooperating writers. Staging directory and final directory
@@ -65,6 +93,7 @@ def publicar_sintetico(origen,m,destino,revision,*,iterador=iterar_fechas):
     validar_manifiesto(m)
     if not isinstance(revision,str) or len(revision)!=40 or any(c not in "0123456789abcdef" for c in revision):
         raise ValueError("Revisión Git exacta exigida")
+    revision=revision_verificada(revision)
     import pyarrow as pa
     import pyarrow.parquet as pq
     import tzdata
@@ -79,8 +108,7 @@ def publicar_sintetico(origen,m,destino,revision,*,iterador=iterar_fechas):
         z,huellas=cargar_zonas();sc=esquemas()
         year=None
         def cerrar():
-            for w in writers.values():w.close()
-            writers.clear()
+            cerrar_escritores(writers)
         for fecha,t in iterador(origen,m,z):
             validar_tablas(t)
             if fecha.year!=year:
@@ -104,6 +132,14 @@ def publicar_sintetico(origen,m,destino,revision,*,iterador=iterar_fechas):
         os.rename(tmp,p);tmp=None
         return meta
     finally:
-        for w in writers.values():w.close()
-        if tmp is not None:shutil.rmtree(tmp)
-        lock.rmdir()
+        original=sys.exception()
+        errores=[]
+        for tarea in (lambda:cerrar_escritores(writers),
+                      lambda:shutil.rmtree(tmp) if tmp is not None else None,
+                      lock.rmdir):
+            try:tarea()
+            except BaseException as e:errores.append(e)
+        if errores:
+            if original is not None:
+                for e in errores:original.add_note("Limpieza adicional: "+repr(e))
+            else:raise errores[0]
