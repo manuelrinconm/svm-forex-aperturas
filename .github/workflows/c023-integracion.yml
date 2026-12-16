@@ -2,7 +2,7 @@ name: C02.3 integracion sintetica
 on:
   push:
     branches: [research/caracterizacion-sesiones]
-    paths: ['.github/workflows/c023-integracion.yml','caracterizacion/*c023.py','caracterizacion/*c02.py','tests/test_integracion_c023.py','tests/test_custodia_c023.py']
+    paths: ['.github/workflows/c023-integracion.yml','caracterizacion/*c023.py','caracterizacion/*c02.py','tests/test_integracion_c023.py','tests/test_custodia_c023.py','tests/test_integridad_c023.py']
 permissions:
   contents: read
 jobs:
@@ -17,6 +17,7 @@ jobs:
             /caracterizacion/*c02.py
             /tests/test_integracion_c023.py
             /tests/test_custodia_c023.py
+            /tests/test_integridad_c023.py
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
@@ -26,3 +27,4 @@ jobs:
           test ! -e research
           python -B -m unittest discover -s tests -p 'test_integracion_c023.py' -v
           python -B -m unittest discover -s tests -p 'test_custodia_c023.py' -v
+          python -B -m unittest discover -s tests -p 'test_integridad_c023.py' -v
