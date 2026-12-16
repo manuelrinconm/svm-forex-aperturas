@@ -1,0 +1,27 @@
+name: R01 regresion lector
+on:
+  push:
+    branches: [research/caracterizacion-sesiones]
+    paths: ['.github/workflows/c02-r01.yml','caracterizacion/lector_c023.py','caracterizacion/integracion_c023.py','caracterizacion/calendario_c02.py','caracterizacion/medicion_c02.py','tests/test_r01_c023.py','tests/test_integracion_c023.py']
+permissions:
+  contents: read
+jobs:
+  r01:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /caracterizacion/*c023.py
+            /caracterizacion/*c02.py
+            /tests/test_r01_c023.py
+            /tests/test_integracion_c023.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.16'
+      - run: python -m pip install tzdata==2026.6
+      - run: |
+          test ! -e research
+          python -B -m unittest discover -s tests -p 'test_r01_c023.py' -v
