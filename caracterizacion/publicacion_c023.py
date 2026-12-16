@@ -22,9 +22,10 @@ def esquemas():
         "jornada":schema([("D",d),("plaza",s),("escenario",s),("zona",s),("T",t),("E",t),("offset_inicio_min",i),("offset_fin_min",i),("dia_iso",i),("festivo",b),("fuente_festivo",s),("lunes",b),("viernes",b)]),
         "intervalo":schema(key+[("inicio_utc",t),("fin_utc",t)]+[(k,i) for k in ("n","validos","invalidos","ausentes","duplicados","hueco_max")]+[("estado",s),("version",s)]),
         "vinculo":schema([("D",d),("escenario",s),("sujeto",s),("funcion",s)]+key+[("n",i),("hito",t),("fraccion",f),("minuto_inicio",i),("minuto_fin",i),("estado",s),("motivo",s)]),
-        "metrica":schema(key+[(k,l) for k in ("O","Z","H","L","delta","d","A","B","R","GH","GL","D_c","D_inf","D_sup","U_c","U_inf","U_sup","ancho_D","ancho_U","V","Vmin","salto_abs","Q","F","C_op","M_c","M_inf","M_sup","G")]+[(k,i) for k in ("n","s","n_saltos","iH1","iH2","nH","iL1","iL2","nL","arriba","abajo","igual","cruces","n_ep_D","n_ep_U")]+[(k,f) for k in ("pos","balance","ef","ef_max","vol","vol_m1","RV_log","frac_arriba","frac_abajo","frac_igual","vel_neta","vel_abs","ritmo","conservacion")]+[("nulos",s)]),
+        "metrica":schema(key+[(k,l) for k in ("O","Z","H","L","cuerpo_inicial","delta","d","A","B","R","GH","GL","D_c","D_inf","D_sup","U_c","U_inf","U_sup","ancho_D","ancho_U","V","Vmin","salto_abs","Q","F","C_op","M_c","M_inf","M_sup","G")]+[(k,i) for k in ("n","s","n_saltos","iH1","iH2","nH","iL1","iL2","nL","arriba","abajo","igual","cruces","n_ep_D","n_ep_U")]+[(k,f) for k in ("pos","balance","ef","ef_max","vol","vol_m1","RV_log","frac_arriba","frac_abajo","frac_igual","vel_neta","vel_abs","ritmo","conservacion")]+[("nulos",s)]),
         "episodio":schema(key+[("sentido",s),("ordinal",i),("inicio",i),("profundidad_indice",i),("ultimo",i),("recuperacion",i),("profundidad_ticks",l),("duracion",i),("censurado",b),("motivo",s)]),
-        "incidencia":schema([("minuto_utc",t),("motivo",s),("filas",i),("duplicados",i)])
+        "incidencia":schema([("minuto_utc",t),("motivo",s),("filas",i),("duplicados",i)]),
+        "frontera":schema([("D",d),("escenario",s),("instante_utc",t),("izquierda_id",s),("derecha_id",s),("salto",l),("cuerpo_inicial",l),("ajuste_V",l),("ajuste_Q",l),("motivo",s)])
     }
 
 def json_canon(x):
@@ -60,7 +61,7 @@ def actualizar_huella(h,rows):
         h.update(json.dumps(row,default=serializar,ensure_ascii=False,sort_keys=True,allow_nan=False,separators=(",",":")).encode("utf-8")+b"\n")
 
 def fecha_fila(k,r):
-    if k in ("jornada","vinculo"):return r["D"]
+    if k in ("jornada","vinculo","frontera"):return r["D"]
     if k=="incidencia":return r["minuto_utc"].date()
     if k=="intervalo":return r["inicio_utc"].date()
     return date.fromisoformat(r["intervalo_id"][:10])
@@ -85,7 +86,7 @@ def verificar_publicacion(path,*,huella_esperada=None):
     if hash_file(mf)!=huella_esperada:raise ValueError("Huella externa del manifiesto distinta")
     m=json.loads(mf.read_text())
     validar_manifiesto(m["entrada"])
-    if m["version"]!="C02.3-sintetico-v2" or m["tzif"]!=HUELLAS or m["escenarios"]!=["BASE","LD16"] or m["claves"]!={k:list(v) for k,v in CLAVES.items()} or m["politica"]!="COBERTURA_ESTRICTA":
+    if m["version"]!="C02.3-sintetico-v3" or m["tzif"]!=HUELLAS or m["escenarios"]!=["BASE","LD16"] or m["claves"]!={k:list(v) for k,v in CLAVES.items()} or m["politica"]!="COBERTURA_ESTRICTA":
         raise ValueError("Configuración de publicación distinta")
     if m["run_id"]!=identidad(m) or m["resultado_id"]!=identidad_resultado(m):
         raise ValueError("Identidad distinta")
@@ -203,7 +204,7 @@ def publicar_sintetico(origen,m,destino,revision,*,iterador=iterar_fechas):
         cerrar()
         salidas={str(f.relative_to(tmp)):hash_file(f) for f in sorted(tmp.rglob("*.parquet"))}
         # Deterministic scientific identity; operational clocks deliberately excluded.
-        meta=dict(version="C02.3-sintetico-v2",revision=revision,entrada=m,escenarios=["BASE","LD16"],
+        meta=dict(version="C02.3-sintetico-v3",revision=revision,entrada=m,escenarios=["BASE","LD16"],
                   entorno=dict(python=sys.version.split()[0],pyarrow=pa.__version__,tzdata=tzdata.__version__,
                   iana=tzdata.IANA_VERSION),tzif=huellas,conteos=counts,salidas=salidas,
                   reserva="2025–2026 no procesada",politica="COBERTURA_ESTRICTA",claves={k:list(v) for k,v in CLAVES.items()},
