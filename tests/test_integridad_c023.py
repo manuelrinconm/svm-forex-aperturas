@@ -59,7 +59,7 @@ class IntegridadTests(unittest.TestCase):
                     self.assertEqual(sorted(x.name for x in p.iterdir()),["fake.csv"])
             a=pu.publicar_sintetico(src,m,p/"bien",self.rev)
             self.assertEqual(a["conteos"]["jornada"],18)
-            self.assertEqual(len(a["salidas"]),12)
+            self.assertEqual(len(a["salidas"]),14)
             self.assertEqual(pu.verificar_publicacion(p/"bien"),a)
     def test_r03_p05_manifiesto_alterado(self):
         with tempfile.TemporaryDirectory() as d:
@@ -106,6 +106,6 @@ class IntegridadTests(unittest.TestCase):
             src=p/"fake.csv";src.write_bytes(raw);dest=p/"bien"
             a=pu.publicar_sintetico(src,m,dest,self.rev)
             self.assertTrue(all(v==0 for v in a["conteos"].values()))
-            self.assertEqual(len(a["salidas"]),6)
+            self.assertEqual(len(a["salidas"]),7)
             self.assertEqual(pu.verificar_publicacion(dest),a)
             with self.assertRaises(FileExistsError):pu.publicar_sintetico(src,m,dest,self.rev)
