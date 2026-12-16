@@ -1,0 +1,40 @@
+name: C02-R escala v3
+on:
+  push:
+    branches: [research/caracterizacion-sesiones]
+    paths:
+      - '.github/workflows/c02-escala-v3.yml'
+      - 'docs/revision_tecnica_c02_cierre/EVIDENCIAS/escala_v3.py'
+permissions:
+  contents: read
+jobs:
+  escala:
+    strategy:
+      fail-fast: false
+      matrix:
+        replica: [1, 2]
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      PYTHONPATH: '.'
+      PYTHONHASHSEED: '0'
+      PYTHONDONTWRITEBYTECODE: '1'
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /caracterizacion/*c023.py
+            /caracterizacion/*c02.py
+            /docs/revision_tecnica_c02/EVIDENCIAS/escala.py
+            /docs/revision_tecnica_c02/EVIDENCIAS/escala.json
+            /docs/revision_tecnica_c02_cierre/EVIDENCIAS/escala_v3.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.16'
+      - run: python -m pip install tzdata==2026.6 numpy==2.3.5 pyarrow==22.0.0
+      - run: |
+          test ! -e research
+          python -B docs/revision_tecnica_c02_cierre/EVIDENCIAS/escala_v3.py
