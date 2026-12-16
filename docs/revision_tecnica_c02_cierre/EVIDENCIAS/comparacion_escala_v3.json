@@ -1,0 +1,50 @@
+{
+  "iguales": true,
+  "revision": "35e6c40bbdac04ecfc6aca02e093c0893d6fe46d",
+  "manifest_sha256": "df0fff6afbe84ca3eec8b9c9aa2064ad0eb5b4a407d329c4610527bc1d4bc976",
+  "resultado_id": "5d2170e37a86032c786f21faa19d70a38240356a0a40e98b36ec2316c723f827",
+  "conteos": {
+    "episodio": 134398,
+    "frontera": 8344,
+    "incidencia": 0,
+    "intervalo": 27481,
+    "jornada": 6258,
+    "metrica": 27481,
+    "vinculo": 60494
+  },
+  "archivos": 28,
+  "archivos_identicos_a_original": [
+    "2016/episodio.parquet",
+    "2016/incidencia.parquet",
+    "2016/jornada.parquet",
+    "2016/vinculo.parquet",
+    "2017/episodio.parquet",
+    "2017/incidencia.parquet",
+    "2017/jornada.parquet",
+    "2017/vinculo.parquet",
+    "2018/episodio.parquet",
+    "2018/incidencia.parquet",
+    "2018/jornada.parquet",
+    "2018/vinculo.parquet",
+    "2019/episodio.parquet",
+    "2019/incidencia.parquet",
+    "2019/jornada.parquet",
+    "2019/vinculo.parquet"
+  ],
+  "variacion_operativa": [
+    {
+      "maxrss_publicacion_kib_linux": 191180,
+      "maxrss_total_kib_linux": 195264,
+      "segundos_generar": 5.147,
+      "segundos_publicar": 103.537,
+      "segundos_releer": 12.221
+    },
+    {
+      "maxrss_publicacion_kib_linux": 191188,
+      "maxrss_total_kib_linux": 195128,
+      "segundos_generar": 6.595,
+      "segundos_publicar": 134.019,
+      "segundos_releer": 14.942
+    }
+  ]
+}
