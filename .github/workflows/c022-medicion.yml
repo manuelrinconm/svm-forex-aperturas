@@ -2,7 +2,7 @@ name: C02.2 geometria sin precios
 on:
   push:
     branches: [research/caracterizacion-sesiones]
-    paths: ['.github/workflows/c022-medicion.yml','caracterizacion/medicion_c02.py','tests/test_medicion_c02.py']
+    paths: ['.github/workflows/c022-medicion.yml','caracterizacion/*.py','*.py','tests/test_medicion_c02.py']
 permissions:
   contents: read
 jobs:
@@ -19,7 +19,7 @@ jobs:
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: '3.12.16'
       - run: python -m pip install numpy==2.3.5
       - run: |
           test ! -e research
