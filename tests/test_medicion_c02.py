@@ -36,7 +36,7 @@ class MedicionTests(unittest.TestCase):
             self.assertEqual(a[k],r[k],k)
         for k,j in (("A","B"),("GH","GL"),("D_c","U_c"),("D_inf","U_inf"),("D_sup","U_sup"),("iH1","iL1"),("iH2","iL2"),("nH","nL"),("arriba","abajo"),("n_ep_D","n_ep_U")):
             self.assertEqual(a[k],r[j]);self.assertEqual(a[j],r[k])
-        for k in ("delta","s","balance","vel_neta"):self.assertEqual(a[k],-r[k])
+        for k in ("delta","s","balance","vel_neta","cuerpo_inicial"):self.assertEqual(a[k],-r[k])
         self.assertAlmostEqual(a["pos"],1-r["pos"])
     def test_t08_gap_and_prefix(self):
         b=[(100,105,100,105),(110,115,110,115)]
