@@ -114,13 +114,13 @@ class C023Tests(unittest.TestCase):
         self.assertIsNone(cuantil7([],0.5));self.assertEqual(cuantil7([7],.9),7)
         self.assertEqual(cuantil7([0,10],.25),2.5);self.assertEqual(cuantil7([1,1,5,5],.5),3)
         d=date(2019,3,18);dates=[d+i*timedelta(days=1) for i in range(5)]
-        a,h=indices_bloques(dates,2,12,42);b,g=indices_bloques(dates,2,12,42)
+        a,h=indices_bloques(dates,2,12,42,inicio=d,fin_exclusivo=d+timedelta(days=5));b,g=indices_bloques(dates,2,12,42,inicio=d,fin_exclusivo=d+timedelta(days=5))
         self.assertEqual(h,g);self.assertTrue((a==b).all())
         values=[(i,None if i%2 else i,2*i) for i in range(5)]
         for ix in a:
             selected=[values[int(i)] for i in ix]
             self.assertTrue(all(c==2*x and (y is None)==bool(x%2) for x,y,c in selected))
         v=dict(D=d,escenario="BASE",sujeto="TK",funcion="C30",intervalo_id="a")
-        self.assertEqual(observaciones([v],[dict(intervalo_id="a",d=5)],"BASE","TK","C30","d"),{d:5})
-        with self.assertRaises(ValueError):observaciones([v,v],[],"BASE","TK","C30","d")
-        with self.assertRaises(ValueError):observaciones([v,dict(v,D=dates[1])],[],"BASE","TK","C30","d")
+        self.assertEqual(observaciones([v],[dict(intervalo_id="a",d=5)],"BASE","TK","C30","d",inicio=d,fin_exclusivo=d+timedelta(days=1)),{d:5})
+        with self.assertRaises(ValueError):observaciones([v,v],[],"BASE","TK","C30","d",inicio=d,fin_exclusivo=d+timedelta(days=1))
+        with self.assertRaises(ValueError):observaciones([v,dict(v,D=dates[1])],[],"BASE","TK","C30","d",inicio=d,fin_exclusivo=d+timedelta(days=1))
