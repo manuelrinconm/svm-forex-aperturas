@@ -1,0 +1,191 @@
+{
+  "arquitectura": "x86_64",
+  "entrada": {
+    "bytes": 81103718,
+    "cabecera": "Time (EET),Open,High,Low,Close,Volume",
+    "dialecto": "CSV_PUNTO_VOL_ENTERO",
+    "fin_exclusivo": "2020-01-01",
+    "identidad": "C02-R-ondas-120",
+    "inicio": "2016-01-01",
+    "permiso": "C02.3_SINTETICO",
+    "procedencia": "ondas inventadas sin datos externos",
+    "recepcion_historica_confirmada": false,
+    "registro_final_integro": true,
+    "reloj_confirmado": false,
+    "sello": "inicio",
+    "sha256": "d528b484b6f54f868ad3835e8ee4c5929f9d84f144c2558c8ae6d92b05752781",
+    "tipo": "SINTETICO",
+    "zona": "Europe/Helsinki"
+  },
+  "filas_entrada": 1501920,
+  "filas_releidas": {
+    "episodio": 134398,
+    "frontera": 8344,
+    "incidencia": 0,
+    "intervalo": 27481,
+    "jornada": 6258,
+    "metrica": 27481,
+    "vinculo": 60494
+  },
+  "logicas": {
+    "2016/episodio.parquet": {
+      "filas": 33636,
+      "sha256": "b22526a1d87887c9c53fd761f9c3dca1e7dc05ced71a5ec21a8a259758358fad"
+    },
+    "2016/frontera.parquet": {
+      "filas": 2088,
+      "sha256": "9cdc74231a7abde9e9aea10eea0a98e49110c4efede1be5f2d24ee0b4fc04cad"
+    },
+    "2016/incidencia.parquet": {
+      "filas": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "2016/intervalo.parquet": {
+      "filas": 6877,
+      "sha256": "b9b4166330f26aee289eea81d3b274fc49c24407ee756ad13a805a92cfdc29aa"
+    },
+    "2016/jornada.parquet": {
+      "filas": 1566,
+      "sha256": "0d007db27a0b23017791b145ed1a71bca70374b73ea21c3c37a35fe0bad39911"
+    },
+    "2016/metrica.parquet": {
+      "filas": 6877,
+      "sha256": "3f196741c57a3965bd2fb473f2d6b0b4a309664ca7cdc2421e3370fb3fd1c82e"
+    },
+    "2016/vinculo.parquet": {
+      "filas": 15138,
+      "sha256": "ecc1a69fc151d6b89f40d74fe16565f0d27755ab802691f3e0f064ab69c6d834"
+    },
+    "2017/episodio.parquet": {
+      "filas": 33505,
+      "sha256": "5ca79341361f83db1ac31ef9d765e8b58f82b790877f03f7ed415879f09c22c9"
+    },
+    "2017/frontera.parquet": {
+      "filas": 2080,
+      "sha256": "fbc14b8b686e5376e3d158b17905bb1069a88ef2a48bad45e111f226d86ba5fe"
+    },
+    "2017/incidencia.parquet": {
+      "filas": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "2017/intervalo.parquet": {
+      "filas": 6850,
+      "sha256": "1557cef9397e37b609581b3747adf79f261dfa8755e7765fa9f0b2c588090e9a"
+    },
+    "2017/jornada.parquet": {
+      "filas": 1560,
+      "sha256": "88a3718b7a57acc2252ec36c587a74885d30406baa503fa70ebf8da44014c066"
+    },
+    "2017/metrica.parquet": {
+      "filas": 6850,
+      "sha256": "e27dcff4af8ac0e8de652d50eca1521794b484f2daf7d3f779779db3c545e231"
+    },
+    "2017/vinculo.parquet": {
+      "filas": 15080,
+      "sha256": "631c5261c94270b9e2d15b2ddbbdbbb4ce25fd5890b5767cb0c27b2c77727f0b"
+    },
+    "2018/episodio.parquet": {
+      "filas": 33636,
+      "sha256": "c7790dd9006218030165ae5e569c42c42dd55408130cbbbacb1e3a4832627acd"
+    },
+    "2018/frontera.parquet": {
+      "filas": 2088,
+      "sha256": "2d53d2a8c7275e4550bf150250d1e7c705d004a84e950532e8db9a724775d06b"
+    },
+    "2018/incidencia.parquet": {
+      "filas": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "2018/intervalo.parquet": {
+      "filas": 6877,
+      "sha256": "2cfd2af92b0a1acc8c1b0e3af8d998d82f5f6c23e1114e298e4dd7e283db654f"
+    },
+    "2018/jornada.parquet": {
+      "filas": 1566,
+      "sha256": "7d2bee56905b64ef9a477d8802d82d199e5bfbba2a5271aaf0629f3dd0f0057b"
+    },
+    "2018/metrica.parquet": {
+      "filas": 6877,
+      "sha256": "33a669f41eda953d7f76743ca1f6d97199c65369a15265b056119fa231bcfa27"
+    },
+    "2018/vinculo.parquet": {
+      "filas": 15138,
+      "sha256": "a6067c9de6a2691f23dd16143cc655d46417be38b43f62e23cd29052c75549af"
+    },
+    "2019/episodio.parquet": {
+      "filas": 33621,
+      "sha256": "1a80884db46b2051b48f4b02c13716f000f359be5a60d6dc41941c09a5c621a7"
+    },
+    "2019/frontera.parquet": {
+      "filas": 2088,
+      "sha256": "05470f26daa596274c77abb1b6c783443bc3dfe9a273b3da8294e53f91fd73fd"
+    },
+    "2019/incidencia.parquet": {
+      "filas": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "2019/intervalo.parquet": {
+      "filas": 6877,
+      "sha256": "434228a70e10d5232b9a8cba5ce30f33bb47c49a8b09f385cc57501396f5dbd3"
+    },
+    "2019/jornada.parquet": {
+      "filas": 1566,
+      "sha256": "19bafb33bbca900ec7cad8d97f6fc6982705aaa93a048b1cc843d7394dcec424"
+    },
+    "2019/metrica.parquet": {
+      "filas": 6877,
+      "sha256": "ff69207749f00bf3141e922e42acc09999ab669b8dc61e42499341429c456ea9"
+    },
+    "2019/vinculo.parquet": {
+      "filas": 15138,
+      "sha256": "f3814bd4586a0efdf6add05d51cd86bc6bfdc39d35de2499e278937a9d8d76b3"
+    }
+  },
+  "manifest_sha256": "df0fff6afbe84ca3eec8b9c9aa2064ad0eb5b4a407d329c4610527bc1d4bc976",
+  "maxrss_publicacion_kib_linux": 191188,
+  "maxrss_total_kib_linux": 195128,
+  "numpy": "2.3.5",
+  "parquet_bytes": 30752100,
+  "plataforma": "Linux",
+  "pyarrow": "22.0.0",
+  "python": "3.12.16",
+  "resultado_id": "5d2170e37a86032c786f21faa19d70a38240356a0a40e98b36ec2316c723f827",
+  "revision": "35e6c40bbdac04ecfc6aca02e093c0893d6fe46d",
+  "run_id": "d26f2cd7f21bef3595d10632e8712206978340dc7ed42d193d6c14542f07e332",
+  "salidas": {
+    "2016/episodio.parquet": "567c246cf34e44f5b3336fb08523bec8f2e551d31651f620d9cd3788f7cd1227",
+    "2016/frontera.parquet": "3412295dd8d9ebf7dbaf3b3bae3240434fc258b8baa24a371375f1af30f5ccd5",
+    "2016/incidencia.parquet": "675c121ac2996b424f502c33bd318f09aef379d1deff794454d11610ff9419fc",
+    "2016/intervalo.parquet": "d03ca0977894c76790efe6d31832542d9f8d697562a3aa32b204812472c373d6",
+    "2016/jornada.parquet": "fdc4a3037234a5d4340b34a849efd63a0bc4de36b42127516d976d85272f345f",
+    "2016/metrica.parquet": "b3b9533ee77e42309808c8ff398df3230099dd5d0072a22626ed1e42d1502198",
+    "2016/vinculo.parquet": "1f69e592d357a677425c5971cdc3cb467db9e4bf6ab08ade40468c891ea33557",
+    "2017/episodio.parquet": "03622cd2315fe0ec36d36a314d54883176ebe7c7bf8d178b41d57809a01f2d18",
+    "2017/frontera.parquet": "cab82628bf5ec255b388180731f77be5fb9a336e889f438fc5815704346e1101",
+    "2017/incidencia.parquet": "675c121ac2996b424f502c33bd318f09aef379d1deff794454d11610ff9419fc",
+    "2017/intervalo.parquet": "c2ed33118f777816c9a58239240722e1353fc649d361dceed359ff5ae3fa6527",
+    "2017/jornada.parquet": "f998aa2efbe527bf78452e03ebdf54e5ad8900968df9853cc4b42865f177c644",
+    "2017/metrica.parquet": "41de75290cdf49ce4427bfcc21416764b06d202a009bb3b4f0cb6feb1774b960",
+    "2017/vinculo.parquet": "ac1b1de514ac66bb896c2c8b505113459a3b8e35ad7c372f97f97d60c5e421eb",
+    "2018/episodio.parquet": "9dda6ed73bf471361dc96a2860a77a318dab743b7a7b6a9a87bfea7813fe11e7",
+    "2018/frontera.parquet": "3fb340fc8b7655aa5b229b0e3722b10400d7431ebe7c62d73e14e0d105976ad3",
+    "2018/incidencia.parquet": "675c121ac2996b424f502c33bd318f09aef379d1deff794454d11610ff9419fc",
+    "2018/intervalo.parquet": "e2630d48d5018fcf2c86ab87e4d12d3855d6275792e8395b6620c5ca08ca2b88",
+    "2018/jornada.parquet": "287d3781ba9b87be235f2e7d896aac7c24b962db5d390b6eadca6e0e0f3813e1",
+    "2018/metrica.parquet": "046a0433f2b73db8fb4f2ff69679f38baf708fb572cf13efb3f1fd64726db9fe",
+    "2018/vinculo.parquet": "040c3755db43fd42f9c7daca7dfe425998c59ae77aec1f8fe64a60bb9686223a",
+    "2019/episodio.parquet": "e50da3fd63cd6db8e8b139a3861f6ab23be899a85b148328b70f9f23dabb064e",
+    "2019/frontera.parquet": "df249ac609fde727034b34019ff9a690670ac58acf7e5ae67f0f827369bded8d",
+    "2019/incidencia.parquet": "675c121ac2996b424f502c33bd318f09aef379d1deff794454d11610ff9419fc",
+    "2019/intervalo.parquet": "23f2cb77e8b8f62b6e6912822be3c8a33065767be0abc115595ed9961c5e31b8",
+    "2019/jornada.parquet": "b184cdcc076e068dd9b45cba23c75e7abef9420755d63b08a1f63a7bd42b7a4f",
+    "2019/metrica.parquet": "de355226f0d1118326789187da088bcb96137e3d56b29596dbc25f46415ce9bf",
+    "2019/vinculo.parquet": "53b7c582d8078df089b100063849b38e102883c2a3a9de004a22e8895683cdc4"
+  },
+  "segundos_generar": 6.595,
+  "segundos_publicar": 134.019,
+  "segundos_releer": 14.942,
+  "solo_artificial": true,
+  "temporal_eliminado": true,
+  "tzdata": "2026.6"
+}
