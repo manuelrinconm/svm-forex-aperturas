@@ -2,7 +2,7 @@ name: C02.1 calendario sin precios
 on:
   push:
     branches: [research/caracterizacion-sesiones]
-    paths: ['.github/workflows/c021-calendario.yml','caracterizacion/calendario_c02.py','tests/test_calendario_c02.py']
+    paths: ['.github/workflows/c021-calendario.yml','caracterizacion/calendario_c02.py','tests/test_calendario_c02.py','docs/caracterizacion_integral_c01/ANEXOS/calendario_2016_2019.csv']
 permissions:
   contents: read
 jobs:
@@ -19,7 +19,7 @@ jobs:
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: '3.12.16'
       - run: python -m pip install tzdata==2026.6
       - run: |
           test ! -e research
