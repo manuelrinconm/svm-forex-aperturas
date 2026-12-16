@@ -1,0 +1,36 @@
+{
+  "controles": {
+    "segundos": [
+      10.977,
+      10.096
+    ],
+    "resultados_identicos_sin_tiempo": true,
+    "salidas_proceso": [
+      1,
+      1
+    ]
+  },
+  "escala": {
+    "metricas": [
+      {
+        "maxrss_publicacion_kib_linux": 150608,
+        "maxrss_total_kib_linux": 150608,
+        "segundos_generar": 4.504,
+        "segundos_publicar": 56.658,
+        "segundos_releer": 0.83
+      },
+      {
+        "maxrss_publicacion_kib_linux": 150720,
+        "maxrss_total_kib_linux": 150720,
+        "segundos_generar": 4.848,
+        "segundos_publicar": 57.474,
+        "segundos_releer": 0.87
+      }
+    ],
+    "identicas_las_24_huellas_y_datos_sin_tiempo_ni_rss": true,
+    "salidas_proceso": [
+      0,
+      0
+    ]
+  }
+}

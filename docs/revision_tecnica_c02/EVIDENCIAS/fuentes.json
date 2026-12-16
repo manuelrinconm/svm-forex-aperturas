@@ -1,0 +1,221 @@
+{
+  "commit": "01d735c67bf33534adcaf70a6f3a2ea4ccc9b2ba",
+  "archivos": [
+    {
+      "ruta": ".github/workflows/c021-calendario.yml",
+      "bytes": 873,
+      "blob_git": "6e73c19a8a223995ead0b9d848866c88441330df",
+      "sha256": "08623e8cd81bacf3ce4780cf644cefa1cccb58adf8bc3903742a6f228617f5e7"
+    },
+    {
+      "ruta": ".github/workflows/c022-medicion.yml",
+      "bytes": 787,
+      "blob_git": "4b22680acaa8feb13cfaae4b6de43ae9913ec461",
+      "sha256": "2884409cb904fef14e5b2cc584e27bfd6ac1e9447dd306fe06f1824f19aef5ac"
+    },
+    {
+      "ruta": ".github/workflows/c023-integracion.yml",
+      "bytes": 878,
+      "blob_git": "c3ab879eeff83e19f2ce05a3facf7b32674e16af",
+      "sha256": "0f2573cef5e46de2640a9c3e7bbc81acfc4eb463c24355f0775a098e098bbeda"
+    },
+    {
+      "ruta": ".github/workflows/test.yml",
+      "bytes": 443,
+      "blob_git": "e946ce54d79bb28c7dcaf312dd28ce6eb9196403",
+      "sha256": "c54055d401e5d0b32cacb5860433778a35eefd519e6376fc649517ce960d6e42"
+    },
+    {
+      "ruta": "analizar_aperturas.py",
+      "bytes": 10659,
+      "blob_git": "9d818c810c48d0c29b9d2f4edffe07690a3bd00b",
+      "sha256": "b5fbef3bec2fafaabb2f38163c2a2fe7e534dae5bc57b538cf558ef60aaef66a"
+    },
+    {
+      "ruta": "analizar_multianual.py",
+      "bytes": 9841,
+      "blob_git": "f4dcd2b1bb0e2923e50421ef5370d0dd5eea4eec",
+      "sha256": "6ad2400f1610ec773e416d91c16d735fb801c7f286d8f502e6de60fb849392ca"
+    },
+    {
+      "ruta": "caracterizacion/auditar_datos.py",
+      "bytes": 8265,
+      "blob_git": "a653edad5de9ecb2edc4096882f4056f6fd77e8a",
+      "sha256": "1e426aaf6b4995957e5890b815b1f068dbdd9e41c704bc1513b18cfaba73efb7"
+    },
+    {
+      "ruta": "caracterizacion/calendario_c02.py",
+      "bytes": 5437,
+      "blob_git": "2fa8f0238fae90e7dd69ee1b89d3d7b3123ada3f",
+      "sha256": "9aae80671e25e17f53743cd5cf2589bcc67512e38310c28f2585164b1a55a0f0"
+    },
+    {
+      "ruta": "caracterizacion/caracterizar_sesiones.py",
+      "bytes": 15482,
+      "blob_git": "6866314641305c2acec1ebc5e2042c850511dd46",
+      "sha256": "bebea37f6a41468b361b5b988e54a9c14354d3f3c8721e6ec6b39f9031d3845b"
+    },
+    {
+      "ruta": "caracterizacion/estadistica_c023.py",
+      "bytes": 2374,
+      "blob_git": "c85511da8cec13122c540a2b3a570e2e3318b8d4",
+      "sha256": "079f530e5dfbd503158ded9577ffc165bf84710802e023025a831e2dce2e21fc"
+    },
+    {
+      "ruta": "caracterizacion/integracion_c023.py",
+      "bytes": 4613,
+      "blob_git": "7839391ec1655cbfa757b1d439214014e07a1959",
+      "sha256": "982f07c84e68238f0b7caa03d0cb46341dc9c7b2bb3db4bd74ba172868b6a2cc"
+    },
+    {
+      "ruta": "caracterizacion/lector_c023.py",
+      "bytes": 6125,
+      "blob_git": "56bb823991f06877e0c0ef80c915cb865ed4f612",
+      "sha256": "eb6c06d5ea11efc3df0433dcb664c3f94b551ac812614a545e5f5ad843376fe0"
+    },
+    {
+      "ruta": "caracterizacion/medicion_c02.py",
+      "bytes": 4123,
+      "blob_git": "1a250fca312dd118506d2ee02bfc5857386033d9",
+      "sha256": "2f734e24f5b92fdeebe0f6b87b149a0adb42e36e21dcfb8d075dd12a0228d8ad"
+    },
+    {
+      "ruta": "caracterizacion/perfiles_sesion.py",
+      "bytes": 11045,
+      "blob_git": "abd6edbe4ca81949e4d39d3731a5cc788a60ac65",
+      "sha256": "f24fb91c813499bf8cda688744a71900f82e69944b5a5c37eb86c5d8c8225830"
+    },
+    {
+      "ruta": "caracterizacion/preparar_aperturas.py",
+      "bytes": 9144,
+      "blob_git": "28da161771f0def2c4e69629e7f9f621e9153f56",
+      "sha256": "0155e1d08287d842553af7c7550aa0bb2893b2887bb184a7958f381dbf8c27cf"
+    },
+    {
+      "ruta": "caracterizacion/publicacion_c023.py",
+      "bytes": 6070,
+      "blob_git": "20ad40b54f998c2ecfd7194b99dd4036be837dc7",
+      "sha256": "8a39440a2fd470e2575d862e06dbb930b3f1135c410f8e49db88cd46062bebc7"
+    },
+    {
+      "ruta": "docs/C02_1_2_RESULTADO_SINTETICO.md",
+      "bytes": 3670,
+      "blob_git": "8576a96ee25544a18be0d5817f1c1eb9afe4de1c",
+      "sha256": "b646b96790129076b2d16c2fb0db21daadb8cbb9833efb5099a2f4ac4afc534e"
+    },
+    {
+      "ruta": "docs/C02_3_RESULTADO_SINTETICO.md",
+      "bytes": 5627,
+      "blob_git": "40999e947e452b8fac0ab9c4c041265ad55f539d",
+      "sha256": "9b2fe1ce11bbaf15274adf148bcf73b236771dfc49560618b50ab81ddf330bdd"
+    },
+    {
+      "ruta": "docs/caracterizacion_integral_c01/ANEXOS/calendario_2016_2019.csv",
+      "bytes": 95299,
+      "blob_git": "e9d85e1b63de1a1f3c8933fb4fa960233af097c9",
+      "sha256": "c970496d455c28dcf186155bd3a8349e872cfadc6311cdf7a36bd578ec2fd389"
+    },
+    {
+      "ruta": "docs/caracterizacion_integral_c01/ANEXOS/control.json",
+      "bytes": 935,
+      "blob_git": "27975f95efc03dd365a2cbf71f60429dca634665",
+      "sha256": "bd9357d24534e21b7aadd654e90464fcbe4e53d8093669db724f5abd10072d09"
+    },
+    {
+      "ruta": "docs/caracterizacion_integral_c01/ANEXOS/verificar_diseno.py",
+      "bytes": 10108,
+      "blob_git": "7d67b479f8acff90fc128f10ec9d54ed2c2affdb",
+      "sha256": "f8624be75e6b758d749cfa6b900308a5a5f40d5a9b1762052f06c7270ff8502e"
+    },
+    {
+      "ruta": "docs/caracterizacion_integral_c01/CALENDARIO_Y_HORIZONTES.md",
+      "bytes": 7823,
+      "blob_git": "e70a7e5a4843d713a7bc0b753abb9f3c6729b1aa",
+      "sha256": "b640d880b57d57d3fc8236008429a16dc39f8d85f8389a3b16d37851fdc35eb9"
+    },
+    {
+      "ruta": "docs/caracterizacion_integral_c01/DICCIONARIO_METRICAS.md",
+      "bytes": 10357,
+      "blob_git": "d9c524c08f046b1350f767f5563fc8b201da3d7f",
+      "sha256": "3e850d67f0b5c10b72c908c7e02ae76c138e5f64239dc34148576840895c23ab"
+    },
+    {
+      "ruta": "docs/caracterizacion_integral_c01/ESQUEMA_DATOS.md",
+      "bytes": 8934,
+      "blob_git": "3b298dcd64bf10265126f8b473926cb611ddc549",
+      "sha256": "52002951b0576edc89049dab9db65cd1e9d52af3d0ce3f112f43b5448a1f1445"
+    },
+    {
+      "ruta": "docs/caracterizacion_integral_c01/HOJA_DE_RUTA.md",
+      "bytes": 4349,
+      "blob_git": "f569ce93f316a80ae3d412867dc5eb0569a95923",
+      "sha256": "15e1cddbab62ad502f13ee4ed4b705da137d412fe30d81b2e96fd5b444d115e0"
+    },
+    {
+      "ruta": "docs/caracterizacion_integral_c01/PLAN_PRUEBAS.md",
+      "bytes": 6599,
+      "blob_git": "535efa265f602db5234841290ec8584055bfea04",
+      "sha256": "d8c072282ac980463b2002c293f6e05b63f7c99509005253e7a76b11110be216"
+    },
+    {
+      "ruta": "docs/caracterizacion_integral_c01/PROTOCOLO_DESCRIPTIVO.md",
+      "bytes": 8356,
+      "blob_git": "0a71b364e43ca44c845347ea2469043869ab382a",
+      "sha256": "1aac80f6be2962a85253c423dcbdcf48e72498b31598ea4417cfb2ad3048d6a4"
+    },
+    {
+      "ruta": "docs/caracterizacion_integral_c01/README.md",
+      "bytes": 8456,
+      "blob_git": "69b24d730820592eac5e7682712e749d8ea8fda2",
+      "sha256": "0ef25399de6c756d5b6223c54b3fd6a4ff087ae66e94a113814bf20a2ae92c08"
+    },
+    {
+      "ruta": "docs/caracterizacion_integral_c01/REFERENCIAS.md",
+      "bytes": 6388,
+      "blob_git": "3f3c09bb895e373eb863a7a1873f38d5e9fdccf7",
+      "sha256": "f9e7888a7657262de3ddfb4c741e28075ce848c7e4814457fc528211aa544c5e"
+    },
+    {
+      "ruta": "docs/caracterizacion_integral_c01/SHA256SUMS",
+      "bytes": 1045,
+      "blob_git": "ce4208c5f1730ffa36d36115ee6c8b60c6235ff7",
+      "sha256": "6e5beff1c1b0687114c51a3e37bacb85f85a5b0c287821e73da8d5a747a88e26"
+    },
+    {
+      "ruta": "potencial_eurusd.py",
+      "bytes": 12928,
+      "blob_git": "73a603fbc4fa8278cab0744f22bb6c87ad61e5bc",
+      "sha256": "125af6414be270d943f81b4b0efabd96a4d4b3a9000d9a43c108ecf9e49416e8"
+    },
+    {
+      "ruta": "requirements-ml.txt",
+      "bytes": 47,
+      "blob_git": "f8c52fbb464d1ce17380b1450a954b25918e7459",
+      "sha256": "cfa889a8d30e9997012f953793fae40cb3bed01d74c29f5dea7b986387bdeea2"
+    },
+    {
+      "ruta": "resumir_anual.py",
+      "bytes": 5772,
+      "blob_git": "87e7fb68eede1df6b033aedb3672b09be9e36fe4",
+      "sha256": "719cfbbdcb826d1bafcf0f63a8decd4926bdb437f55e9603e950a79bc29c0b2c"
+    },
+    {
+      "ruta": "tests/test_calendario_c02.py",
+      "bytes": 5730,
+      "blob_git": "505b48527d1dfc026c8b0189773dbf287366a815",
+      "sha256": "00ecadf648913abfbc1d2831aff1432996324cf9da88e0c3a6cbab3bcf5ced4a"
+    },
+    {
+      "ruta": "tests/test_integracion_c023.py",
+      "bytes": 8436,
+      "blob_git": "644727375dac9308aeb949fbc38b1fd43e7c6621",
+      "sha256": "fe08d66a8eb896bfa013c1a7678d52a21e22b1bca3c86c2f66029beba5cd8b6b"
+    },
+    {
+      "ruta": "tests/test_medicion_c02.py",
+      "bytes": 5204,
+      "blob_git": "a9b12a48e882ccf073ab21b5ff779b8e9f61ccee",
+      "sha256": "e57fde8892270c9ae67c53d60c84851e20e71d3f5b95190eceb3a4e68ebdc89a"
+    }
+  ]
+}

@@ -1,0 +1,639 @@
+{
+  "revision": "01d735c67bf33534adcaf70a6f3a2ea4ccc9b2ba",
+  "semilla": 20261215,
+  "entorno": {
+    "python": "3.12.16",
+    "plataforma": "Linux",
+    "arquitectura": "x86_64",
+    "tzdata": "2026.6",
+    "iana": "2026f",
+    "numpy": "2.3.5",
+    "pyarrow": "22.0.0"
+  },
+  "segundos": 10.977,
+  "grupos": 50,
+  "conformes": 31,
+  "desviaciones": 19,
+  "unicos": 27481,
+  "resultados": [
+    {
+      "id": "A01",
+      "requisito": "T01",
+      "esperado": "TZif y CSV idénticos a C01",
+      "estado": "CONFORME",
+      "observado": {
+        "America/New_York": "d7f2206b3a45989fc9ad63d558922532fa7352280d5f87176bf1db79cb1d1fa9",
+        "Asia/Tokyo": "59a3871430f0d3b93e619fa30a43a41d1e88bdd49ff26f09d0f405a500706f96",
+        "Europe/Helsinki": "71ca4af5998f09990c5e875d350fc3c8e34f280bae6fe14f36d4692face7a563",
+        "Europe/London": "676541f0b8ad457c744c093f807589adcad909e3fd03f901787d08786eedbd33"
+      }
+    },
+    {
+      "id": "A02",
+      "requisito": "T01-T04",
+      "esperado": "BASE civil, hitos, alias y fases",
+      "estado": "CONFORME",
+      "observado": {
+        "fechas": 1043,
+        "desfases": 65,
+        "anclas": 3129,
+        "fases": 5215,
+        "union": 1335960,
+        "compartidos": 353700,
+        "positivas": 2086,
+        "vacias": 1043,
+        "principales": 6258,
+        "intervalos": 21903
+      }
+    },
+    {
+      "id": "A03",
+      "requisito": "T01-T04",
+      "esperado": "LD16 civil, hitos, alias y fases",
+      "estado": "CONFORME",
+      "observado": {
+        "fechas": 1043,
+        "desfases": 65,
+        "anclas": 3129,
+        "fases": 5215,
+        "union": 1335960,
+        "compartidos": 291120,
+        "positivas": 2086,
+        "vacias": 1043,
+        "principales": 6258,
+        "intervalos": 21223
+      }
+    },
+    {
+      "id": "A04",
+      "requisito": "T01/T04/T12",
+      "esperado": "Sin doble cuenta en ambas agendas",
+      "estado": "CONFORME",
+      "observado": {
+        "unicos": 27481,
+        "alias_entre_escenarios": 15645
+      }
+    },
+    {
+      "id": "A05",
+      "requisito": "T03",
+      "esperado": "Rechazo de fecha fuera de rango, hora no unívoca y fines de semana vacíos",
+      "estado": "CONFORME",
+      "observado": 418
+    },
+    {
+      "id": "A06",
+      "requisito": "T04",
+      "esperado": "Sin hitos exteriores, contactos ni fracciones de minuto",
+      "estado": "CONFORME",
+      "observado": "2 extremos y 2 exteriores"
+    },
+    {
+      "id": "B01",
+      "requisito": "T05/T08",
+      "esperado": "Cotas alcanzables, Vmin y referencia escalar en malla no equidistante",
+      "estado": "CONFORME",
+      "observado": {
+        "series": 8420,
+        "rutas": 65640,
+        "campos": 58
+      }
+    },
+    {
+      "id": "B02",
+      "requisito": "T05-T07",
+      "esperado": "Campos, índices, reflexión, traslado, episodios y nulos",
+      "estado": "CONFORME",
+      "observado": {
+        "originales": 160,
+        "con_transformaciones": 480,
+        "semilla": 20261215
+      }
+    },
+    {
+      "id": "B03",
+      "requisito": "T05",
+      "esperado": "Cero, plano, empate de profundidad y última recuperación censurada",
+      "estado": "CONFORME",
+      "observado": 3
+    },
+    {
+      "id": "B04",
+      "requisito": "T15",
+      "esperado": "Paridad sintética con ventanas y medir, objetivo sólo C30",
+      "estado": "CONFORME",
+      "observado": {
+        "C30": 24,
+        "C540": 24
+      }
+    },
+    {
+      "id": "B05",
+      "requisito": "T05/T13",
+      "esperado": "Control exacto de int64 e inválidos",
+      "estado": "CONFORME",
+      "observado": {
+        "mayor_d_con_Q_admisible": 3037000499
+      }
+    },
+    {
+      "id": "B06",
+      "requisito": "T05",
+      "esperado": "RV log estrictamente positiva para un tick a nivel int64 admisible",
+      "estado": "DESVIACION",
+      "observado": {
+        "inicio": 10000000000000000,
+        "d": 1,
+        "calculada": 0.0,
+        "alta_precision": 9.999999999999999e-33
+      }
+    },
+    {
+      "id": "C01",
+      "requisito": "T09",
+      "esperado": "Manifiesto incompatible o revisión mal formada se detienen antes de leer",
+      "estado": "CONFORME",
+      "observado": 14
+    },
+    {
+      "id": "C02",
+      "requisito": "T09",
+      "esperado": "Lectura sin búfer de tres bloques y resto, sin sondeo posterior",
+      "estado": "CONFORME",
+      "observado": [
+        [
+          1048576,
+          1048576
+        ],
+        [
+          1048576,
+          2097152
+        ],
+        [
+          1048576,
+          3145728
+        ],
+        [
+          177,
+          3145905
+        ]
+      ]
+    },
+    {
+      "id": "C03",
+      "requisito": "T09",
+      "esperado": "Limpieza en el lector acotado con truncamiento, hash, corte, interrupción y cierre explícito",
+      "estado": "CONFORME",
+      "observado": 5
+    },
+    {
+      "id": "C04",
+      "requisito": "T09",
+      "esperado": "El auxiliar de copia aislado no deja bytes tras fallar",
+      "estado": "DESVIACION",
+      "observado": {
+        "rechazo": true,
+        "queda_copia": true
+      }
+    },
+    {
+      "id": "C05",
+      "requisito": "T10",
+      "esperado": "Último minuto UTC incluido, siguiente excluido",
+      "estado": "CONFORME",
+      "observado": "2019-12-31T23:59:00+00:00"
+    },
+    {
+      "id": "C06",
+      "requisito": "T10/T11",
+      "esperado": "Rechazar ambigüedad, inexistencia, desorden y CSV roto. Verano UTC+3",
+      "estado": "CONFORME",
+      "observado": 9
+    },
+    {
+      "id": "C07",
+      "requisito": "T09/T10",
+      "esperado": "La API de lectura debe ligar el reloj a sus bytes verificados",
+      "estado": "DESVIACION",
+      "observado": {
+        "helsinki": "2019-03-18T00:00:00+00:00",
+        "sustituto": "2019-03-18T02:00:00+00:00"
+      }
+    },
+    {
+      "id": "C08",
+      "requisito": "T11",
+      "esperado": "Separación de formatos válidos y revelación de seis decimales en formato normal",
+      "estado": "CONFORME",
+      "observado": [
+        [
+          110000,
+          120000,
+          90000,
+          110000
+        ],
+        [
+          110000,
+          120000,
+          90000,
+          110000
+        ],
+        [
+          110000,
+          120000,
+          90000,
+          110000
+        ]
+      ]
+    },
+    {
+      "id": "C09",
+      "requisito": "T11",
+      "esperado": "Sin reinterpretar un cierre de seis decimales, incoherente o sin volumen bajo formato de origen conocido",
+      "estado": "DESVIACION",
+      "observado": {
+        "filas": [
+          "1,10000,1,20000,0,90000,1,123456,0",
+          "1,10000,1,20000,0,90000,1,30000,0",
+          "1,10000,1,20000,0,90000,1,10000"
+        ],
+        "leido": [
+          [
+            110000,
+            120000,
+            90000,
+            100000
+          ],
+          [
+            110000,
+            120000,
+            90000,
+            100000
+          ],
+          [
+            110000,
+            120000,
+            90000,
+            100000
+          ]
+        ],
+        "legado": [
+          [
+            110000,
+            120000,
+            90000,
+            100000
+          ],
+          [
+            110000,
+            120000,
+            90000,
+            100000
+          ],
+          [
+            110000,
+            120000,
+            90000,
+            100000
+          ]
+        ]
+      }
+    },
+    {
+      "id": "C10",
+      "requisito": "T11",
+      "esperado": "Varias interpretaciones válidas se aíslan",
+      "estado": "CONFORME",
+      "observado": null
+    },
+    {
+      "id": "C11",
+      "requisito": "T11/T12",
+      "esperado": "Evitar publicar C30 si el último cierre del formato declarado por el generador es inválido",
+      "estado": "DESVIACION",
+      "observado": {
+        "estado": "COMPLETA",
+        "d_ticks": 10000,
+        "cierre": 100000
+      }
+    },
+    {
+      "id": "C12",
+      "requisito": "T11",
+      "esperado": "Un minuto inválido en cualquier permutación",
+      "estado": "CONFORME",
+      "observado": {
+        "permutaciones": 24,
+        "salida": {
+          "barra": null,
+          "filas": 4,
+          "duplicados": 3,
+          "motivos": [
+            "DUPLICADO_CONFLICTIVO",
+            "PRECIO_FORMATO"
+          ]
+        }
+      }
+    },
+    {
+      "id": "C13",
+      "requisito": "T09",
+      "esperado": "La copia que efectivamente se interpreta coincide con el flujo verificado",
+      "estado": "DESVIACION",
+      "observado": {
+        "entrada": 110000,
+        "apertura_tras_fallo_inyectado": 100000
+      }
+    },
+    {
+      "id": "C14",
+      "requisito": "T09",
+      "esperado": "Booleanos estrictos en el manifiesto",
+      "estado": "DESVIACION",
+      "observado": {
+        "admite_ceros_numericos": true
+      }
+    },
+    {
+      "id": "D01",
+      "requisito": "T08/T12",
+      "esperado": "Inicio propio y prefijos invariantes tras cambiar las barras posteriores",
+      "estado": "CONFORME",
+      "observado": {
+        "intervalos": 26,
+        "con_sufijo": 23
+      }
+    },
+    {
+      "id": "D02",
+      "requisito": "T12",
+      "esperado": "Nueve huecos en límites e intersecciones y fecha vacía",
+      "estado": "CONFORME",
+      "observado": 9
+    },
+    {
+      "id": "D03",
+      "requisito": "T11/T12",
+      "esperado": "Dos motivos y duplicados no multiplican el minuto",
+      "estado": "CONFORME",
+      "observado": {
+        "afectados": 12,
+        "filas_incidencia": 3,
+        "minutos": 1
+      }
+    },
+    {
+      "id": "D04",
+      "requisito": "T08",
+      "esperado": "Publicar cambio entre fases y cuerpo inicial o vista equivalente",
+      "estado": "DESVIACION",
+      "observado": {
+        "salto": 10,
+        "cuerpo": 2,
+        "Q_suma": 104,
+        "Q_conjunta": 244,
+        "V_suma": 12,
+        "V_conjunta": 22
+      }
+    },
+    {
+      "id": "D05",
+      "requisito": "T12/T13",
+      "esperado": "Rechazar tablas mutiladas aunque los IDs restantes existan",
+      "estado": "DESVIACION",
+      "observado": [
+        "sin_jornadas",
+        "falta_vinculo_P100",
+        "validos_negativos",
+        "clave_fisica_desligada",
+        "sin_episodios",
+        "motivo_desconocido",
+        "fecha_distinta"
+      ]
+    },
+    {
+      "id": "D06",
+      "requisito": "T13",
+      "esperado": "Claves repetidas y huérfanos rechazados",
+      "estado": "CONFORME",
+      "observado": 6
+    },
+    {
+      "id": "P01",
+      "requisito": "T13",
+      "esperado": "Dos años, tablas vacías tipadas, nulos, filas, orden e igualdad de dos publicaciones",
+      "estado": "CONFORME",
+      "observado": {
+        "archivos": 12,
+        "filas": {
+          "jornada": 18,
+          "intervalo": 81,
+          "vinculo": 174,
+          "metrica": 1,
+          "episodio": 0,
+          "incidencia": 0
+        },
+        "run_id": "597a71a950cb2e7dce9155d68214890c6e0f8088442cdc8f78b1d4ccb924bcfc"
+      }
+    },
+    {
+      "id": "P02",
+      "requisito": "T13",
+      "esperado": "Destino existente, excepción controlada y corrupción de archivo se detectan",
+      "estado": "CONFORME",
+      "observado": 3
+    },
+    {
+      "id": "P03",
+      "requisito": "T13",
+      "esperado": "Dos escritores cooperantes, bloqueo real y un único resultado",
+      "estado": "CONFORME",
+      "observado": {
+        "escritores": 2,
+        "publicaciones": 1
+      }
+    },
+    {
+      "id": "P04",
+      "requisito": "T12/T13",
+      "esperado": "El publicador debe rechazar una agenda alterada por el productor de lotes",
+      "estado": "DESVIACION",
+      "observado": {
+        "repetir": {
+          "jornadas": 24,
+          "id_igual": true,
+          "archivos": 12
+        },
+        "omitir": {
+          "jornadas": 12,
+          "id_igual": true,
+          "archivos": 12
+        },
+        "desorden": {
+          "jornadas": 18,
+          "id_igual": true,
+          "archivos": 12
+        },
+        "fuera": {
+          "jornadas": 24,
+          "id_igual": true,
+          "archivos": 12
+        },
+        "vacio": {
+          "jornadas": 0,
+          "id_igual": true,
+          "archivos": 0
+        }
+      }
+    },
+    {
+      "id": "P05",
+      "requisito": "T13",
+      "esperado": "Reconciliar metadatos con las filas e identidad al releer",
+      "estado": "DESVIACION",
+      "observado": [
+        "conteos",
+        "run_id",
+        "tzif",
+        "entrada",
+        "revision"
+      ]
+    },
+    {
+      "id": "P06",
+      "requisito": "T13",
+      "esperado": "Detectar lote omitido antes de renombrar",
+      "estado": "DESVIACION",
+      "observado": {
+        "declaradas": 1,
+        "reales": 0,
+        "verificacion_acepta": true
+      }
+    },
+    {
+      "id": "P07",
+      "requisito": "T09/T13",
+      "esperado": "No copiar metadatos libres a un manifiesto exportable",
+      "estado": "DESVIACION",
+      "observado": {
+        "campo_extra_preservado": true
+      }
+    },
+    {
+      "id": "P08",
+      "requisito": "T13",
+      "esperado": "Sin temporales ni bloqueo tras fallo persistente al cerrar escritores",
+      "estado": "DESVIACION",
+      "observado": {
+        "lock": true,
+        "staging": true,
+        "publicado": false
+      }
+    },
+    {
+      "id": "P09",
+      "requisito": "T13",
+      "esperado": "Campos float no finitos y ticks fraccionarios rechazados",
+      "estado": "CONFORME",
+      "observado": 3
+    },
+    {
+      "id": "P10",
+      "requisito": "T09/T13",
+      "esperado": "Revisión vinculada al código usado y alcance de identidad verificable",
+      "estado": "DESVIACION",
+      "observado": {
+        "acepta_revision_nula": true,
+        "claves_en_manifiesto": false,
+        "numpy_en_manifiesto": false
+      }
+    },
+    {
+      "id": "E01",
+      "requisito": "T14",
+      "esperado": "Cuantiles tipo 7 n=0,1,2, empates, 800 comparaciones y no finitos",
+      "estado": "CONFORME",
+      "observado": 800
+    },
+    {
+      "id": "E02",
+      "requisito": "T14",
+      "esperado": "Salida finita si la mediana exacta es cero",
+      "estado": "DESVIACION",
+      "observado": "inf"
+    },
+    {
+      "id": "E03",
+      "requisito": "T14",
+      "esperado": "Máscaras de dos vistas y rechazo de alias duplicados",
+      "estado": "CONFORME",
+      "observado": {
+        "agenda": 5,
+        "disponibles_TK": 4,
+        "disponibles_NY": 3,
+        "pares": 2,
+        "metodo": "intersección manual"
+      }
+    },
+    {
+      "id": "E04",
+      "requisito": "T14",
+      "esperado": "No aceptar fecha inválida como clave de vista",
+      "estado": "DESVIACION",
+      "observado": {
+        "acepta_texto": true
+      }
+    },
+    {
+      "id": "E05",
+      "requisito": "T14",
+      "esperado": "Separar ausente, métrica nula y no aplicable en denominadores",
+      "estado": "DESVIACION",
+      "observado": {
+        "sin_fila": null,
+        "nulo": null,
+        "requiere_union_externa": true
+      }
+    },
+    {
+      "id": "E06",
+      "requisito": "T14",
+      "esperado": "Índices anuales contiguos sin envolver y máscaras comunes",
+      "estado": "CONFORME",
+      "observado": {
+        "5": {
+          "B": 2000,
+          "semilla": 20261220,
+          "sha256": "587b7599d6149efc97c8ad28938acdeaacc4efc9cd7d53508dfe15719c87aad3"
+        },
+        "10": {
+          "B": 2000,
+          "semilla": 20261225,
+          "sha256": "b24e96bdca35504d9eedd6a10f9417f3663b2ff5776dea08ea7e2d7eabb2451e"
+        },
+        "20": {
+          "B": 2000,
+          "semilla": 20261235,
+          "sha256": "18866d9ac801602554dede995f33b3fee2b0322b0d0297fbca46ec6ae63d84a3"
+        }
+      }
+    },
+    {
+      "id": "E07",
+      "requisito": "T14",
+      "esperado": "Rechazo de huecos internos, año corto, duplicados, desorden, fines de semana y vacío",
+      "estado": "CONFORME",
+      "observado": 6
+    },
+    {
+      "id": "E08",
+      "requisito": "T14",
+      "esperado": "Contrastar extremos de la agenda contra el dominio completo solicitado",
+      "estado": "DESVIACION",
+      "observado": {
+        "esperadas": 1043,
+        "aceptadas": 1042
+      }
+    }
+  ]
+}

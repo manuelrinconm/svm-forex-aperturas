@@ -1,0 +1,11 @@
+test_t09_bounded (test_integracion_c023.C023Tests.test_t09_bounded) ... ok
+test_t10_utc_boundary (test_integracion_c023.C023Tests.test_t10_utc_boundary) ... ok
+test_t11_duplicates_and_invalid (test_integracion_c023.C023Tests.test_t11_duplicates_and_invalid) ... ok
+test_t12_masks_and_aliases (test_integracion_c023.C023Tests.test_t12_masks_and_aliases) ... ok
+test_t13_atomic_typed (test_integracion_c023.C023Tests.test_t13_atomic_typed) ... ok
+test_t14_quantiles_and_blocks (test_integracion_c023.C023Tests.test_t14_quantiles_and_blocks) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.485s
+
+OK

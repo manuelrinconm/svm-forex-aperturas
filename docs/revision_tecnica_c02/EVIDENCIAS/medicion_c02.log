@@ -1,0 +1,12 @@
+test_exhaustive_bounds (test_medicion_c02.MedicionTests.test_exhaustive_bounds) ... ok
+test_invalid (test_medicion_c02.MedicionTests.test_invalid) ... ok
+test_t05_examples (test_medicion_c02.MedicionTests.test_t05_examples) ... ok
+test_t06_t07_symmetry (test_medicion_c02.MedicionTests.test_t06_t07_symmetry) ... ok
+test_t08_gap_and_prefix (test_medicion_c02.MedicionTests.test_t08_gap_and_prefix) ... ok
+test_t15_legacy (test_medicion_c02.MedicionTests.test_t15_legacy) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.796s
+
+OK
+C02.2: 8420 secuencias OHLC enumeradas

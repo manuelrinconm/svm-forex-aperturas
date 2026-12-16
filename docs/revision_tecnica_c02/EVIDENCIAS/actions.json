@@ -1,0 +1,271 @@
+{
+  "referencia": "01d735c67bf33534adcaf70a6f3a2ea4ccc9b2ba",
+  "publicacion_previa": [
+    [
+      "3d43c2deb9e5d51a6cf543d0d610e7b4cde285d8",
+      "ede77990a79f501e1619400e7c8871df4d298f1e",
+      "C02-R: encargo de auditoría independiente previa a C03, revisión congelada y publicación obligatoria",
+      "01d735c67bf33534adcaf70a6f3a2ea4ccc9b2ba"
+    ],
+    [
+      "01d735c67bf33534adcaf70a6f3a2ea4ccc9b2ba",
+      "dd7ffa1530c1e8910357c3012b78cb65d43c404c",
+      "C02.3: documentar pruebas 160/160, límites y bloqueo C03",
+      "67dcd2df3bdbad26c046ed9394ab9efdae0b450e"
+    ]
+  ],
+  "origen": "GitHub Actions. Metadatos y extractos seleccionados, sin registros de autenticación.",
+  "ci": [
+    {
+      "run": 49689390764,
+      "job": 153058903020,
+      "head": "ebc52d49d3cf24b34f8a94b9aec4c722101e4852",
+      "run_job": 49689390764,
+      "workflow": ".github/workflows/c021-calendario.yml",
+      "conclusion": "success",
+      "job_status": "success",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Run python -m pip install tzdata==2026.6",
+          "success"
+        ],
+        [
+          "Run test ! -e research",
+          "success"
+        ],
+        [
+          "Post Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ],
+      "extractos": [
+        "Successfully set up CPython (3.12.16)",
+        "Successfully installed tzdata-2026.6",
+        "test ! -e research",
+        "T01: 1043 fechas, 3129 anclas, 6258 vinculos principales, 5215 fases, 2086 traslapes, 1043 vacios, 65 desfases, 1335960 minutos unicos, 353700 compartidos; LD16 contrastado",
+        "Ran 4 tests in 0.512s",
+        "OK"
+      ],
+      "casos_ok": 4,
+      "blobs_iguales_al_corte": {
+        ".github/workflows/c021-calendario.yml": "6e73c19a8a223995ead0b9d848866c88441330df",
+        "caracterizacion/calendario_c02.py": "2fa8f0238fae90e7dd69ee1b89d3d7b3123ada3f",
+        "docs/caracterizacion_integral_c01/ANEXOS/calendario_2016_2019.csv": "e9d85e1b63de1a1f3c8933fb4fa960233af097c9",
+        "tests/test_calendario_c02.py": "505b48527d1dfc026c8b0189773dbf287366a815"
+      }
+    },
+    {
+      "run": 49689549770,
+      "job": 153059426333,
+      "head": "66ff9bb4b52e403fc51c0dfd52f8992a3228bb1f",
+      "run_job": 49689549770,
+      "workflow": ".github/workflows/c022-medicion.yml",
+      "conclusion": "success",
+      "job_status": "success",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Run python -m pip install numpy==2.3.5",
+          "success"
+        ],
+        [
+          "Run test ! -e research",
+          "success"
+        ],
+        [
+          "Post Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ],
+      "extractos": [
+        "Successfully set up CPython (3.12.16)",
+        "Successfully installed numpy-2.3.5",
+        "test ! -e research",
+        "Ran 6 tests in 1.183s",
+        "OK",
+        "C02.2: 8420 secuencias OHLC enumeradas"
+      ],
+      "casos_ok": 6,
+      "blobs_iguales_al_corte": {
+        ".github/workflows/c022-medicion.yml": "4b22680acaa8feb13cfaae4b6de43ae9913ec461",
+        "caracterizacion/medicion_c02.py": "1a250fca312dd118506d2ee02bfc5857386033d9",
+        "tests/test_medicion_c02.py": "a9b12a48e882ccf073ab21b5ff779b8e9f61ccee"
+      }
+    },
+    {
+      "run": 49690392598,
+      "job": 153062316115,
+      "head": "80d9d699d17a782394fbc4d1bb0dea0c53228971",
+      "run_job": 49690392598,
+      "workflow": ".github/workflows/c023-integracion.yml",
+      "conclusion": "success",
+      "job_status": "success",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Run python -m pip install tzdata==2026.6 numpy==2.3.5 pyarrow==22.0.0",
+          "success"
+        ],
+        [
+          "Run test ! -e research",
+          "success"
+        ],
+        [
+          "Post Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ],
+      "extractos": [
+        "Successfully set up CPython (3.12.16)",
+        "Successfully installed numpy-2.3.5 pyarrow-22.0.0 tzdata-2026.6",
+        "test ! -e research",
+        "Ran 6 tests in 0.395s",
+        "OK"
+      ],
+      "casos_ok": 6,
+      "blobs_iguales_al_corte": {
+        ".github/workflows/c023-integracion.yml": "c3ab879eeff83e19f2ce05a3facf7b32674e16af",
+        "caracterizacion/calendario_c02.py": "2fa8f0238fae90e7dd69ee1b89d3d7b3123ada3f",
+        "caracterizacion/estadistica_c023.py": "c85511da8cec13122c540a2b3a570e2e3318b8d4",
+        "caracterizacion/integracion_c023.py": "7839391ec1655cbfa757b1d439214014e07a1959",
+        "caracterizacion/lector_c023.py": "56bb823991f06877e0c0ef80c915cb865ed4f612",
+        "caracterizacion/medicion_c02.py": "1a250fca312dd118506d2ee02bfc5857386033d9",
+        "caracterizacion/publicacion_c023.py": "20ad40b54f998c2ecfd7194b99dd4036be837dc7",
+        "tests/test_calendario_c02.py": "505b48527d1dfc026c8b0189773dbf287366a815",
+        "tests/test_integracion_c023.py": "644727375dac9308aeb949fbc38b1fd43e7c6621",
+        "tests/test_medicion_c02.py": "a9b12a48e882ccf073ab21b5ff779b8e9f61ccee"
+      }
+    },
+    {
+      "run": 49690397790,
+      "job": 153062334102,
+      "head": "67dcd2df3bdbad26c046ed9394ab9efdae0b450e",
+      "run_job": 49690397790,
+      "workflow": ".github/workflows/test.yml",
+      "conclusion": "success",
+      "job_status": "success",
+      "steps": [
+        [
+          "Set up job",
+          "success"
+        ],
+        [
+          "Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Run python -m pip install -r requirements-ml.txt",
+          "success"
+        ],
+        [
+          "Run python -m pip install tzdata==2026.6 pyarrow==22.0.0",
+          "success"
+        ],
+        [
+          "Run python -m unittest discover -s tests -v",
+          "success"
+        ],
+        [
+          "Run python potencial_eurusd.py",
+          "success"
+        ],
+        [
+          "Post Run actions/setup-python@v5",
+          "success"
+        ],
+        [
+          "Post Run actions/checkout@v4",
+          "success"
+        ],
+        [
+          "Complete job",
+          "success"
+        ]
+      ],
+      "extractos": [
+        "Successfully set up CPython (3.12.16)",
+        "Successfully installed cloudpickle-3.1.3 joblib-1.6.0 numpy-2.3.5 scikit-learn-1.8.0 scipy-1.17.0 threadpoolctl-3.8.0",
+        "Successfully installed pyarrow-22.0.0 tzdata-2026.6",
+        "T01: 1043 fechas, 3129 anclas, 6258 vinculos principales, 5215 fases, 2086 traslapes, 1043 vacios, 65 desfases, 1335960 minutos unicos, 353700 compartidos; LD16 contrastado",
+        "Ran 160 tests in 5.192s",
+        "C02.2: 8420 secuencias OHLC enumeradas",
+        "OK"
+      ],
+      "casos_ok": 160,
+      "blobs_iguales_al_corte": {
+        ".github/workflows/test.yml": "e946ce54d79bb28c7dcaf312dd28ce6eb9196403",
+        "caracterizacion/calendario_c02.py": "2fa8f0238fae90e7dd69ee1b89d3d7b3123ada3f",
+        "caracterizacion/estadistica_c023.py": "c85511da8cec13122c540a2b3a570e2e3318b8d4",
+        "caracterizacion/integracion_c023.py": "7839391ec1655cbfa757b1d439214014e07a1959",
+        "caracterizacion/lector_c023.py": "56bb823991f06877e0c0ef80c915cb865ed4f612",
+        "caracterizacion/medicion_c02.py": "1a250fca312dd118506d2ee02bfc5857386033d9",
+        "caracterizacion/publicacion_c023.py": "20ad40b54f998c2ecfd7194b99dd4036be837dc7",
+        "tests/test_calendario_c02.py": "505b48527d1dfc026c8b0189773dbf287366a815",
+        "tests/test_integracion_c023.py": "644727375dac9308aeb949fbc38b1fd43e7c6621",
+        "tests/test_medicion_c02.py": "a9b12a48e882ccf073ab21b5ff779b8e9f61ccee"
+      }
+    }
+  ]
+}
