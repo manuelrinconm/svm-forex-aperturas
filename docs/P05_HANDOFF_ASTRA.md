@@ -1,3 +1,5 @@
+> **Continuidad del 15 de diciembre de 2026** · Consultar el [índice vigente C01](caracterizacion_integral_c01/README.md) y la [primera tarea C02.1](caracterizacion_integral_c01/HOJA_DE_RUTA.md). El trabajo continúa con la descripción integral de jornadas y un calendario sin cotizaciones. Se preservan [P06.2](P06_2_RESULTADO_PILOTO.md), [P06.3A](P06_3A_RESULTADO_VIABILIDAD.md) y la propuesta P07 aplazada. P05.5 y P06.4 siguen bloqueadas. Los permisos de ensayos anteriores no se extienden a C03.
+
 > **Actualización del 14 de diciembre de 2026.** [Índice y dictamen independiente P05](revision_predictiva_p05/README.md) · [Informe PDF](revision_predictiva_p05/DICTAMEN_CIENTIFICO.pdf) · [Hoja de ruta](revision_predictiva_p05/HOJA_DE_RUTA.md). La revisión reprodujo el piloto y la potencia y archivó ambos ZIP. P05.5 sigue bloqueada. P06.0 es una propuesta pendiente de ratificación. Se conserva debajo el [texto original](https://github.com/manuelrinconm/svm-forex-aperturas/blob/5037d6462061f2b8a3b91565e7774445b9927d11/docs/P05_HANDOFF_ASTRA.md) como registro del encargo.
 
 # Continuidad científica — revisión P05.4B para Astra

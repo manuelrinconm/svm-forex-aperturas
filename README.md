@@ -1,3 +1,7 @@
+> **Continuidad del 15 de diciembre de 2026** · [Diseño C01 de jornadas completas](docs/caracterizacion_integral_c01/README.md) · [Dictamen científico](docs/caracterizacion_integral_c01/DICTAMEN_CIENTIFICO.pdf) · [Siguiente tarea C02.1](docs/caracterizacion_integral_c01/HOJA_DE_RUTA.md)
+>
+> La prioridad vigente es describir Tokio, Londres, Nueva York y sus traslapes. El primer desarrollo propuesto es el calendario sin precios. Las instrucciones de la fase inicial se conservan a continuación como antecedente. No habilitan lecturas históricas, calificación, predicción ni operaciones.
+
 # SVM Forex Aperturas
 
 Fase 1 — medición retrospectiva del potencial observable de aperturas del EUR/USD con OHLC M1.
