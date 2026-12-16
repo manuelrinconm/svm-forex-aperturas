@@ -3,12 +3,12 @@ Only synthetic runner; the historical authorization gate remains closed.
 """
 from datetime import date, datetime, timedelta
 from math import isfinite
-from itertools import groupby
+from itertools import groupby, pairwise
 from .calendario_c02 import construir_fecha, cargar_zonas, minutos, MIN, UTC
 from .lector_c023 import validar_manifiesto, leer_acotado
-from .medicion_c02 import medir_intervalo
+from .medicion_c02 import medir_intervalo, I64
 
-TABLAS=("jornada","intervalo","vinculo","metrica","episodio","incidencia")
+TABLAS=("jornada","intervalo","vinculo","metrica","episodio","incidencia","frontera")
 def id_intervalo(iv):
     return None if iv is None else "/".join(t.isoformat() for t in iv)
 
@@ -43,17 +43,48 @@ def fecha_tablas(d,zonas,registros):
         key=id_intervalo((t,e))
         out["intervalo"].append(dict(intervalo_id=key,inicio_utc=t,fin_utc=e,n=n,validos=validos,
             invalidos=invalidos,ausentes=ausentes,duplicados=duplicados,hueco_max=max_hueco,
-            estado=estado,version="C02.2-v1"))
+            estado=estado,version="C02.2-v2"))
         if estado=="COMPLETA":
             z=medir_intervalo(b)
             out["metrica"].append(dict(intervalo_id=key,**z["metrica"],nulos=z["nulos"]))
             out["episodio"].extend(dict(intervalo_id=key,**ep) for ep in z["episodios"])
+    out["frontera"]=fronteras(out["vinculo"],out["intervalo"],out["metrica"])
     validar_tablas(out,d,zonas)
     return out
 
 CLAVES={"jornada":("D","plaza","escenario"),"intervalo":("intervalo_id",),
         "vinculo":("D","escenario","sujeto","funcion"),"metrica":("intervalo_id",),
-        "episodio":("intervalo_id","sentido","ordinal"),"incidencia":("minuto_utc","motivo")}
+        "episodio":("intervalo_id","sentido","ordinal"),"incidencia":("minuto_utc","motivo"),"frontera":("D","escenario","instante_utc")}
+def fronteras(vinculos,intervalos,metricas):
+    """One transition per adjacent phase and scenario; not an additional observation
+    of market movement. Shared physical intervals remain stored once.
+    """
+    iv={r["intervalo_id"]:r for r in intervalos}
+    met={r["intervalo_id"]:r for r in metricas}
+    grupos={}
+    for v in vinculos:
+        if v["funcion"].startswith("FASE_"):
+            grupos.setdefault((v["D"],v["escenario"]),[]).append(v)
+    out=[]
+    for (d,esc),vs in sorted(grupos.items()):
+        vs=sorted(vs,key=lambda v:v["funcion"])
+        for a,b in pairwise(vs):
+            ka,kb=a["intervalo_id"],b["intervalo_id"]
+            if iv[ka]["fin_utc"]!=iv[kb]["inicio_utc"]:
+                raise ValueError("Fases no contiguas")
+            x,y=met.get(ka),met.get(kb)
+            motivo=None if x is not None and y is not None else (
+                "AMBAS_INCOMPLETAS" if x is None and y is None else "IZQUIERDA_INCOMPLETA" if x is None else "DERECHA_INCOMPLETA")
+            g=None if motivo else y["O"]-x["Z"]
+            c=None if y is None else y["cuerpo_inicial"]
+            dv=None if motivo else abs(g+c)-abs(c)
+            dq=None if motivo else (g+c)**2-c*c
+            if any(v is not None and abs(v)>I64 for v in (g,c,dv,dq)):
+                raise OverflowError("Frontera no cabe en int64")
+            out.append(dict(D=d,escenario=esc,instante_utc=iv[kb]["inicio_utc"],
+                izquierda_id=ka,derecha_id=kb,salto=g,cuerpo_inicial=c,ajuste_V=dv,ajuste_Q=dq,motivo=motivo))
+    return out
+
 def fechas_esperadas(m):
     a,b=validar_manifiesto(m);d=a.date()
     while d<b.date():
@@ -74,7 +105,7 @@ def validar_tablas(out,d=None,zonas=None):
     for k,cols in CLAVES.items():
         keys=[tuple(r[c] for c in cols) for r in out[k]]
         if len(keys)!=len(set(keys)):raise ValueError("Clave duplicada: "+k)
-    fechas={r["D"] for k in ("jornada","vinculo") for r in out[k]}
+    fechas={r["D"] for k in ("jornada","vinculo","frontera") for r in out[k]}
     fechas.update(r["inicio_utc"].date() for r in out["intervalo"])
     fechas.update(r["minuto_utc"].date() for r in out["incidencia"])
     if d is None:
@@ -132,6 +163,9 @@ def validar_tablas(out,d=None,zonas=None):
                 raise ValueError("Episodios no conciliados")
             if any(x["recuperacion"] is None or x["recuperacion"]>=y["inicio"] for x,y in zip(ep,ep[1:])):
                 raise ValueError("Episodios superpuestos")
+    esperadas=fronteras(out["vinculo"],out["intervalo"],out["metrica"])
+    if sorted(out["frontera"],key=lambda x:(x["D"],x["escenario"],x["instante_utc"]))!=esperadas:
+        raise ValueError("Fronteras no conciliadas")
     for r in out["incidencia"]:
         t=r["minuto_utc"]
         if t.utcoffset()!=timedelta(0) or t.second or t.microsecond or not r["motivo"] or type(r["filas"]) is not int or r["filas"]<1 or r["duplicados"]!=r["filas"]-1:
