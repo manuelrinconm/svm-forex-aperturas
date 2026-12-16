@@ -12,11 +12,11 @@ from caracterizacion.integracion_c023 import fecha_tablas,iterar_fechas
 from caracterizacion.estadistica_c023 import cuantil7,observaciones,indices_bloques
 
 HEADER="Time (EET),Open,High,Low,Close,Volume"
-def fixture(rows,ini="2019-03-18",fin="2019-03-19"):
+def fixture(rows,ini="2019-03-18",fin="2019-03-19",dialecto="LEGACY_COMA_4_PARES_VOL_ENTERO"):
     raw=(HEADER+"\n"+"\n".join(rows)+("\n" if rows else "")).encode()
     return raw,dict(permiso="C02.3_SINTETICO",tipo="SINTETICO",zona="Europe/Helsinki",
         sello="inicio",reloj_confirmado=False,recepcion_historica_confirmada=False,
-        identidad="fixture",procedencia="inventada",cabecera=HEADER,registro_final_integro=True,
+        identidad="fixture",procedencia="inventada",cabecera=HEADER,registro_final_integro=True,dialecto=dialecto,
         bytes=len(raw),sha256=hashlib.sha256(raw).hexdigest(),inicio=ini,fin_exclusivo=fin)
 def row(h,price="1,10000,1,10010,1,09990,1,10005,0"):
     return h+","+price
@@ -44,7 +44,7 @@ class C023Tests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     copiar_prefijo("fake",Path(d)/str(j),bad,lambda *a,**k:io.BytesIO(raw))
             def no_open(*a,**k):raise AssertionError("No debe abrir")
-            for bad in [None,{},dict(m,tipo="HISTORICO"),dict(m,fin_exclusivo="2025-01-01")]:
+            for bad in [None,{},dict(m,tipo="HISTORICO"),dict(m,fin_exclusivo="2025-01-01"),dict(m,dialecto="AUTO"),{k:v for k,v in m.items() if k!="dialecto"}]:
                 with self.assertRaises(ValueError):copiar_prefijo("fake",Path(d)/"x",bad,no_open)
     def test_t10_utc_boundary(self):
         last=row("2020.01.01 01:59:00");nextrow=row("2020.01.01 02:00:00")
@@ -92,7 +92,7 @@ class C023Tests(unittest.TestCase):
     def test_t13_atomic_typed(self):
         from caracterizacion.publicacion_c023 import publicar_sintetico,verificar_publicacion
         import pyarrow.parquet as pq
-        raw,m=fixture([row("2019.03.18 %02d:%02d:00"%(2+i//60,i%60),"1.10000,1.10000,1.10000,1.10000,0") for i in range(30)])
+        raw,m=fixture([row("2019.03.18 %02d:%02d:00"%(2+i//60,i%60),"1.10000,1.10000,1.10000,1.10000,0") for i in range(30)],dialecto="CSV_PUNTO_VOL_ENTERO")
         with tempfile.TemporaryDirectory() as d:
             p=Path(d);src=p/"fake.csv";src.write_bytes(raw)
             a=publicar_sintetico(src,m,p/"a","0"*40)
