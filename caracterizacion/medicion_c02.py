@@ -52,7 +52,7 @@ def medir_intervalo(barras):
         r=c-prev;g=o-prev
         V+=abs(r);Vmin+=abs(g)+2*(h-l)-abs(c-o)
         Q+=r*r;n_saltos+=int(g!=0);salto_abs+=abs(g)
-        logs.append((math.log(c)-math.log(prev))**2)
+        logs.append((math.log1p((c-prev)/prev) if abs(c-prev)<=prev//2 else math.log(c/prev))**2)
         prev=c
     ds=max(di,mayor_rango);us=max(ui,mayor_rango)
     if not (0<=dc<=di<=ds<=R and 0<=uc<=ui<=us<=R and d<=R and d<=V<=Vmin):
@@ -61,7 +61,7 @@ def medir_intervalo(barras):
     arriba=sum(c>O for c in x[1:]);abajo=sum(c<O for c in x[1:]);igual=n-arriba-abajo
     signos=[1 if c>O else -1 for c in x[1:] if c!=O]
     epD=episodios(x,"D");epU=episodios(x,"U")
-    m=dict(n=n,O=O,Z=Z,H=H,L=L,delta=delta,d=d,s=s,A=A,B=B,R=R,GH=GH,GL=GL,
+    m=dict(n=n,O=O,Z=Z,H=H,L=L,cuerpo_inicial=b[0][3]-O,delta=delta,d=d,s=s,A=A,B=B,R=R,GH=GH,GL=GL,
            pos=razon(GL,R),balance=razon(A-B,R),D_c=dc,D_inf=di,D_sup=ds,U_c=uc,U_inf=ui,U_sup=us,
            ancho_D=ds-di,ancho_U=us-ui,V=V,Vmin=Vmin,ef=razon(d,V),ef_max=razon(d,Vmin),
            n_saltos=n_saltos,salto_abs=salto_abs,Q=Q,vol=math.sqrt(Q)/10,vol_m1=math.sqrt(Q/n)/10,
