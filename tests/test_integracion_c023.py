@@ -3,6 +3,7 @@ import hashlib
 import io
 import json
 import tempfile
+import subprocess
 import unittest
 from datetime import date,datetime,timedelta
 from pathlib import Path
@@ -91,20 +92,21 @@ class C023Tests(unittest.TestCase):
         self.assertTrue(all(x["festivo"] is None for x in empty["jornada"]))
     def test_t13_atomic_typed(self):
         from caracterizacion.publicacion_c023 import publicar_sintetico,verificar_publicacion
+        revision=subprocess.check_output(['git','rev-parse','HEAD'],text=True).strip()
         import pyarrow.parquet as pq
         raw,m=fixture([row("2019.03.18 %02d:%02d:00"%(2+i//60,i%60),"1.10000,1.10000,1.10000,1.10000,0") for i in range(30)],dialecto="CSV_PUNTO_VOL_ENTERO")
         with tempfile.TemporaryDirectory() as d:
             p=Path(d);src=p/"fake.csv";src.write_bytes(raw)
-            a=publicar_sintetico(src,m,p/"a","0"*40)
-            b=publicar_sintetico(src,m,p/"b","0"*40)
+            a=publicar_sintetico(src,m,p/"a",revision)
+            b=publicar_sintetico(src,m,p/"b",revision)
             self.assertEqual(a,b);self.assertEqual(verificar_publicacion(p/"a"),a)
             t=pq.read_table(p/"a/2019/metrica.parquet")
             self.assertEqual(t.num_rows,1);r=t.to_pylist()[0];self.assertEqual(r["O"],110000);self.assertIsNone(r["ef"]);self.assertEqual(json.loads(r["nulos"])["F"],"SIN_SIGNO")
-            with self.assertRaises(FileExistsError):publicar_sintetico(src,m,p/"a","0"*40)
+            with self.assertRaises(FileExistsError):publicar_sintetico(src,m,p/"a",revision)
             def broken(*args):
                 yield from iterar_fechas(*args)
                 raise RuntimeError("Interrupción")
-            with self.assertRaises(RuntimeError):publicar_sintetico(src,m,p/"c","0"*40,iterador=broken)
+            with self.assertRaises(RuntimeError):publicar_sintetico(src,m,p/"c",revision,iterador=broken)
             self.assertFalse((p/"c").exists());self.assertFalse(any(x.name.startswith(".c") for x in p.iterdir()))
             f=p/"b/2019/metrica.parquet";f.write_bytes(f.read_bytes()+b"corrupt")
             with self.assertRaises(ValueError):verificar_publicacion(p/"b")
