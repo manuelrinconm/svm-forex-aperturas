@@ -70,6 +70,6 @@ class CustodiaTests(unittest.TestCase):
             p=Path(d);src=p/"fake.csv";src.write_bytes(raw)
             with patch.object(pq,"ParquetWriter",Fault):
                 with self.assertRaisesRegex(OSError,"Fallo jornada"):pu.publicar_sintetico(src,m,p/"out",rev)
-            self.assertEqual(len(closed),6)
+            self.assertEqual(len(closed),7)
             self.assertEqual(sorted(x.name for x in p.iterdir()),["fake.csv"])
             self.assertTrue(pu.publicar_sintetico(src,m,p/"out",rev)["salidas"])
