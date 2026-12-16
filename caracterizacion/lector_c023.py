@@ -5,10 +5,13 @@ import csv
 import hashlib
 import re
 import tempfile
+import os
+from functools import lru_cache
+from zoneinfo import ZoneInfo
 from datetime import date, datetime, time
 from pathlib import Path
 from collections import defaultdict
-from .calendario_c02 import INICIO, FIN, UTC, MIN
+from .calendario_c02 import INICIO, FIN, UTC, MIN, cargar_zonas
 
 PERMISO="C02.3_SINTETICO"
 BLOQUE=1024*1024
@@ -21,18 +24,23 @@ DIALECTOS={
     "CSV_COMA_CITADA_VOL_ENTERO":(6,False,1),
 }
 
+CAMPOS=frozenset(("permiso","tipo","zona","sello","reloj_confirmado","recepcion_historica_confirmada","bytes","sha256","identidad","procedencia","cabecera","registro_final_integro","dialecto","inicio","fin_exclusivo"))
+
 def validar_manifiesto(m):
     if not isinstance(m,dict) or m.get("permiso")!=PERMISO or m.get("tipo")!="SINTETICO":
         raise ValueError("Sólo pruebas artificiales C02.3; C03 no autorizado")
-    if (m.get("zona"),m.get("sello"),m.get("reloj_confirmado"),m.get("recepcion_historica_confirmada"))!=("Europe/Helsinki","inicio",False,False):
+    if set(m)!=CAMPOS:raise ValueError("Campos de manifiesto distintos del contrato")
+    if m["zona"]!="Europe/Helsinki" or m["sello"]!="inicio" or m["reloj_confirmado"] is not False or m["recepcion_historica_confirmada"] is not False:
         raise ValueError("Convención horaria no autorizada")
-    if type(m.get("bytes")) is not int or m["bytes"]<=0 or not re.fullmatch(r"[0-9a-f]{64}",str(m.get("sha256",""))):
+    if type(m.get("bytes")) is not int or m["bytes"]<=0 or not isinstance(m.get("sha256"),str) or not re.fullmatch(r"[0-9a-f]{64}",m["sha256"]):
         raise ValueError("Falta corte o huella válida")
     for k in ("identidad","procedencia","cabecera"):
         if not isinstance(m.get(k),str) or not m[k].strip():raise ValueError("Falta "+k)
     if m.get("registro_final_integro") is not True:raise ValueError("Corte no certificado")
     if not isinstance(m.get("dialecto"),str) or m["dialecto"] not in DIALECTOS:
         raise ValueError("Dialecto de origen no declarado o no admitido")
+    for k in ("inicio","fin_exclusivo"):
+        if not isinstance(m[k],str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}",m[k]):raise ValueError("Fecha ISO obligatoria")
     a,b=(date.fromisoformat(m[k]) for k in ("inicio","fin_exclusivo"))
     if not INICIO<=a<b<=FIN:raise ValueError("Fuera de 2016–2019")
     if tuple(x.strip().lower() for x in next(csv.reader([m["cabecera"]])))!=HEADER:
@@ -40,17 +48,33 @@ def validar_manifiesto(m):
     return datetime.combine(a,time(),UTC),datetime.combine(b,time(),UTC)
 
 def copiar_prefijo(origen,copia,m,abrir=open):
-    """Only read B bytes, unbuffered; no EOF probe. Destination must not exist."""
+    """Read exactly B bytes, no EOF probe; remove only a copy created here on failure."""
     validar_manifiesto(m)
-    restante=m["bytes"];h=hashlib.sha256();ultimo=b""
-    with abrir(origen,"rb",buffering=0) as src, open(copia,"xb") as dst:
-        while restante:
-            raw=src.read(min(restante,BLOQUE))
-            if not raw or len(raw)>restante:raise ValueError("Prefijo truncado o lectura fuera de límite")
-            dst.write(raw);h.update(raw);restante-=len(raw);ultimo=raw[-1:]
-        if src.tell()!=m["bytes"]:raise ValueError("Posición física incorrecta")
-    if ultimo!=b"\n" or h.hexdigest()!=m["sha256"] or Path(copia).stat().st_size!=m["bytes"]:
-        raise ValueError("Huella o registro final incorrectos")
+    restante=m["bytes"];h=hashlib.sha256();ultimo=b"";creada=False
+    try:
+        with abrir(origen,"rb",buffering=0) as src, open(copia,"xb") as dst:
+            creada=True
+            while restante:
+                raw=src.read(min(restante,BLOQUE))
+                if not raw or len(raw)>restante:raise ValueError("Prefijo truncado o lectura fuera de límite")
+                if dst.write(raw)!=len(raw):raise OSError("Escritura parcial")
+                h.update(raw);restante-=len(raw);ultimo=raw[-1:]
+            if src.tell()!=m["bytes"]:raise ValueError("Posición física incorrecta")
+        if ultimo!=b"\n" or h.hexdigest()!=m["sha256"] or Path(copia).stat().st_size!=m["bytes"]:
+            raise ValueError("Huella o registro final incorrectos")
+    except BaseException:
+        if creada:Path(copia).unlink(missing_ok=True)
+        raise
+
+@lru_cache(maxsize=1)
+def zona_verificada():
+    return cargar_zonas()[0]["Europe/Helsinki"]
+
+def exigir_zona(zona):
+    if not isinstance(zona,ZoneInfo) or zona.key!="Europe/Helsinki":
+        raise ValueError("Reloj distinto del declarado")
+    # Never use caller-supplied rules: resolve with independently loaded TZif.
+    return zona_verificada()
 
 def sello_utc(texto,zona):
     if not re.fullmatch(r"\d{4}\.\d{2}\.\d{2} \d{2}:\d{2}:\d{2}",texto):
@@ -114,12 +138,23 @@ def consolidar(filas):
 
 def leer_copia(copia,m,zona):
     """Yield (UTC minute, consolidated record), ordered. Only verified copy."""
-    inicio,fin=validar_manifiesto(m)
-    with open(copia,"r",encoding="utf-8-sig",newline="") as f:
-        header=f.readline().rstrip("\r\n")
+    inicio,fin=validar_manifiesto(m);zona=exigir_zona(zona)
+    h=hashlib.sha256();total=0
+    with open(copia,"rb") as f:
+        antes=os.fstat(f.fileno())
+        if antes.st_size!=m["bytes"]:raise ValueError("Tamaño de copia distinto")
+        def lineas():
+            nonlocal total
+            for raw in f:
+                total+=len(raw)
+                if total>m["bytes"]:raise ValueError("Copia excede corte")
+                h.update(raw)
+                yield raw.decode("utf-8-sig")
+        it=lineas()
+        header=next(it,"").rstrip("\r\n")
         if header!=m["cabecera"]:raise ValueError("Cabecera distinta del manifiesto")
         prev=None;grupo=[]
-        for numero,linea in enumerate(f,2):
+        for linea in it:
             try:row=next(csv.reader([linea],strict=True))
             except csv.Error as exc:raise ValueError("CSV estructural inválido") from exc
             if not row:raise ValueError("Sello ausente")
@@ -131,10 +166,13 @@ def leer_copia(copia,m,zona):
             try:grupo.append((ohlc(row,m["dialecto"]),None))
             except ValueError as exc:grupo.append((None,str(exc)))
             prev=t
+        despues=os.fstat(f.fileno())
+        if total!=m["bytes"] or h.hexdigest()!=m["sha256"] or (antes.st_dev,antes.st_ino,antes.st_size,antes.st_mtime_ns,antes.st_ctime_ns)!=(despues.st_dev,despues.st_ino,despues.st_size,despues.st_mtime_ns,despues.st_ctime_ns):
+            raise ValueError("Copia consumida no coincide con manifiesto")
         if prev is not None:yield prev,consolidar(grupo)
 
 def leer_acotado(origen,m,zona,abrir=open):
-    validar_manifiesto(m)
+    validar_manifiesto(m);zona=exigir_zona(zona)
     with tempfile.TemporaryDirectory(prefix="c02-sintetico-") as d:
         copia=Path(d)/"prefijo.csv"
         copiar_prefijo(origen,copia,m,abrir)
