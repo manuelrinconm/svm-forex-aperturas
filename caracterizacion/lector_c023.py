@@ -13,6 +13,13 @@ from .calendario_c02 import INICIO, FIN, UTC, MIN
 PERMISO="C02.3_SINTETICO"
 BLOQUE=1024*1024
 HEADER=("time (eet)","open","high","low","close","volume")
+# No autodetection. The custodian must certify one grammar for the whole source.
+DIALECTOS={
+    "LEGACY_COMA_4_PARES_VOL_ENTERO":(10,True,1),
+    "LEGACY_COMA_4_PARES_VOL_DECIMAL":(11,True,2),
+    "CSV_PUNTO_VOL_ENTERO":(6,False,1),
+    "CSV_COMA_CITADA_VOL_ENTERO":(6,False,1),
+}
 
 def validar_manifiesto(m):
     if not isinstance(m,dict) or m.get("permiso")!=PERMISO or m.get("tipo")!="SINTETICO":
@@ -24,6 +31,8 @@ def validar_manifiesto(m):
     for k in ("identidad","procedencia","cabecera"):
         if not isinstance(m.get(k),str) or not m[k].strip():raise ValueError("Falta "+k)
     if m.get("registro_final_integro") is not True:raise ValueError("Corte no certificado")
+    if not isinstance(m.get("dialecto"),str) or m["dialecto"] not in DIALECTOS:
+        raise ValueError("Dialecto de origen no declarado o no admitido")
     a,b=(date.fromisoformat(m[k]) for k in ("inicio","fin_exclusivo"))
     if not INICIO<=a<b<=FIN:raise ValueError("Fuera de 2016–2019")
     if tuple(x.strip().lower() for x in next(csv.reader([m["cabecera"]])))!=HEADER:
@@ -61,32 +70,38 @@ def tick(s):
     if not 0<v<2**63:raise ValueError("PRECIO_DOMINIO")
     return v
 
-def ohlc(row):
-    """Quoted decimals or legacy unquoted EET decimal commas.
-    Legacy split uses EUR/USD range 0.5–2 for fractional tokens and 1/2
-    for integer prices; the final 1/2 tokens are the unused volume field.
-    Ambiguous interpretations are quarantined, never chosen by order.
+def precio_declarado(entero,fraccion):
+    if not re.fullmatch(r"[0-9]+",entero) or not re.fullmatch(r"[0-9]+",fraccion):
+        raise ValueError("PRECIO_FORMATO")
+    if len(fraccion)>5:raise ValueError("PRECIO_PRECISION")
+    return tick(entero+"."+fraccion)
+
+def ohlc(row,dialecto=None):
+    """Fix the field boundary BEFORE interpreting prices. Never search plausible splits.
+    Volume is not measured: only its declared token count and lexical form are checked.
+    Legacy requires four decimal pairs, including a fractional part for integer prices.
     """
-    if len(row)==6:
-        vals=tuple(tick(s) for s in row[1:5])
-        if not vals[2]<=min(vals[0],vals[3])<=max(vals[0],vals[3])<=vals[1]:
-            raise ValueError("OHLC_INCOHERENTE")
-        return vals
-    p=[s.strip() for s in row[1:]]; candidates=set()
-    def rec(i,vals):
-        if len(vals)==4:
-            if len(p)-i in (1,2) and vals[2]<=min(vals[0],vals[3])<=max(vals[0],vals[3])<=vals[1]:
-                candidates.add(tuple(vals))
-            return
-        if i>=len(p):return
-        w=p[i]
-        if w in ("1","2"):rec(i+1,vals+[tick(w)])
-        if w in ("0","1","2") and i+1<len(p) and re.fullmatch(r"[0-9]{1,5}",p[i+1]):
-            x=tick(w+"."+p[i+1])
-            if 50000<=x<=200000:rec(i+2,vals+[x])
-    rec(0,[])
-    if len(candidates)!=1:raise ValueError("OHLC_AMBIGUO" if candidates else "OHLC_INVALIDO")
-    return candidates.pop()
+    if not isinstance(dialecto,str) or dialecto not in DIALECTOS:
+        raise ValueError("Dialecto de origen no declarado o no admitido")
+    n,legacy,nvol=DIALECTOS[dialecto]
+    if len(row)!=n:raise ValueError("ESTRUCTURA_CAMPOS")
+    p=[v.strip() for v in row[1:]]
+    if not all(re.fullmatch(r"[0-9]+",v) for v in p[-nvol:]):
+        raise ValueError("ESTRUCTURA_VOLUMEN")
+    if legacy:
+        vals=tuple(precio_declarado(p[i],p[i+1]) for i in (0,2,4,6))
+    else:
+        sep="." if dialecto=="CSV_PUNTO_VOL_ENTERO" else ","
+        vals=[]
+        for v in p[:4]:
+            a,delimiter,b=v.partition(sep)
+            if delimiter:vals.append(precio_declarado(a,b))
+            elif re.fullmatch(r"[0-9]+",a):vals.append(tick(a))
+            else:raise ValueError("PRECIO_FORMATO")
+        vals=tuple(vals)
+    if not vals[2]<=min(vals[0],vals[3])<=max(vals[0],vals[3])<=vals[1]:
+        raise ValueError("OHLC_INCOHERENTE")
+    return vals
 
 def consolidar(filas):
     vals=set(); motivos=set()
@@ -113,7 +128,7 @@ def leer_copia(copia,m,zona):
                 raise ValueError("Sello fuera del dominio o desordenado")
             if prev is not None and t!=prev:
                 yield prev,consolidar(grupo);grupo=[]
-            try:grupo.append((ohlc(row),None))
+            try:grupo.append((ohlc(row,m["dialecto"]),None))
             except ValueError as exc:grupo.append((None,str(exc)))
             prev=t
         if prev is not None:yield prev,consolidar(grupo)
