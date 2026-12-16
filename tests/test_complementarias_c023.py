@@ -45,10 +45,11 @@ class ComplementariasTests(unittest.TestCase):
         self.assertEqual(len(ds),1043)
         for bad in (ds[1:],ds[:-1],ds[:10]+ds[11:]):
             with self.assertRaises(ValueError):indices_bloques(bad,5,2,7,inicio=a,fin_exclusivo=b)
+        referencia={5:'587b7599d6149efc97c8ad28938acdeaacc4efc9cd7d53508dfe15719c87aad3',10:'b24e96bdca35504d9eedd6a10f9417f3663b2ff5776dea08ea7e2d7eabb2451e',20:'18866d9ac801602554dede995f33b3fee2b0322b0d0297fbca46ec6ae63d84a3'}
         for L in (5,10,20):
             x,h=indices_bloques(ds,L,2000,20261215+L,inicio=a,fin_exclusivo=b)
             y,g=indices_bloques(ds,L,2000,20261215+L,inicio=a,fin_exclusivo=b)
-            self.assertEqual(h,g);self.assertTrue((x==y).all())
+            self.assertEqual(h,referencia[L]);self.assertEqual(h,g);self.assertTrue((x==y).all())
             print("R08 L=%d sha256=%s"%(L,h))
         v=dict(D="incorrecta",escenario="BASE",sujeto="TK",funcion="C30",intervalo_id="a")
         with self.assertRaises(ValueError):observaciones([v],[],"BASE","TK","C30","d",inicio=a,fin_exclusivo=b)
