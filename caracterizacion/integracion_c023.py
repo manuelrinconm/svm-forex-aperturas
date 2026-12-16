@@ -2,8 +2,9 @@
 Only synthetic runner; the historical authorization gate remains closed.
 """
 from datetime import date, datetime, timedelta
+from math import isfinite
 from itertools import groupby
-from .calendario_c02 import construir_fecha, cargar_zonas, minutos, MIN
+from .calendario_c02 import construir_fecha, cargar_zonas, minutos, MIN, UTC
 from .lector_c023 import validar_manifiesto, leer_acotado
 from .medicion_c02 import medir_intervalo
 
@@ -47,31 +48,94 @@ def fecha_tablas(d,zonas,registros):
             z=medir_intervalo(b)
             out["metrica"].append(dict(intervalo_id=key,**z["metrica"],nulos=z["nulos"]))
             out["episodio"].extend(dict(intervalo_id=key,**ep) for ep in z["episodios"])
-    validar_tablas(out)
+    validar_tablas(out,d,zonas)
     return out
 
 CLAVES={"jornada":("D","plaza","escenario"),"intervalo":("intervalo_id",),
         "vinculo":("D","escenario","sujeto","funcion"),"metrica":("intervalo_id",),
         "episodio":("intervalo_id","sentido","ordinal"),"incidencia":("minuto_utc","motivo")}
-def validar_tablas(out):
+def fechas_esperadas(m):
+    a,b=validar_manifiesto(m);d=a.date()
+    while d<b.date():
+        yield d
+        d+=timedelta(days=1)
+
+def plan_fecha(d,zonas):
+    jornadas=[];vinculos=[];intervalos=set()
+    for esc in ("BASE","LD16"):
+        a=construir_fecha(d,zonas,esc)
+        jornadas.extend(a["jornadas"]);intervalos.update(a["intervalos"])
+        for v in a["vinculos"]:
+            v=dict(v);v["intervalo_id"]=id_intervalo(v.pop("intervalo"));vinculos.append(v)
+    return jornadas,vinculos,{id_intervalo(i):i for i in intervalos}
+
+def validar_tablas(out,d=None,zonas=None):
+    if set(out)!=set(TABLAS):raise ValueError("Tablas distintas del contrato")
     for k,cols in CLAVES.items():
         keys=[tuple(r[c] for c in cols) for r in out[k]]
         if len(keys)!=len(set(keys)):raise ValueError("Clave duplicada: "+k)
+    fechas={r["D"] for k in ("jornada","vinculo") for r in out[k]}
+    fechas.update(r["inicio_utc"].date() for r in out["intervalo"])
+    fechas.update(r["minuto_utc"].date() for r in out["incidencia"])
+    if d is None:
+        if len(fechas)!=1:raise ValueError("Fecha del lote no identificable")
+        d=next(iter(fechas))
+    if type(d) is not date or fechas-{d}:raise ValueError("Fecha del lote distinta")
+    if zonas is None:zonas=cargar_zonas()[0]
+    j,v,plan=plan_fecha(d,zonas)
+    for k,esperado in (("jornada",j),("vinculo",v)):
+        key=lambda r:tuple(r[c] for c in CLAVES[k])
+        if sorted(out[k],key=key)!=sorted(esperado,key=key):
+            raise ValueError("Agenda o vínculos distintos: "+k)
     iv={r["intervalo_id"]:r for r in out["intervalo"]}
-    links={r["intervalo_id"] for r in out["vinculo"] if r["intervalo_id"] is not None}
-    if links!=set(iv):raise ValueError("Vínculos no cuadran")
+    if set(iv)!=set(plan):raise ValueError("Intervalos físicos distintos del plan")
+    for k,r in iv.items():
+        t,e=plan[k]
+        if (r["inicio_utc"],r["fin_utc"])!=(t,e) or r["n"]!=minutos(t,e):
+            raise ValueError("Extremos o duración no coinciden")
+        for c in ("n","validos","invalidos","ausentes","duplicados","hueco_max"):
+            if type(r[c]) is not int or r[c]<0:raise ValueError("Cobertura no entera o negativa")
+        n=r["n"];validos=r["validos"];perdidos=r["invalidos"]+r["ausentes"]
+        estado="COMPLETA" if validos==n else "SIN_FILAS" if r["ausentes"]==n else "INCOMPLETA"
+        if validos+perdidos!=n or r["estado"]!=estado or not int(perdidos>0)<=r["hueco_max"]<=perdidos:
+            raise ValueError("Cobertura incoherente")
     met={r["intervalo_id"]:r for r in out["metrica"]}
     if set(met)!={k for k,r in iv.items() if r["estado"]=="COMPLETA"}:raise ValueError("Métricas y cobertura no cuadran")
-    for r in out["vinculo"]:
-        k=r["intervalo_id"]
-        if k is None:
-            if r["estado"]!="NO_APLICA" or r["n"]!=0:raise ValueError("Vínculo vacío incoherente")
-        elif r["n"]!=iv[k]["n"]:raise ValueError("Duración incompatible")
+    episodios={}
     for r in out["episodio"]:
-        if r["intervalo_id"] not in met:raise ValueError("Episodio huérfano")
+        k=r["intervalo_id"];s=r["sentido"]
+        if k not in met or s not in ("D","U"):raise ValueError("Episodio huérfano o sentido inválido")
+        n=met[k]["n"];a=r["inicio"];p=r["profundidad_indice"];u=r["ultimo"];rec=r["recuperacion"]
+        if not 1<=a<=p<=u<=n or r["profundidad_ticks"]<=0:raise ValueError("Índices o profundidad inválidos")
+        if r["duracion"]!=u-a+1:raise ValueError("Duración de episodio inválida")
+        if r["censurado"] is True:
+            if rec is not None or u!=n or r["motivo"]!="CENSURA_FINAL":raise ValueError("Censura incoherente")
+        elif r["censurado"] is not False or rec!=u+1 or rec>n or r["motivo"] is not None:
+            raise ValueError("Recuperación incoherente")
+        episodios.setdefault((k,s),[]).append(r)
+    orientados=("F","C_op","M_c","M_inf","M_sup","G","conservacion")
     for k,r in met.items():
         if r["n"]!=iv[k]["n"]:raise ValueError("Métrica con duración incompatible")
-        if {c for c,v in r.items() if v is None}!=set(r["nulos"]):raise ValueError("Nulos sin motivo")
+        if r["delta"]!=r["Z"]-r["O"] or r["s"]!=(r["delta"]>0)-(r["delta"]<0) or r["d"]!=abs(r["delta"]):
+            raise ValueError("Signo o desplazamiento incoherente")
+        if not r["L"]<=min(r["O"],r["Z"])<=max(r["O"],r["Z"])<=r["H"]:raise ValueError("Extremos incoherentes")
+        if (r["A"],r["B"],r["R"],r["GH"],r["GL"])!=(r["H"]-r["O"],r["O"]-r["L"],r["H"]-r["L"],r["H"]-r["Z"],r["Z"]-r["L"]):
+            raise ValueError("Geometría incoherente")
+        esperados={c:"DENOMINADOR_CERO" for c,den in (("pos",r["R"]),("balance",r["R"]),("ef",r["V"]),("ef_max",r["Vmin"])) if not den}
+        if not r["s"]:esperados.update({c:"SIN_SIGNO" for c in orientados})
+        if r["nulos"]!=esperados or {c for c,v in r.items() if v is None}!=set(esperados):
+            raise ValueError("Nulos o causas incoherentes")
+        if any(type(v) is float and not isfinite(v) for v in r.values()):raise ValueError("Métrica no finita")
+        for sentido,campo,prof in (("D","n_ep_D","D_c"),("U","n_ep_U","U_c")):
+            ep=sorted(episodios.get((k,sentido),[]),key=lambda x:x["ordinal"])
+            if [x["ordinal"] for x in ep]!=list(range(1,r[campo]+1)) or max((x["profundidad_ticks"] for x in ep),default=0)!=r[prof]:
+                raise ValueError("Episodios no conciliados")
+            if any(x["recuperacion"] is None or x["recuperacion"]>=y["inicio"] for x,y in zip(ep,ep[1:])):
+                raise ValueError("Episodios superpuestos")
+    for r in out["incidencia"]:
+        t=r["minuto_utc"]
+        if t.utcoffset()!=timedelta(0) or t.second or t.microsecond or not r["motivo"] or type(r["filas"]) is not int or r["filas"]<1 or r["duplicados"]!=r["filas"]-1:
+            raise ValueError("Incidencia incoherente")
 
 def iterar_fechas(origen,m,zonas):
     """One active UTC day at a time, including all weekdays with no records."""
