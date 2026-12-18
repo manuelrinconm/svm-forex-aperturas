@@ -1,3 +1,5 @@
+> **Continuidad L11 (17 diciembre 2026)** · [Piloto predictivo retrospectivo V3](docs/L11_PILOTO_PREDICTIVO_V3.md). L11.1 y primer piloto L11.2 ejecutados localmente: 3.574 sesiones evaluadas por anticipación (30/60 min). Media de últimas 20 Q es referencia dinámica fuerte; SVM inicial no la supera. Siguiente: L11.3, señales complementarias y evaluación cronológica frente a referencias dinámicas; sin abrir reserva 2025–2026. No confundir con validación confirmatoria.
+
 > **Continuidad del 17 de diciembre de 2026 — jornadas completas V3** · [C03: cierre integrado, especificación y siguiente paso L11](docs/C03_CIERRE_INTEGRADO_V3.md).
 >
 > La línea experimental de jornadas completas ya tiene una V3 candidata congelada y reproducida localmente sobre 2016–2024. El siguiente paso de investigación retrospectiva es L11.1 (variables previas a la apertura). C03 oficial, certificación externa y validación confirmatoria siguen pendientes; no abrir reserva 2025–2026 ni interpretar el índice como rentabilidad. Se conservan debajo las instrucciones históricas del diseño C01 y del objetivo anterior de 30 minutos.
