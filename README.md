@@ -1,3 +1,5 @@
+> **Continuidad L11.5 — 17 diciembre 2026** · [Piloto matricial 15 × 15](docs/L11_5_MATRICES_PRELIMINAR.md). Matrices técnicas a tres instantes por sesión, PCA/Ridge: no mejora incremental robusta frente a geometría20 y control de contracción. Próximo candidato: resolución 15/30 min y representación temporal compacta; sin abrir reserva.
+
 > **Continuidad L11.4 — 17 diciembre 2026** · [Memoria multisesión V3](docs/L11_4_MULTISESION_V3.md). Geometría de 20 sesiones misma plaza mejora AP exploratoria; híbrido reduce MAE levemente; selector cronológico no demuestra mejora robusta. Siguiente: ablación de geometría, referencias dinámicas reforzadas y evaluación incremental, sin abrir reserva.
 
 > **Continuidad L11.3 — 17 diciembre 2026** · [Exploración no supervisada V3](docs/L11_3_NO_SUPERVISADO_V3.md). PCA, K-Means y GMM ejecutados sobre 36 X previas; grupos reproducibles pero solapados y sin mejora robusta frente a media20. Siguiente: ampliar X multiescala y perfilado contrastivo alta/baja Q, sin abrir reserva ni reoptimizar V3.
