@@ -1,3 +1,5 @@
+> **Continuidad L11.4 — 17 diciembre 2026** · [Memoria multisesión V3](docs/L11_4_MULTISESION_V3.md). Geometría de 20 sesiones misma plaza mejora AP exploratoria; híbrido reduce MAE levemente; selector cronológico no demuestra mejora robusta. Siguiente: ablación de geometría, referencias dinámicas reforzadas y evaluación incremental, sin abrir reserva.
+
 > **Continuidad L11.3 — 17 diciembre 2026** · [Exploración no supervisada V3](docs/L11_3_NO_SUPERVISADO_V3.md). PCA, K-Means y GMM ejecutados sobre 36 X previas; grupos reproducibles pero solapados y sin mejora robusta frente a media20. Siguiente: ampliar X multiescala y perfilado contrastivo alta/baja Q, sin abrir reserva ni reoptimizar V3.
 
 > **Continuidad L11 (17 diciembre 2026)** · [Piloto predictivo retrospectivo V3](docs/L11_PILOTO_PREDICTIVO_V3.md). L11.1 y primer piloto L11.2 ejecutados localmente: 3.574 sesiones evaluadas por anticipación (30/60 min). Media de últimas 20 Q es referencia dinámica fuerte; SVM inicial no la supera. Siguiente: L11.3, señales complementarias y evaluación cronológica frente a referencias dinámicas; sin abrir reserva 2025–2026. No confundir con validación confirmatoria.
