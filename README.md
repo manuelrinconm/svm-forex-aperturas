@@ -1,3 +1,7 @@
+> **Continuidad del 17 de diciembre de 2026 — jornadas completas V3** · [C03: cierre integrado, especificación y siguiente paso L11](docs/C03_CIERRE_INTEGRADO_V3.md).
+>
+> La línea experimental de jornadas completas ya tiene una V3 candidata congelada y reproducida localmente sobre 2016–2024. El siguiente paso de investigación retrospectiva es L11.1 (variables previas a la apertura). C03 oficial, certificación externa y validación confirmatoria siguen pendientes; no abrir reserva 2025–2026 ni interpretar el índice como rentabilidad. Se conservan debajo las instrucciones históricas del diseño C01 y del objetivo anterior de 30 minutos.
+
 > **Continuidad del 15 de diciembre de 2026** · [Diseño C01 de jornadas completas](docs/caracterizacion_integral_c01/README.md) · [Dictamen científico](docs/caracterizacion_integral_c01/DICTAMEN_CIENTIFICO.pdf) · [Siguiente tarea C02.1](docs/caracterizacion_integral_c01/HOJA_DE_RUTA.md)
 >
 > La prioridad vigente es describir Tokio, Londres, Nueva York y sus traslapes. El primer desarrollo propuesto es el calendario sin precios. Las instrucciones de la fase inicial se conservan a continuación como antecedente. No habilitan lecturas históricas, calificación, predicción ni operaciones.
