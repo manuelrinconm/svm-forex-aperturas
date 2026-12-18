@@ -1,3 +1,5 @@
+> **Continuidad L11.6** · [Matrices cada 15 minutos](docs/L11_6_MATRICES_15MIN.md). Encoder PCA por instante y Ridge no mejoran AP frente a geometría20. Siguiente: ablación de geometría y/o encoder temporal compacto que conserve orden, sin abrir reserva.
+
 > **Continuidad L11.5 — 17 diciembre 2026** · [Piloto matricial 15 × 15](docs/L11_5_MATRICES_PRELIMINAR.md). Matrices técnicas a tres instantes por sesión, PCA/Ridge: no mejora incremental robusta frente a geometría20 y control de contracción. Próximo candidato: resolución 15/30 min y representación temporal compacta; sin abrir reserva.
 
 > **Continuidad L11.4 — 17 diciembre 2026** · [Memoria multisesión V3](docs/L11_4_MULTISESION_V3.md). Geometría de 20 sesiones misma plaza mejora AP exploratoria; híbrido reduce MAE levemente; selector cronológico no demuestra mejora robusta. Siguiente: ablación de geometría, referencias dinámicas reforzadas y evaluación incremental, sin abrir reserva.
