@@ -1,5 +1,7 @@
 # L11.1–L11.2 — Piloto predictivo retrospectivo V3
 
+> **Nota de continuidad · 19 de diciembre de 2026.** Este expediente corresponde a V3 histórica. Su nota incluye conservación y retrocesos internos. La definición vigente V3.1 mide únicamente la excursión contraria a la entrada. Ver [aclaración de adversidad y compatibilidad](revision_r09_7/DEFINICION_ADVERSIDAD.md). Se mantienen las fórmulas y métricas de este expediente como antecedente.
+
 17 diciembre 2026. Continúa [C03](C03_CIERRE_INTEGRADO_V3.md). Ejecución local exploratoria, no confirmatoria; no abre reserva 2025–2026. No cambia V3, ni habilita operaciones. C03 oficial e incertidumbre temporal externa continúan pendientes.
 
 ## Protocolo y población

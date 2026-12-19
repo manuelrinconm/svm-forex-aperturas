@@ -1,5 +1,7 @@
 # C03 — Cierre integrado y continuidad hacia L11
 
+> **Nota de continuidad · 19 de diciembre de 2026.** Este expediente corresponde a V3 histórica. Su nota incluye conservación y retrocesos internos. La definición vigente V3.1 mide únicamente la excursión contraria a la entrada. Ver [aclaración de adversidad y compatibilidad](revision_r09_7/DEFINICION_ADVERSIDAD.md). Se mantienen las fórmulas y métricas de este expediente como antecedente.
+
 Fecha del ensayo: 17 de diciembre de 2026. Investigación EUR/USD BID M1. Este documento registra los laboratorios experimentales L08–L10.5 y el cierre integrado C03 realizado fuera del repositorio; no modifica C02, V2/V2.1 históricas ni habilita el lector productivo. La nueva V3 de jornadas completas es distinta del objetivo anterior de aperturas de 30 minutos.
 
 ## Dictamen y alcance

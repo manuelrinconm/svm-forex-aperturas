@@ -1,5 +1,7 @@
 # ¿Qué puede anticiparse antes de abrir una fase del EUR/USD?
 
+> **Aclaración verificada** · [Adversidad desde el precio de entrada](DEFINICION_ADVERSIDAD.md). Se confirma la compatibilidad de V3.1 y los estudios recientes de primer alcance; los retrocesos internos favorables no penalizan Q. Las fórmulas anteriores se identifican por separado. No cambian los resultados de este informe.
+
 **Auditoría científica integral hasta R09.7 · 19 de diciembre de 2026 · Revisión terminada con limitaciones**
 
 [Anexo con las 26 filas de desarrollo y los contrastes](EVIDENCIA.md) · [Código de la auditoría](evidencia/auditar.py) · [Resultados numéricos](evidencia/resultados.txt)

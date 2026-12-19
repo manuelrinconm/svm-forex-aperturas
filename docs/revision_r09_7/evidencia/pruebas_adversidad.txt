@@ -1,0 +1,19 @@
+auditar.py e7e00d9541842f100872da69ab66c5253189906377401b1b2c8c252e75c11c57
+recalcular_fases.py cdf2292f579b34d909149b5dd82fb6a57c8e67dd4556e7e179f16eb142399641
+validar_adverso_posterior.py 3c3690890b1b825fdf597d63e9289418268d99cb76074f1c63a242898aa9003a
+explorar_v4.py 02c99a26408f621b32b3b684d54e1d6fba6932f559debd5772995b6caafdd705
+piloto_v4.py 6febc2fe73a5b518775795d30ebce66b0304db64437dae024f4988f527302bc8
+objetivo_primero.py 4c7fcb684a378774b27bd9f7e57597dc965131421aaa457236c6a87267708916
+comparar.py 673909096bbe00c35f89a366d41679e9403d9c98064508877e909e48558bb7a3
+pruebas_orden.py 6882381ded102aca3a4a558ddde5c824aa4c2dcf5ac370de706a228aa8321bcc
+PASS seis grupos originales de pruebas sintéticas
+PASS retrocesos internos - ambos sentidos; F=40, A_pre= 0 A_post= 0
+PASS tocar entrada - ambos sentidos; F=40, A_pre= 0 A_post= 0
+PASS adverso previo - ambos sentidos; F=40, A_pre= 4 A_post= 0
+PASS adverso posterior - ambos sentidos; F=40, A_pre= 0 A_post= 8
+PASS ambos - ambos sentidos; F=40, A_pre= 4 A_post= 8
+PASS igualdad 20% - ambos sentidos; F=40, A_pre= 8 A_post= 0
+PASS supera 20% - ambos sentidos; F=40, A_pre= 9 A_post= 0
+PASS orden intraminuto indeterminado, ambos sentidos
+PASS diferencia primer objetivo / extremo dominante, ambos sentidos
+FIN: 7 escenarios compartidos, simetría alcista/bajista y 2 controles adicionales.
