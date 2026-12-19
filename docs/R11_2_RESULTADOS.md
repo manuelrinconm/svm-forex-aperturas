@@ -1,5 +1,5 @@
 # R11.2 — Resultado de referencia
-19 diciembre 2026. Protocolo previo 8067c45b21d404407f156b8daa06d6715259408c. 5150 fases de 2021–24, 32 eventos marginales por fase. Paridad alcance R10.6 y prefijo causal de histórico PASS. Historia 45–252 cierres elegibles misma fase/duración, ninguna combinación sin hit. 2025–26 excluidos. Réplica Ubuntu pendiente.
+19 diciembre 2026. Protocolo previo 8067c45b21d404407f156b8daa06d6715259408c. 5150 fases de 2021–24, 32 eventos marginales por fase. Paridad alcance R10.6 y prefijo causal de histórico PASS. Historia 45–252 cierres elegibles misma fase/duración, ninguna combinación sin hit. 2025–26 excluidos. Réplica Ubuntu completada; adenda.
 | Etiqueta | Modelo | Brier | Brier U | Brier D | pmean | observado |
 |---|---|---:|---:|---:|---:|---:|
 |Seguro|HIST|.052308|.053695|.050921|.059949|.058095|
@@ -17,3 +17,6 @@ Resultados seguros tolerancia 20%, ambos lados agrupados, cada uno 10300 casos:
 |30|.072974|.075243|.068903|.067843|
 |40|.042039|.042233|.039980|.039075|
 No selección posterior de objetivo/tolerancia; diagnóstico de probabilidades marginales por sentido, no resultado económico. Mejora descriptiva de pHit no se traduce en robusta del evento limpio; falta investigar información incremental sobre pClean|Hit. R11.3: comparar modelos condicionales con pHit fijo, objetivos fijos y objetivo causal percentil histórico (R09.8), etiquetas M1 acotadas y validación cronológica. No modificar V3.1. Datos reutilizados exploratoriamente. Script predecir_alcance_limpio.py SHA256 01a48cfcc9d7c29f3f547f0065d2d184fc7bfbdfbdf518017af9dd9a2c27ba04. Entradas R11.1 objetivos.csv.gz, R10.6 predicciones.csv; salidas resultados_R11_2. El prefijo verifica histórico, no reentrena D1.
+
+## Réplica Ubuntu
+Paridad y prefijo PASS, 5150 fases. FACT_SIM seguro Brier .052207, posible .052730; HIST y FACT_ATR coinciden. pHit SIM .140148. Delta seguro vs HIST -.000101 [-.000264,.000060], vs FACT_ATR -.000194 [-.000274,-.000115]. Posible vs HIST -.000101 [-.000266,.000063], vs FACT_ATR -.000197 [-.000278,-.000119]. Gate ADOPTAR=False reproducido. Diferencias ligeras de entorno/pHit, no identidad bit a bit. Mantener HIST referencia y SIM_R50 amplitud.
