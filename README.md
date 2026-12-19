@@ -1,3 +1,5 @@
+> **R13.1 · 19 de diciembre de 2026** · [Protocolo](docs/R13_1_PROTOCOLO.md) · [Resultados](docs/R13_1_RESULTADOS.md). Asimetría bilateral frecuente (57,17% con |A|≥0,5). Señal exploratoria débil de reversión local previa; Ridge direccional no supera robustamente controles de fase en MAE bilateral. Mantener SIM_R50. Siguiente R13.2: ampliar y someter a ablación características firmadas, sin usar 2025–26 para elegir candidatos.
+
 > **R10.4 · 19 de diciembre de 2026** · [Probabilidad de lado dominante](docs/R10_4_RESULTADOS.md). Logística/HGB no mejoran Brier sobre referencias; réplica pendiente. [R10.3 réplica](docs/R10_3_RESULTADOS.md) confirma reparto aprendido sin mejora. Siguiente R10.5: distribución bilateral, sin asumir dirección predecible. R09.8 adversidad pendiente.
 
 > **R10.3 · 19 de diciembre de 2026** · [Reparto bilateral con escala fija](docs/R10_3_RESULTADOS.md). C11/C122 no superan división simétrica (réplica pendiente); [R10.2 réplica](docs/R10_2_RESULTADOS.md) también confirma ausencia de ventaja robusta de regresores independientes. Siguiente R10.4, probabilidad del lado dominante, sin confundir adversidad. R09.8 pendiente.
