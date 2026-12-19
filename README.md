@@ -1,3 +1,5 @@
+> **R09-D1 · 19 de diciembre de 2026** · [Distribución condicional de amplitud y réplica Ubuntu](docs/R09_D1_DISTRIBUCION_AMPLITUD.md). C122 mejora pinball, C11 conserva mejor cobertura central. Siguiente en esta línea: R09-D2, calibración temporal. R09.8 de adversidad sigue pendiente.
+
 > **Definición vigente de adversidad · 19 de diciembre de 2026** · [Aclaración y verificación de compatibilidad de los experimentos](docs/revision_r09_7/DEFINICION_ADVERSIDAD.md). Para V3.1 y los nuevos estudios de trayectoria, la adversidad es exclusivamente la distancia contraria a la entrada fija. Los retrocesos internos del lado favorable no cuentan. Las calificaciones V1/V2/V3 históricas conservan sus objetivos originales. Los modelos R05–R09.7 predicen amplitud total. R09.8 queda pendiente.
 
 > **Continuidad R09.7 · 19 de diciembre de 2026** · [Auditoría científica integral](docs/revision_r09_7/INFORME.md) · [Evidencia y reproducción](docs/revision_r09_7/EVIDENCIA.md). La señal más sólida corresponde a la magnitud. R08 ya examinó 2025–2026. El siguiente experimento propuesto, R09.8, medirá si el historial permite anticipar la adversidad además del alcance del objetivo.
