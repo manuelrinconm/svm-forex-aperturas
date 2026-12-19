@@ -1,0 +1,172 @@
+3.12.16 2.3.5 2.2.3 1.8.0
+M1 originales, utilizables, cuarentena 3367377 3367239 138
+Cobertura {'COMPLETA': 11637, 'SIN_FILAS': 54, 'INCOMPLETA': 49}
+Cotas diferentes previa, posterior, ambas [5 6 2]
+V3.1 {'VALIDA': 4736, 'RECHAZADA_ADVERSIDAD_PREVIA': 4561, 'SIN_HISTORIAL_W252': 2315, 'SIN_FILAS': 54, 'INCOMPLETA': 49, 'SIN_DIRECCION_DOMINANTE': 25} Q>=60 2141
+Referencias y ambigüedad de nota al corte 60 9297 0
+Anclas ATR14 verificadas 11636
+x (11237, 11) fracción ausente 0.0
+c122 (11237, 122) fracción ausente 0.016256
+Saltos de fase, anclas antiguas y edad máxima (min) 36 480 4440.0
+M 5 596292 velas, ausencias 11 indicadores (%) 0.6183 ATR14 (%) 0.0116
+M 15 198764 velas, ausencias 11 indicadores (%) 4.9452 ATR14 (%) 0.6505
+M 30 99382 velas, ausencias 11 indicadores (%) 11.6973 ATR14 (%) 3.885
+M 60 49691 velas, ausencias 11 indicadores (%) 25.3884 ATR14 (%) 10.2936
+R07 filas de métricas verificadas 84
+2020-24
+                mae      rmse       r2  auc_P80   ap_P80  within10     bias
+CAL        12.32467  19.53295  0.09590  0.55274  0.24204   0.58087 -4.22055
+ref_med    12.40087  19.50626  0.09837  0.39996  0.18397   0.58722 -4.33757
+BASE_ATR    9.99977  16.42592  0.36065  0.79081  0.56690   0.67855 -2.86023
+LOG         9.98692  16.63588  0.34420  0.78621  0.56080   0.68739 -3.59129
+XGB_R06     9.66338  16.30370  0.37013  0.80556  0.59015   0.70430 -4.00381
+XGB         9.61033  16.12170  0.38411  0.80636  0.58953   0.70492 -3.57207
+CatBoost    9.57110  16.09681  0.38601  0.80707  0.59321   0.70352 -3.66674
+ENS_media   9.55120  15.81760  0.40713  0.80907  0.59227   0.70197 -2.74087
+P80 por clasificador R05, AUC, AP, Brier y p media [0.7759  0.53068 0.13814 0.19409]
+P80 por regresión R05, AUC y AP [0.80062 0.57912]
+2024
+                mae      rmse       r2  auc_P80   ap_P80  within10     bias
+CAL        10.75281  15.27667  0.15582  0.62689  0.15850   0.55726  3.76049
+ref_med    10.05088  15.15454  0.16926  0.44795  0.12749   0.63105  1.53128
+BASE_ATR    8.26051  14.42757  0.24705  0.71993  0.33451   0.74942 -2.05904
+LOG         8.15942  14.09808  0.28105  0.71159  0.33394   0.76326 -1.26687
+XGB_R06     7.95647  14.27037  0.26337  0.72646  0.35973   0.78555 -2.86452
+XGB         7.93030  14.17807  0.27287  0.73056  0.36140   0.78632 -2.80347
+CatBoost    7.88146  14.12211  0.27860  0.73127  0.36136   0.78939 -2.82360
+ENS_media   7.85445  13.86800  0.30433  0.74011  0.37424   0.77786 -2.00436
+P80 por clasificador R05, AUC, AP, Brier y p media [0.73356 0.32863 0.0896  0.11506]
+P80 por regresión R05, AUC y AP [0.72939 0.35638]
+year
+         n    pos    prev      CAL      med      ATR      LOG      ENS  AUC_ATR  AP_ATR  AUC_LOG  AP_LOG  AUC_ENS  AP_ENS
+2020  1299  449.0  0.3457  14.2455  14.9302  10.7331  11.2432  10.3678   0.7827  0.6955   0.7722  0.6860   0.7870  0.6996
+2021  1300  140.0  0.1077   8.9603   8.9323   7.9717   7.9477   7.6541   0.6858  0.2175   0.6987  0.2407   0.7363  0.2629
+2022  1257  530.0  0.4216  17.8053  17.1518  13.1843  12.9493  12.5369   0.7095  0.6421   0.7088  0.6540   0.7207  0.6649
+2023  1292  126.0  0.0975  10.0293  11.0920   9.9562   9.7338   9.4429   0.6293  0.1959   0.6502  0.2034   0.6778  0.2275
+2024  1301  147.0  0.1130  10.7528  10.0509   8.2605   8.1594   7.8544   0.7199  0.3345   0.7116  0.3339   0.7401  0.3742
+Media entre grupos year 5 grupos con ambas clases 5
+{'n': 1289.8, 'pos': 278.4, 'prev': 0.2171, 'CAL': 12.35864, 'med': 12.43144, 'ATR': 10.02116, 'LOG': 10.00668, 'ENS': 9.57121, 'AUC_ATR': 0.70543, 'AP_ATR': 0.4171, 'AUC_LOG': 0.70828, 'AP_LOG': 0.42362, 'AUC_ENS': 0.73239, 'AP_ENS': 0.44582}
+phase
+          n    pos    prev      CAL      med      ATR      LOG      ENS  AUC_ATR  AP_ATR  AUC_LOG  AP_LOG  AUC_ENS  AP_ENS
+LD     1289  261.0  0.2025  11.0873  11.2372   8.3199   8.4762   8.1926   0.8473  0.6214   0.8385  0.6151   0.8571  0.6499
+LD+NY  1282  298.0  0.2324  18.8358  18.6771  16.2961  16.0503  15.4219   0.7484  0.5455   0.7473  0.5468   0.7758  0.5888
+NY     1290  287.0  0.2225  11.3226  11.3384   8.8965   9.2354   8.8446   0.7711  0.5882   0.7734  0.5928   0.7888  0.5997
+TK     1293  272.0  0.2104  11.1480  11.3647   9.2122   9.0571   8.2219   0.7989  0.5553   0.8011  0.5442   0.8407  0.6049
+TK+LD  1295  274.0  0.2116   9.2837   9.4389   7.3241   7.1651   7.1230   0.7998  0.5559   0.7942  0.5424   0.7977  0.5468
+Media entre grupos phase 5 grupos con ambas clases 5
+{'n': 1289.8, 'pos': 278.4, 'prev': 0.21587, 'CAL': 12.33546, 'med': 12.41125, 'ATR': 10.00976, 'LOG': 9.99683, 'ENS': 9.56078, 'AUC_ATR': 0.79311, 'AP_ATR': 0.57327, 'AUC_LOG': 0.7909, 'AP_LOG': 0.56827, 'AUC_ENS': 0.81202, 'AP_ENS': 0.59801}
+tercil
+      n    pos    prev      CAL      med      ATR      LOG      ENS  AUC_ATR  AP_ATR  AUC_LOG  AP_LOG  AUC_ENS  AP_ENS
+1  2529  200.0  0.0791  10.1661   9.6832   8.0290   8.0177   7.7414   0.6330  0.1388   0.6258  0.1374   0.6833  0.2033
+2  1896  308.0  0.1624   9.3508  10.0610   9.2262   9.3359   8.9822   0.6571  0.2477   0.6327  0.2245   0.6962  0.2894
+3  2024  884.0  0.4368  17.8076  17.9885  13.1869  13.0573  12.3456   0.7261  0.6911   0.7213  0.6881   0.7472  0.7164
+Media entre grupos tercil 3 grupos con ambas clases 3
+{'n': 2149.66667, 'pos': 464.0, 'prev': 0.2261, 'CAL': 12.4415, 'med': 12.57757, 'ATR': 10.14737, 'LOG': 10.13698, 'ENS': 9.68973, 'AUC_ATR': 0.67207, 'AP_ATR': 0.35918, 'AUC_LOG': 0.65992, 'AP_LOG': 0.35002, 'AUC_ENS': 0.70892, 'AP_ENS': 0.40304}
+Media entre grupos ['year', 'phase'] 25 grupos con ambas clases 25
+{'n': 257.96, 'pos': 55.68, 'prev': 0.21712, 'CAL': 12.37383, 'med': 12.44503, 'ATR': 10.03263, 'LOG': 10.01784, 'ENS': 9.58144, 'AUC_ATR': 0.71665, 'AP_ATR': 0.44573, 'AUC_LOG': 0.7212, 'AP_LOG': 0.45101, 'AUC_ENS': 0.74196, 'AP_ENS': 0.47108}
+Media entre grupos ['year', 'phase', 'duration'] 50 grupos con ambas clases 48
+{'n': 128.98, 'pos': 27.84, 'prev': 0.22721, 'CAL': 14.21524, 'med': 14.08691, 'ATR': 10.91935, 'LOG': 11.17343, 'ENS': 10.52098, 'AUC_ATR': 0.68509, 'AP_ATR': 0.46384, 'AUC_LOG': 0.69057, 'AP_LOG': 0.46916, 'AUC_ENS': 0.71977, 'AP_ENS': 0.4816}
+Diferencias de MAE, semanas 1
+LOG CAL [-2.33775 -2.78037 -1.94596]
+ENS_media CAL [-2.77347 -3.29733 -2.31377]
+ENS_media ref_med [-2.84966 -3.37735 -2.39409]
+ENS_media BASE_ATR [-0.44856 -0.53705 -0.36082]
+ENS_media LOG [-0.43572 -0.54948 -0.33479]
+ENS_media CatBoost [-0.01989 -0.0578   0.0195 ]
+XGB XGB_R06 [-0.05305 -0.09774 -0.00714]
+ENS_media XGB_R06 [-0.11217 -0.17002 -0.05521]
+Diferencias de MAE, semanas 4
+LOG CAL [-2.33775 -2.99035 -1.77588]
+ENS_media CAL [-2.77347 -3.56307 -2.11455]
+ENS_media ref_med [-2.84966 -3.67792 -2.19803]
+ENS_media BASE_ATR [-0.44856 -0.53847 -0.35949]
+ENS_media LOG [-0.43572 -0.60626 -0.30359]
+ENS_media CatBoost [-0.01989 -0.05766  0.02002]
+XGB XGB_R06 [-0.05305 -0.09742 -0.00878]
+ENS_media XGB_R06 [-0.11217 -0.17335 -0.05027]
+Diferencias de MAE, semanas 8
+LOG CAL [-2.33775 -3.04015 -1.72291]
+ENS_media CAL [-2.77347 -3.6116  -2.05908]
+ENS_media ref_med [-2.84966 -3.77838 -2.11429]
+ENS_media BASE_ATR [-0.44856 -0.53285 -0.3642 ]
+ENS_media LOG [-0.43572 -0.6183  -0.29579]
+ENS_media CatBoost [-0.01989 -0.0624   0.02384]
+XGB XGB_R06 [-0.05305 -0.09862 -0.00565]
+ENS_media XGB_R06 [-0.11217 -0.17962 -0.04317]
+Grupos año-fase mejora ENS vs ATR 22 de 25
+phase      LD   LD+NY      NY      TK   TK+LD
+year
+2020  -0.0632 -0.5208  0.1527 -0.8011 -0.5919
+2021  -0.3704 -0.4182  0.2092 -0.9501 -0.0585
+2022  -0.2064 -1.5006 -0.1254 -1.2018 -0.2348
+2023  -0.1075 -0.6683 -0.2746 -1.4703 -0.0476
+2024   0.1087 -1.2997 -0.2259 -0.5402 -0.0728
+Rango real según P80 y errores ENS
+0.0 5057 [23.3     2.0293  6.3198]
+1.0 1392 [ 49.65   -20.0704  21.2908]
+Diagnóstico todo AUC, AP del umbral inverso [0.5458 0.2412]
+Antigüedad del ancla, MAE de ATR, LOG y ENS por grupo
+False 6166 [9.9224 9.975  9.5494]
+True 283 [11.6846 10.2478  9.5904]
+Diagnóstico 2024 AUC, AP del umbral inverso [0.5341 0.1405]
+Antigüedad del ancla, MAE de ATR, LOG y ENS por grupo
+False 1247 [8.2308 8.1638 7.9029]
+True 54 [8.9456 8.058  6.7355]
+Diagnóstico posterior, inciertas en desarrollo 0
+Máxima diferencia vs score guardado M80 4.9990900308216624e-11
+M80 n+, AUC/AP/prevalencia/AUCref/APref macro, AUC anuales 1281 [0.672553 0.366696 0.209621 0.466868 0.200474] [0.6997 0.6718 0.6617 0.6294 0.7002]
+Brier, Brierref, delta e IC95% 4 semanas 0.140466 0.169092 [-0.028626 -0.038266 -0.020813]
+Q60 n+, AUC/AP/prevalencia/AUCref/APref macro, AUC anuales 1495 [0.600266 0.325952 0.243383 0.495711 0.243085] [0.5863 0.6285 0.5666 0.5909 0.629 ]
+Brier, Brierref, delta e IC95% 4 semanas 0.174405 0.185664 [-0.011259 -0.014457 -0.008309]
+Máxima diferencia vs score guardado G 4.9994564044197887e-11
+G n+, AUC/AP/prevalencia/AUCref/APref macro, AUC anuales 3161 [0.518219 0.529555 0.510982 0.506296 0.515565] [0.5136 0.5257 0.513  0.5091 0.5297]
+Brier, Brierref, delta e IC95% 4 semanas 0.252152 0.250104 [0.002048 0.000619 0.003537]
+UP n+, AUC/AP/prevalencia/AUCref/APref macro, AUC anuales 3107 [0.52314  0.518831 0.502431 0.513909 0.508871] [0.5072 0.5559 0.4995 0.5472 0.5058]
+Brier, Brierref, delta e IC95% 4 semanas 0.251305 0.249819 [0.001486 0.000224 0.002702]
+POST n+, AUC/AP/prevalencia/AUCref/APref macro, AUC anuales 1914 [0.505279 0.314136 0.309656 0.485251 0.305034] [0.516  0.4815 0.5288 0.5018 0.4984]
+Brier, Brierref, delta e IC95% 4 semanas 0.216372 0.21408 [0.002292 0.001331 0.003244]
+ANY n+, AUC/AP/prevalencia/AUCref/APref macro, AUC anuales 852 [0.619872 0.216434 0.138992 0.50249  0.141238] [0.6124 0.6368 0.5769 0.6146 0.6587]
+Brier, Brierref, delta e IC95% 4 semanas 0.113806 0.120213 [-0.006406 -0.008619 -0.004244]
+UP_T n+, AUC/AP/prevalencia/AUCref/APref macro, AUC anuales 412 [0.614322 0.11693  0.067134 0.533712 0.074075] [0.5912 0.6162 0.5972 0.5863 0.6807]
+Brier, Brierref, delta e IC95% 4 semanas 0.061339 0.062423 [-0.001084 -0.001853 -0.000333]
+DN_T n+, AUC/AP/prevalencia/AUCref/APref macro, AUC anuales 440 [0.605054 0.114621 0.071859 0.502061 0.075395] [0.5892 0.6414 0.586  0.6364 0.5723]
+Brier, Brierref, delta e IC95% 4 semanas 0.065405 0.066493 [-1.088e-03 -2.052e-03 -8.500e-05]
+OPT n+, AUC/AP/prevalencia/AUCref/APref macro, AUC anuales 853 [0.61921  0.215798 0.139152 0.503349 0.141689] [0.6109 0.6373 0.5767 0.6131 0.6581]
+Brier, Brierref, delta e IC95% 4 semanas 0.113982 0.120318 [-0.006337 -0.008533 -0.004188]
+Objetivo histórico por fase y duración, T en pips
+       size  median   min   max
+fase
+LD     1275    32.8  22.3  38.9
+LD+NY  1190    48.4  36.9  68.3
+NY     1184    26.6  20.1  36.4
+TK     1268    30.3  22.3  38.1
+TK+LD  1268    26.0  19.6  36.5
+Primer alcance conservador/posible, intersección con Q60, total
+852 853 840 1495
+Frecuencia con M80 1281 y sin adversidad (cota segura) 58.0
+AUC, AP, prev. del evento limpio por M80 n 6185 [0.63036 0.22941 0.13899]
+AUC, AP, prev. del evento limpio por M80 n 1281 [0.43072 0.67306 0.70141]
+AUC, AP, prev. del evento limpio por ANY n 6185 [0.61987 0.21643 0.13899]
+AUC, AP, prev. del evento limpio por ANY n 1281 [0.43722 0.67473 0.70141]
+Suma de probabilidades por lado >1 3
+AUC AP prev. lado alcista entre limpios, según razón de probabilidades pronosticadas [0.53958 0.53861 0.48977]
+Q60 sin alcance, Q60 con alcance sin limpieza segura, limpios sin Q60 529 126 12
+Limpios sin nota por veto, por nota baja 12 0
+2020 n ajuste condicional, frecuencia histórica, n test, alcances, limpios 465 0.7118 1246 397 257
+2021 n ajuste condicional, frecuencia histórica, n test, alcances, limpios 862 0.6821 1266 158 122
+2022 n ajuste condicional, frecuencia histórica, n test, alcances, limpios 1020 0.6961 1170 442 259
+2023 n ajuste condicional, frecuencia histórica, n test, alcances, limpios 1462 0.6628 1250 129 93
+2024 n ajuste condicional, frecuencia histórica, n test, alcances, limpios 1591 0.6675 1253 155 121
+AUC/AP condicional entre alcances realizados [0.544505 0.736196 0.701411]
+Brier condicional, frecuencia sobre alcances [0.223797 0.225499]
+Producto con frecuencia constante, producto con regresión, regresión directa
+[0.630359 0.229413 0.138992] Brier 0.1129536 media prevista 0.142517
+[0.619117 0.222781 0.138992] Brier 0.1135041 media prevista 0.13848
+[0.619872 0.216434 0.138992] Brier 0.1138062 media prevista 0.140301
+Diferencias Brier producto-variable menos fijo, directo menos fijo, variable menos directo
+[[ 5.5050e-04 -6.9180e-04  1.6858e-03]
+ [ 8.5260e-04  8.3000e-05  1.6540e-03]
+ [-3.0210e-04 -1.1244e-03  4.0630e-04]]
+Diferencia Brier condicional entre alcances, variable menos frecuencia
+[[-0.0017029 -0.0109085  0.0067272]]
+FIN. Controles reproducidos en histórico 2016–2024.

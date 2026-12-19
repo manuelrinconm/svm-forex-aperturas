@@ -1,3 +1,5 @@
+> **Continuidad R09.7 · 19 de diciembre de 2026** · [Auditoría científica integral](docs/revision_r09_7/INFORME.md) · [Evidencia y reproducción](docs/revision_r09_7/EVIDENCIA.md). La señal más sólida corresponde a la magnitud. R08 ya examinó 2025–2026. El siguiente experimento propuesto, R09.8, medirá si el historial permite anticipar la adversidad además del alcance del objetivo.
+
 > **Continuidad L11.6** · [Matrices cada 15 minutos](docs/L11_6_MATRICES_15MIN.md). Encoder PCA por instante y Ridge no mejoran AP frente a geometría20. Siguiente: ablación de geometría y/o encoder temporal compacto que conserve orden, sin abrir reserva.
 
 > **Continuidad L11.5 — 17 diciembre 2026** · [Piloto matricial 15 × 15](docs/L11_5_MATRICES_PRELIMINAR.md). Matrices técnicas a tres instantes por sesión, PCA/Ridge: no mejora incremental robusta frente a geometría20 y control de contracción. Próximo candidato: resolución 15/30 min y representación temporal compacta; sin abrir reserva.
