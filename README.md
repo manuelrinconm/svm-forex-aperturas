@@ -1,3 +1,5 @@
+> **R10.1 · 19 de diciembre de 2026** · [Caracterización bilateral U/D y paridad M1](docs/R10_1_EXCURSIONES_BILATERALES.md). 11.637 fases completas, 11.237 elegibles, ambas excursiones desde apertura. Siguiente R10.2: modelos independientes. [R09-D3 réplica](docs/R09_D3_RESULTADOS.md) cierra búsqueda exploratoria de amplitud total; C122 Q_FASE252 retenido como candidato, no validación prospectiva. Adversidad R09.8 pendiente.
+
 > **R09-D2 · 19 de diciembre de 2026** · [Calibración temporal y réplica Ubuntu](docs/R09_D2_RESULTADOS.md). C122 corregido por fase mejora pinball e IS80/50 frente a RAW; candidato de desarrollo, no validación prospectiva. Siguiente recomendado: una prueba acotada por actividad previa, R09-D3, antes de excursiones bilaterales. R09.8 de adversidad sigue pendiente.
 
 > **R09-D1 · 19 de diciembre de 2026** · [Distribución condicional de amplitud y réplica Ubuntu](docs/R09_D1_DISTRIBUCION_AMPLITUD.md). C122 mejora pinball, C11 conserva mejor cobertura central. Siguiente en esta línea: R09-D2, calibración temporal. R09.8 de adversidad sigue pendiente.
