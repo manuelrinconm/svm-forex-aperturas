@@ -38,4 +38,8 @@ Pronosticar U y D siempre, conjuntamente como objetivo del proyecto aunque inici
 
 ## Reproducción
 
-caracterizar_excursiones.py, SHA256 a1218723506f305f96c4efad5d342c5a2da6db590f0c11d99f022743367ade31. Usa R09_1_tensores sin descargar M1, no necesita entrenamiento. Opcional --referencia ruta a R06/datos.csv.gz para contraste adicional; realizado localmente. Resultado resultados_R10_1/excursiones.csv contiene etiquetas, metadatos y ATR para elegibles, no una matriz de predictores. Tablas de cuantiles, por fase/duración y año, config, y resumen. Réplica de usuario pendiente.
+caracterizar_excursiones.py, SHA256 a1218723506f305f96c4efad5d342c5a2da6db590f0c11d99f022743367ade31. Usa R09_1_tensores sin descargar M1, no necesita entrenamiento. Opcional --referencia ruta a R06/datos.csv.gz para contraste adicional; realizado localmente. Resultado resultados_R10_1/excursiones.csv contiene etiquetas, metadatos y ATR para elegibles, no una matriz de predictores. Tablas de cuantiles, por fase/duración y año, config, y resumen. Réplica de usuario completada (ver apéndice).
+
+## Réplica Ubuntu
+
+19 diciembre 2026. Consola aportada por el propietario: 11.637 completas, 11.237 elegibles, hashes y cronología PASS; resumen general y cinco fases coinciden con referencia hasta precisión impresa. `paridad R06=False (opcional)` significa que no se suministró --referencia, no que hubiera desacuerdo. La paridad M1/R06 se realizó en la ejecución de referencia. Etiquetas de 2025–26 no evaluadas. R10.1 completado; listo R10.2.
