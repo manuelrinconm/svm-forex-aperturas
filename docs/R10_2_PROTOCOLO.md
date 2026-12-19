@@ -1,0 +1,12 @@
+# R10.2 — Protocolo previo de predicción independiente de U y D
+
+19 diciembre 2026. Continúa [R10.1](R10_1_EXCURSIONES_BILATERALES.md). Se pronostican ambas distancias al máximo y al mínimo desde apertura de las cinco fases completas, antes de conocer precios objetivo. U,D no negativos, R=U+D. No se elige retrospectivamente el lado dominante, no se usa el resultado de R, U o D de la propia fase como entrada, no se modifica V3.1. Reloj de proveedor provisional. R09.8 de adversidad sigue pendiente.
+
+Universo: 11.237 elegibles 2016–24 de R10.1 y R09.1; ajustes anuales expansivos con fases cerradas antes del corte, evaluación común 2020–24 (6449 fases). Sin etiquetas 2025–26. Objetivos puntuales (mediana condicional, no distribución completa). Comparadores congelados:
+- CAL: medianas U y D históricas de entrenamiento por fase/duración.
+- ATR_FIJO: medianas U/ATR y D/ATR históricas por fase/duración × ATR de apertura.
+- ATR_MOVIL: igual con hasta últimas 252 fases anteriores ya cerradas por fase/duración (actualización secuencial durante evaluación).
+- R50_MITAD: 0.5× P50 de R pronosticado por HGB_C122 RAW de R09-D1, igual para ambos lados. Es referencia de escala, no mediana marginal teórica.
+- HGB_C11 y HGB_C122: regresores de cuantiles 0.5 independientes para cada lado, variables C11/C122 ya congeladas, objetivo en unidades ATR y pesos ATR/mean(ATR entrenamiento) para enfatizar error absoluto en pips. Recuperación a pips y truncamiento inferior cero. Mismos parámetros D1: max_iter=80, learning_rate=.06, max_leaf_nodes=15, min_samples_leaf=45, l2_regularization=2., early_stopping=False, seed=67. No búsqueda de hiperparámetros nueva.
+
+Métrica primaria media de los MAE de U,D en pips, con iguales pesos y misma muestra. MAE individual, RMSE, sesgo, cobertura marginal P50 (incluyendo y excluyendo empates), suma de dos medianas vs R realizado como diagnóstico, no sustituto de P50(R). Contrastes emparejados por fase: HGB_C11 y C122 contra ATR_MOVIL, C122 contra CAL, HGB_C11 y R50_MITAD; ATR_MOVIL vs ATR_FIJO. Bootstrap circular de cuatro semanas por año, 5000, seed67, IC nominal 95%. Per año y fase. Para afirmar mejora de predicción bilateral sobre ATR móvil se busca disminución de MAE conjunto con IC superior <0 y no deterioro claro de un lado (IC inferior >0). Si ningún modelo cumple, mantener referencia y considerar representación conjunta R10.3. No se optimiza por dirección dominante en esta etapa; R10.4 estudiará dirección por separado. La evaluación sobre años previamente consultados no constituye confirmación prospectiva.
