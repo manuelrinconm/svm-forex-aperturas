@@ -1,3 +1,5 @@
+> **R10.3 · 19 de diciembre de 2026** · [Reparto bilateral con escala fija](docs/R10_3_RESULTADOS.md). C11/C122 no superan división simétrica (réplica pendiente); [R10.2 réplica](docs/R10_2_RESULTADOS.md) también confirma ausencia de ventaja robusta de regresores independientes. Siguiente R10.4, probabilidad del lado dominante, sin confundir adversidad. R09.8 pendiente.
+
 > **R10.1 · 19 de diciembre de 2026** · [Caracterización bilateral U/D y paridad M1](docs/R10_1_EXCURSIONES_BILATERALES.md). 11.637 fases completas, 11.237 elegibles, ambas excursiones desde apertura. Siguiente R10.2: modelos independientes. [R09-D3 réplica](docs/R09_D3_RESULTADOS.md) cierra búsqueda exploratoria de amplitud total; C122 Q_FASE252 retenido como candidato, no validación prospectiva. Adversidad R09.8 pendiente.
 
 > **R09-D2 · 19 de diciembre de 2026** · [Calibración temporal y réplica Ubuntu](docs/R09_D2_RESULTADOS.md). C122 corregido por fase mejora pinball e IS80/50 frente a RAW; candidato de desarrollo, no validación prospectiva. Siguiente recomendado: una prueba acotada por actividad previa, R09-D3, antes de excursiones bilaterales. R09.8 de adversidad sigue pendiente.
