@@ -1,3 +1,7 @@
+## R14.5 — Congelación y auditoría (2026-12-19)
+
+[Resultados](docs/R14_5_RESULTADOS.md) · [Protocolo](docs/R14_5_PROTOCOLO.md) · [Contrato](docs/R14_5_CONTRATO.md). PASS reproducción de 6.449 fases y 40.329 eventos CLEAN por modelo; estado a cierre 2024 congelado. No se evaluaron 2025–26 en R14.5. Prospectivo BLOQUEADO: adaptador C03–C122, bitácora y autorización explícita de calentamiento sin evaluación ni reentrenamiento; R14.6 siguiente. No operar en vivo.
+
 ## R14.4 — Recorrido significativo pendiente (2026-12-19)
 
 [Resultados](docs/R14_4_RESULTADOS.md) · [Protocolo](docs/R14_4_PROTOCOLO.md). HIST_TRAY vs SCALE64: 10/12 gates Brier; 1/12 selección (5min, >=10 pips pendientes, 360/937=38,42%, mediana 14,9). Selecciones >=20/30 no superan gates. Próximo R14.5 propuesto: congelación/auditoría y plan prospectivo, sin redefinir adverso ni escoger otra política retrospectivamente. I+D 2016–24.
