@@ -156,7 +156,7 @@ def main():
         g=g[g.year>=2021];m=g.p>g.threshold;z=g[m]
         selected.append(dict(horizon=h,task=task,model=model,n=len(g),selected=len(z),coverage=m.mean(),base=g.y.mean(),precision=z.y.mean(),pmean=z.p.mean(),lift=z.y.mean()/g.y.mean(),recall=z.y.sum()/g.y.sum()))
     pd.DataFrame(selected).to_csv(out/'seleccion.csv',index=False)
-    (out/'config.json').write_text(json.dumps(dict(protocol='c406a15e1ec6db6344257252d6744e9e2af92bda',numpy=np.__version__,pandas=pd.__version__,sklearn=sklearn.__version__,n=N,horizons=HORIZONS,goals=GOALS.tolist(),bootstrap=5000,seed=137,monotonic_adjustment_including_known=cross,PARAM=PARAM),indent=2))
+    (out/'config.json').write_text(json.dumps(dict(protocol='c406a15e1ec6db6344257252d6744e9e2af92bda',numpy=np.__version__,pandas=pd.__version__,sklearn=sklearn.__version__,n=N,horizons=HORIZONS,goals=GOALS.tolist(),bootstrap=5000,seed=137,monotonic_adjustment_including_known=int(cross),PARAM=PARAM),indent=2))
     print(pd.read_csv(out/'resumen.csv').round(5).to_string(index=False));print(co.round(6).to_string(index=False));print(ga.to_string(index=False));print(pd.read_csv(out/'seleccion.csv').round(5).to_string(index=False));print('FIN R14.2 sin 2025–26',flush=True)
 if __name__=='__main__':
     assert __debug__
