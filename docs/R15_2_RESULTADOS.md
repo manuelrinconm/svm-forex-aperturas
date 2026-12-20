@@ -1,5 +1,5 @@
 # R15.2 — Resultado exploratorio
-Prerregistro c7db803ae41a57ce4495f2506b26afcf44743fa0; código c38b3d1f6ea963a466428dd543df179c0e8d4ec4. Ejecución de referencia local con caché certificada, sólo 2016–24. Réplica Ubuntu pendiente. 11637 fases completas. Pruebas de prefijo, reflexión, constancia y paridad con candidatos R14.4 PASS. Conteos 22339/18028/14406/9668 (min restante 20, horizontes 5/15/30/60). CONTROL reproduce los resultados de R15.1 a seis decimales.
+Prerregistro c7db803ae41a57ce4495f2506b26afcf44743fa0; código c38b3d1f6ea963a466428dd543df179c0e8d4ec4. Ejecución de referencia local con caché certificada, sólo 2016–24. Réplica Ubuntu completada el 20-12-2026. 11637 fases completas. Pruebas de prefijo, reflexión, constancia y paridad con candidatos R14.4 PASS. Conteos 22339/18028/14406/9668 (min restante 20, horizontes 5/15/30/60). CONTROL reproduce los resultados de R15.1 a seis decimales.
 
 ## Brier, 2021–24
 
@@ -28,3 +28,5 @@ Prerregistro c7db803ae41a57ce4495f2506b26afcf44743fa0; código c38b3d1f6ea963a46
 |60|30|0.101266|0.094382|0.096019|0.091133|
 
 0/8 gates primarios Brier; 0/8 gates selección. MULTI empeora Brier vs ambas referencias en 8/8; REG también empeora vs CONTROL en 8/8. MULTI no supera la precisión de CONTROL en ninguna combinación. No adoptar. No implica imposibilidad de predecir dirección ni que todos los contextos multisesión carezcan de señal. No modificar R14.5. Siguiente hipótesis propuesta: requerir señal incremental condicionada a un estado observable de ruptura/reanudación; comparar puntos de decisión de evento vs ventanas fijas con etiquetas de alcance limpio desde apertura y control de tiempo restante. Debe prerregistrarse y no reutilizar 2025–26 como confirmación independiente.
+
+Réplica Ubuntu: SHA normalizado PASS 2016–24; 11637 fases completas, prefijo/reflexión y paridad exacta de candidatos PASS. Brier, selección y gates reproducidos a precisión impresa, 0/8 y 0/8. Cierre negativo confirmado; no adoptar.
