@@ -1,3 +1,7 @@
+## R14.6-A — Calentamiento autorizado (2026-12-19)
+
+[Protocolo](docs/R14_6_A_PROTOCOLO.md) · [Resultados](docs/R14_6_A_RESULTADOS.md). PASS: 2.520 fases registradas, 2.504 trayectorias completas, 2 parciales sólo scores, 14 sin prefijo. Pesos intactos, sin reentrenamiento ni evaluación 2025–26. Estado al 2026-12-07 22:00 UTC. R14.6-B: adaptador autónomo C03–C122 y bitácora persistente; brecha desde 8 dic pendiente, prospectivo bloqueado.
+
 ## R14.5 — Congelación y auditoría (2026-12-19)
 
 [Resultados](docs/R14_5_RESULTADOS.md) · [Protocolo](docs/R14_5_PROTOCOLO.md) · [Contrato](docs/R14_5_CONTRATO.md). PASS reproducción de 6.449 fases y 40.329 eventos CLEAN por modelo; estado a cierre 2024 congelado. No se evaluaron 2025–26 en R14.5. Prospectivo BLOQUEADO: adaptador C03–C122, bitácora y autorización explícita de calentamiento sin evaluación ni reentrenamiento; R14.6 siguiente. No operar en vivo.
