@@ -1,3 +1,7 @@
+## R14.2 — Alcance pendiente (2026-12-19)
+
+[Resultados y continuidad](docs/R14_2_RESULTADOS.md) · [Protocolo](docs/R14_2_PROTOCOLO.md). HIST_TRAY permanece como referencia; LOG/HGB no superan los 16 gates. Siguiente: R14.3, valor incremental contra referencia simple condicionada y selección por objetivo. I+D 2016–24.
+
 > **R14.1 · 19 de diciembre de 2026** · [Protocolo](docs/R14_1_PROTOCOLO.md) · [Resultados](docs/R14_1_RESULTADOS.md). 6.449 fases. A 30 min MAE total 8,015 pips, acierto lado dominante total 70,47%, futuro 50,43%; KNN/HGB no superan HIST_R50 futuro. Actualización de extremos descriptiva, no capacidad operativa. R14.2 propuesto: extensión de objetivo pendiente, sin cambiar entrada original. 2025–26 excluidos.
 
 > **R13.4 · 19 de diciembre de 2026** · [Protocolo](docs/R13_4_PROTOCOLO.md) · [Resultados](docs/R13_4_RESULTADOS.md). 5.150 fases 2021–24, tres políticas selectivas causales. Mejor acierto 54,95% en 19,61% de fases; ninguna supera criterios estadísticos/materiales. Cerrar asimetría preapertura como no demostrada, conservar SIM_R50. R14.1 propuesta actualización posterior a apertura, pendiente decisión de Manuel. 2025–26 no utilizados en R13.
