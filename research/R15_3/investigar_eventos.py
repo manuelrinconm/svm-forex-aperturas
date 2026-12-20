@@ -143,7 +143,7 @@ def main():
             prob.append(dict(min_remaining=m,policy=k,n=len(g),base=g.y.mean(),pmean=g.p.mean(),brier=np.mean((g.p-g.y)**2)))
             c=choose(g)[['row_id','selected','y','y_possible','goal','horizon','remaining']]
             u=u.merge(c.rename(columns={col:k+'_'+col for col in c if col!='row_id'}),on='row_id',how='left',validate='one_to_one')
-            a=u[k+'_selected'].eq(True);u[k+'_den']=a.astype(int);u[k+'_num']=np.where(a,u[k+'_y'],0);u[k+'_possible']=np.where(a,u[k+'_y_possible'],0)
+            selected=u[k+'_selected'].eq(True);u[k+'_den']=selected.astype(int);u[k+'_num']=np.where(selected,u[k+'_y'],0);u[k+'_possible']=np.where(selected,u[k+'_y_possible'],0)
         u=u[u.year>=2022].copy()
         for k in NAMES:
             reports.append(dict(min_remaining=m,policy=k)|stats(u,k))
