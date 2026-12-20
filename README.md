@@ -1,3 +1,7 @@
+## R14.6-B — Adaptador y bitácora (2026-12-19)
+
+[Protocolo](docs/R14_6_B_PROTOCOLO.md) · [Resultados](docs/R14_6_B_RESULTADOS.md). PASS técnico 31 verificaciones; paridad C122 11.237 × 122 (2016–24), SQLite con reinicio/rollback y rechazo de futuro, duplicidad y revisiones. Motor, pesos y estado calentado intactos; sin medición predictiva. R14.6-C: adquisición certificada BID M1, reloj/recepción, sello externo y brecha desde 8 dic; prospectivo BLOQUEADO.
+
 ## R14.6-A — Calentamiento autorizado (2026-12-19)
 
 [Protocolo](docs/R14_6_A_PROTOCOLO.md) · [Resultados](docs/R14_6_A_RESULTADOS.md). PASS: 2.520 fases registradas, 2.504 trayectorias completas, 2 parciales sólo scores, 14 sin prefijo. Pesos intactos, sin reentrenamiento ni evaluación 2025–26. Estado al 2026-12-07 22:00 UTC. R14.6-B: adaptador autónomo C03–C122 y bitácora persistente; brecha desde 8 dic pendiente, prospectivo bloqueado.
