@@ -1,3 +1,7 @@
+## R14.3 — Selección por objetivo (2026-12-19)
+
+[Resultados](docs/R14_3_RESULTADOS.md) · [Protocolo](docs/R14_3_PROTOCOLO.md). HIST_TRAY supera SIMPLE64 en Brier CLEAN en los cuatro horizontes (3,10–8,10%); 3/16 selecciones pasan, pero medianas de recorrido pendiente 3,5/3,2/7,5 pips; asimetría incremental no demostrada. Próximo R14.4: alcance limpio condicionado a magnitud pendiente y control de igual escala, sin modificar apertura. I+D 2016–24.
+
 ## R14.2 — Alcance pendiente (2026-12-19)
 
 [Resultados y continuidad](docs/R14_2_RESULTADOS.md) · [Protocolo](docs/R14_2_PROTOCOLO.md). HIST_TRAY permanece como referencia; LOG/HGB no superan los 16 gates. Siguiente: R14.3, valor incremental contra referencia simple condicionada y selección por objetivo. I+D 2016–24.
