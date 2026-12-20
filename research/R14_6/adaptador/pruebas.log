@@ -1,0 +1,32 @@
+PASS C03 roundtrip
+PASS source SHA mismatch
+PASS source clock unapproved
+PASS source future bar
+PASS source reversed times
+PASS source duplicate bar
+PASS source invalid OHLC
+PASS historical C03 agenda/DST and phase summaries
+PASS C122 historical parity 11237 x 122
+PASS four literal prefixes; future first-five does not affect C122
+PASS wrong seed SHA
+PASS wrong source anchor
+PASS duplicate init
+PASS wrong emission time
+PASS rollback after rejected step
+PASS future prefix
+PASS historical revision
+PASS source segment mismatch
+PASS rollback after snapshot write
+PASS atomic emission
+PASS restart pending emission
+PASS duplicate emission
+PASS missing continuation, retain scores only
+PASS duplicate close
+PASS late historical bar
+PASS missing open recorded, no emission
+PASS missing open settlement
+PASS complete settlement
+PASS restart closed state
+PASS snapshot tamper detected
+PASS ledger tamper detected
+TOTAL 31 PASS; no performance evaluation
