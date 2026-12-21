@@ -1,5 +1,7 @@
-# R16.15 — Diseño previo de investigación predictiva incremental
-21-12-2026 Colombia. **Diseño inicial, no ensayo ejecutado ni protocolo de entrenamiento cerrado.** Manuel ratificó la línea, no adquisición/entrenamiento. Mantener GEOM_R50 congelado e independiente de R16.15. No leer nuevas etiquetas ni fuentes, no abrir búsquedas indiscriminadas OHLC. El 2% de B0 es escenario hipotético de potencia, no resultado ni umbral inferencial de esta línea.
+# R16.15 — Diseño previo de investigación predictiva incremental (ARCHIVADO)
+21-12-2026 Colombia. **ARCHIVADO / NO EJECUTAR:** Manuel aclaró posteriormente que los ticks no son viables y que otros pares se consideran sólo tras agotar alternativas razonables con EURUSD OHLC M1. La continuidad vigente es [R16.15-A M1](R16_15_A_CONTINUIDAD_M1.md). Se conserva íntegra la propuesta original que sigue como antecedente no autorizado, no como siguiente paso. No adquirir fuentes ni ejecutar H1/H2.
+
+**Diseño inicial, no ensayo ejecutado ni protocolo de entrenamiento cerrado.** Manuel ratificó la línea, no adquisición/entrenamiento. Mantener GEOM_R50 congelado e independiente de R16.15. No leer nuevas etiquetas ni fuentes, no abrir búsquedas indiscriminadas OHLC. El 2% de B0 es escenario hipotético de potencia, no resultado ni umbral inferencial de esta línea.
 
 ## 1. Pregunta y antecedentes
 ¿Existe información disponible antes del horizonte h que favorezca una asimetría de las excursiones futuras desde el cierre C, a distancias iguales, y mejore de manera incremental la distribución de los objetivos desde O, más allá de GEOM_R50 y DIST_ATR? R16.4 halló geometría frente a NEUTRAL; DIST_ATR ya conoce distancias. R16.5 no encontró señal robusta a distancias iguales y R16.6–12 no respaldan señales OHLC/BID-ASK/indicadores evaluadas. R16.13 integró 576 contrastes dependientes, no estudios independientes. No replicar esa minería. No pronosticar retorno, orden, limpieza ni rentabilidad.
