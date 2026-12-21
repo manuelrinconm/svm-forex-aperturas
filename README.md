@@ -1,3 +1,9 @@
+## Continuidad vigente R16.14-B0 — 21 de diciembre de 2026
+
+**Leer primero [guía de continuidad y ratificación de Manuel](docs/PROJECT_TRACKER_HANDOFF.md).** La etapa R16.14-B0 de potencia conjunta está concluida y Manuel ratificó dos líneas: validación prospectiva geométrica GEOM_R50 (mínimo dos años completos) e investigación de mejora incremental frente al control DIST_ATR. Siguiente: R16.14-B1 (protocolo y preflight); línea incremental R16.15 en diseño. El prospectivo no está iniciado. No reentrenar el candidato congelado ni abrir nuevas etiquetas, adquisición, calentamiento o trading sin las autorizaciones específicas. Los apartados históricos siguientes conservan sus cortes originales.
+
+[Dictamen R16.14-B0](docs/R16_14_B0_DICTAMEN_POTENCIA.md) · [Congelación R16.14-A](docs/R16_14_A_DICTAMEN_GEOM_R50.md) · [Integración R16.13](docs/R16_13_INTEGRACION_EVIDENCIA.md).
+
 ## R14.6-B — Adaptador y bitácora (2026-12-19)
 
 [Protocolo](docs/R14_6_B_PROTOCOLO.md) · [Resultados](docs/R14_6_B_RESULTADOS.md). PASS técnico 31 verificaciones; paridad C122 11.237 × 122 (2016–24), SQLite con reinicio/rollback y rechazo de futuro, duplicidad y revisiones. Motor, pesos y estado calentado intactos; sin medición predictiva. R14.6-C: adquisición certificada BID M1, reloj/recepción, sello externo y brecha desde 8 dic; prospectivo BLOQUEADO.
