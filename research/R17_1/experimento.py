@@ -195,7 +195,10 @@ def compare_horizon(j,r,X):
                 and ci[0] is not None and ci[0]>0 and all(v is not None and v>0 for v in by_year.values()))
         result["contrast"].append({"reference":name,"relative_reduction":skill,"ci_bonferroni_8":ci,
                                    "annual_reduction":by_year,"pass":bool(passed)})
-    result.update(status="EXPLORATORY_PASS" if all(c["pass"] for c in result["contrast"]) else "NO_PASS",
+    if any(c["rate"]<.95 for c in coverage.values()): status="INCONCLUSIVE_COVERAGE"
+    elif any(c["ci_bonferroni_8"][0] is None or c["relative_reduction"] is None for c in result["contrast"]): status="INCONCLUSIVE_INTERVAL"
+    else: status="EXPLORATORY_PASS" if all(c["pass"] for c in result["contrast"]) else "NO_PASS"
+    result.update(status=status,
                   train_counts=train_counts,n_common=int(len(ix)),
                   future_brier={k:mean_or_none(v) for k,v in scores.items()},
                   final_brier_diagnostic={k:mean_or_none(v) for k,v in final_scores.items()},
