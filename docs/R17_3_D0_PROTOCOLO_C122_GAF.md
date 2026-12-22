@@ -1,0 +1,27 @@
+# R17.3-C4B cierre y R17.3-D0 diagnóstico C122 + GAF (22-12-2026)
+
+## C4B completado: NO_PASS
+
+Fuente [consola WSL](https://chatgpt.com/library?file_id=libfile_aaa5373506ec8191b43fb32ed9f5babe&account_id=personal), SHA copia recibida `ae0031ec4a360f2a3a84f25f1da5df01bdbd88d56ce99edc39d5b0a09147ff2b`; SHA script OK, 5/5 pruebas WSL (incluye Torch), 20 ajustes anuales, 6449 fases comunes, 6164 con secuencia, 3203 fases válidas, 5632 filas dirección válida, 25769 determinadas. [Protocolo C4B](R17_3_C4B_PROTOCOLO_GRU_SECUENCIAS.md). Informe y predicciones en `/mnt/c/Estrategia SVM Quant/Datos/R17_3_C4B_20261222_005618`, predicciones_secuencias_OOF.npz SHA `753f2d36ccb379877ee0b32d6790d5fe47ca6e22191d0b03175c22f54bd2915e`. Consola recibida; archivos completos permanecen en WSL.
+
+| Modelo | Brier dirección por fase | Acierto condicional por fila | Brier global por fase |
+|---|---:|---:|---:|
+| Moneda justa | .250000 | 50% esperado | n/a |
+| CNN_RAW | .254077 | 50.8168% | .345062 |
+| CNN_GAF | .253541 | 49.6094% | .344564 |
+| SEQ1 | .270451 | 49.8224% | .349003 |
+| SEQ5 | .271634 | 49.3963% | .350447 |
+| SEQ10 | .270000 | 50.7102% | .349913 |
+| SEQ15 | .268365 | 50.7280% | .349547 |
+
+Primario SEQ15 vs referencia 0.25: reducción −7.345823% IC95% [−9.290604%,−5.479033%], 0/5 años favorables: −8.228%,−5.759%,−9.446%,−5.367%,−7.662%. Vs SEQ1 +0.771568% (IC [−.779579%,2.304359%]), descriptivo; Brier global vs LAST15_C1 −1.155477%. 1/5 gates (únicamente supera SEQ1 puntualmente). No adoptar. **Cerrar familia de imágenes preapertura independientes, RAW/MLP, CNN RAW, GAF y secuencias probadas**. No implica imposibilidad de predecir en todos los contextos, ni habilita retoques para rescatar resultados. 
+
+## D0: hipótesis distinta, combinación causal sin reentrenamiento
+
+Manuel indicó continuar. Completar idea previa de C122 como filtro de amplitud y modelo de imágenes como dirección. ¿Existe habilidad direccional de GAF previamente congelado *condicionada a amplitud pronosticada*, aunque no se demostrara sobre universo completo? No entrenar ni alterar modelos, ni elegir umbrales por desenlace. Fijar una sola regla simple y transparente, no optimizada: para objetivo X en 10/20/30/40 pips, seleccionar si **P50_C122_2006 de rango total >= X**. P50 es mediana pronosticada de high-low, no probabilidad de alcance limpio desde apertura. C122 forma filtros, no provee etiquetas ni asegura movimiento válido. Modelo direccional CNN_GAF fijado por idea original de coordenadas polares, no por ranking de resultados. Comparadores congelados LAST_FACT y PHASE_C1. No añadir HIST_TRAY. Incluye todas las fases seleccionadas, incluso imagen faltante con fallback de C3, sin selección por etiqueta futura. 
+
+Entradas: C122_dataset.npz SHA afdd0ba68cd5ae25b25b2d52278f658c5065a1dc3360af4cc09c6210f20b32f2 en `/mnt/c/Estrategia SVM Quant/Datos/R17_C122_20261221_235222/dataset`; predicciones_OOF.csv.gz en `/mnt/c/Estrategia SVM Quant/Datos/R17_C122_20261221_235222/resultados`; predicciones_GAF_OOF.npz SHA c03327db17e5097e0c50c3918d4c1703e4947e941f22d966a808cfd4cf1d4423 en `/mnt/c/Estrategia SVM Quant/Datos/R17_3_C3_20261222_003936`. Verificar 6449 claves start/end únicas, año, fase, goals, Y, fechas 2020–24, cuantiles finitos ordenados en cada uno de tres modelos de CSV; reproducir tres pinball reportadas exactamente a tolerancia 1e-9 contra R de dataset C122, registrar SHA del CSV (no se había publicado hash del CSV). Verificar probabilidades GAF. Esto no reemplaza auditoría independiente upstream de OOF, que permanece retrospectivo.
+
+Primario: Brier dirección condicional en metas seleccionadas que en realidad son UP/DOWN, promedio de metas válidas seleccionadas por fase (evitar duplicación de pesos), vs moneda justa .25. Reportar número de fases válidas por año (si alguna <100, INCONCLUSIVE_COVERAGE); bootstrap pareado de 4 semanas por año 10000 réplicas, seed173. Gate preespecificado: >=1% reducción relativa, LI95>0, 4/5 años positivos, superar LAST_FACT y PHASE_C1 puntualmente, cobertura mínima antes señalada. Descriptivas tasas de validez por objetivo en seleccionado/rechazado/todos y seleccionado con imagen, acierto direccional condicional, conteos ambas direcciones/ninguno/ambig. Como diagnóstico de uso conjunto, para cada objetivo registrar porcentaje de seleccionados determinados que efectivamente alcanzan limpio la dirección argmax p_UP|válido (incluye todos los NONE como no acierto). No simular trading ni multiplicar probabilidades como independientes; geometría BID sin costos. Todos los objetivos permanecen; no seleccionar subgrupo con mejor resultado a posteriori. Aunque pase, no adoptar sin validación genuinamente futura, 2020–24 repetidamente examinados. Si falla, no retocar filtro o modelo: discutir información nueva después de apertura o replantear objetivo.
+
+Código `research/R17_3_D0/evaluar_combinacion.py` commit 5423015ac34126f660ea6d955fd59815375b5a2b, SHA `1d1c404dede72809f3c2e1de5db9a8dc135d110b1289556b082685f259a0aae9`. [Offline evaluar_R17_3_D0.py](https://chatgpt.com/library?file_id=libfile_656a457edbb081919340e347f9fee858&account_id=personal). Importa entrenar_R17_3_C2.py original en Downloads (SHA verificado). 3/3 tests locales lógicos sintéticos; ejecución real pendiente. Python r14 numpy, no torch ni red necesarios. --dataset C122 NPZ --forecasts CSV.gz --gaf C3 NPZ --out nuevo --execute. Salida informe_R17_3_D0.json. Mantener A4P provisional, 2025–26 excluido, HIST_TRAY pausado, sin trading.
