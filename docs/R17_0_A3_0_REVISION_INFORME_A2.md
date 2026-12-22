@@ -1,0 +1,28 @@
+# R17.0-A3.0 — Revisión del informe completo A2 y diseño del cotejo UTC
+
+Fecha: 2026-12-21 (Colombia). Informe aportado por Manuel: `informe_A2_20261221_190928.json`, 46940 bytes, SHA256 `3b0c6031681eb855d1e6e4642625d426814ca117d662f50b47dea3f4143cdd3b`; piloto referenciado SHA256 `885ef527d9e461782b76d5ec6f72e799d35bab1068a96755d5704ff32deff953`. El JSON contiene metadatos sin precios. Se leyó directamente el informe recibido, no el crudo de WSL. Cotejado contra el inventario SHA256 exacto fijado por código A1, los conteos y terminal anteriores.
+
+## Resultados verificados en el informe
+
+- 14/14 archivos FULL_SCAN_INSPECTED, 112/112 checks true (8×14). 6.376.993.709 bytes; 109.929.456 filas; 109.847.765 OHLCV únicos, 81.668 OHLC ambiguos y 23 sólo volumen ambiguo. Conciliación independiente de sumas por archivo, campo, año y estado, hashes esperados/observados contra A1, filas, cuarentena y cronología nominal.
+- En los 14 archivos los timestamps locales válidos son distintos y estrictamente ascendentes: 0 repeticiones, 0 retrocesos, 0 adyacentes iguales; inicio común 2006-01-02 00:00 EET; finales entre 2026-12-21 19:59 EURUSD ASK y 20:55 USDJPY BID. Diferencia nominal final 56 minutos. Para cada archivo: 1112 saltos >1 minuto, 3176645 slots calendario omitidos, salto máximo 4321 min (4320 slots omitidos). Esto no prueba igualdad de conjuntos de timestamps; los conteos por año coinciden hasta 2025, no demuestran calendario real ni ausencia de cotización plana/duplicación de valores. No etiquetar huecos como cierres.
+- Conteo de campos exacto: 11=102895249; 10=7005107; 9=23910; 8=3742; 7=1164; 6=284. Igual al inventario awk previo.
+- 2006–2024 (desarrollo/retrospectiva): 99622278 filas, 77435 en cuarentena (sólo diagnóstico de calidad); 2025–26 reserva exclusivamente técnica: 10307178 filas, 4256 cuarentena. USDJPY en 2006–2010 tiene 52965/3755640 (1.4103% aprox., ambos lados), 67.14% de su cuarentena total. Mayor proporción anual 2009, 14888/749400=1.986656%; no extrapolar ni decidir eliminar años; revisar cobertura efectiva de fases antes de inferencia. Conservar cuarentena conservadora y no imputar valores.
+
+A2 PASS técnico confirmado; A3.0 revisión de recibo completo PASS acotado. UTC sigue UNRESOLVED, A3.1 pendiente, A4 NOT_RUN. No se ha inspeccionado ni evaluado señal, modelado ni entrenado.
+
+## A3.1 — Diseño de control empírico de zona (propuesta, no ejecutado)
+La [documentación de zona de JForex](https://www.dukascopy.com/client/javadoc3/com/dukascopy/api/JFTimeZone.html) da desplazamientos +2/+3 y el [manual de formación de velas](https://wiki.dukascopy.com/es/manuals/jforex4-desktop/trading-sessions-logic) distingue cambios DST, ajustes históricos de inicio de día y sesiones. La [preferencia Time Zone](https://wiki.dukascopy.com/en/manuals/jforex4-desktop/preferences) es distinta de Day Start Time. El encabezado EET de crudos no identifica suficientemente la regla aplicada por el exportador M1. C03 había usado Europe/Helsinki como hipótesis provisional; no usarlo como verdad independiente. Primero buscar referencia UTC ya existente con linaje/semántica trazables; no disponible en los archivos revisados del workspace (fuentes C03 EET, no evidencia UTC independiente). Proponer al propietario exportaciones de control JForex pequeñas, sólo de EURUSD BID M1 y sin reemplazar biblioteca; UTC/GMT explícito de presentación, idéntico proveedor/lado/barra/OHLC, mismo filtrado, CSV. No descargar ni comprar por cuenta del asistente.
+
+| Día UTC de control | Razón |
+|---|---|
+| 2006-03-29 | Ventana histórica con calendario europeo de verano y estadounidense de invierno |
+| 2007-03-14 | Desfase inverso tras cambio de regla estadounidense |
+| 2016-03-16 | Desfase en periodo de solapamiento C03 |
+| 2024-01-17 | Invierno reciente |
+| 2024-07-17 | Verano reciente |
+| 2024-10-30 | Desfase otoño reciente |
+
+Seis jornadas, hasta 8640 M1 nominales (no se presupone continuidad), en UTC [00:00, siguiente día 00:00), archivo independiente por fecha. Antes de ejecución verificar encabezado GMT/UTC, precisión y formato y guardar capturas de configuración; no mezclar archivo con crudos. Se admitirá una referencia UTC equivalente ya existente con origen comprobable, protocolo fijado y cobertura de estos regímenes. Comparación preespecificada local, sin publicar precios: para cada referencia, localizar ventanas originales y comparar secuencia OHLC exacta por timestamp bajo candidatos fijo UTC+2, EET civil europeo (Europe/Helsinki), desplazamiento +2/+3 según DST de Nueva York, y diagnósticos de diferencia +/-1 minuto para semántica. Cotejar concordancia por día/offset, barras únicas y comparables, discrepancias y faltantes; no elegir sólo por coincidencia de horas de apertura de mercado ni métricas predictivas. Una exportación UTC etiquetada por el mismo proveedor es evidencia de correspondencia de zona, no fuente financiera independiente. Confirmar semántica de inicio de vela de forma separada con API/registro de proveedor etiquetado al inicio y comparación, o mantener PROVISIONAL. El criterio de suficiencia para extender la regla a todos los años se fijará antes de convertir: consistencia única en regímenes contrastantes y revisión de transiciones/anomalías de todos los años; si falla, ampliar control dirigido o dejar UTC_UNRESOLVED. No materializar Parquet certificado hasta superar. No usar 2025–26 para ajuste; integridad técnica exclusivamente. Mantener GEOM_R50 congelado, B1/B independiente y no modificar svm-forex-quant.
+
+Siguiente acción exacta: Manuel confirma si puede generar las pequeñas referencias UTC, o aporta referencias existentes. Revisar encabezados/configuración y preparar cotejador antes de procesarlas. No requerir redescarga de los 6 GiB.
