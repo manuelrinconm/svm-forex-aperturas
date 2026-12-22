@@ -32,3 +32,29 @@ mkdir -p "$offline" &&
  --out "$datos/R17_4_E_$(date +%Y%m%d_%H%M%S)" --execute
 ```
 Pendiente informe_R17_4_E.json y predicciones_fases_OOF.npz, resultado por tarea/fase, hashes. No publicar datos privados.
+
+## Cierre real WSL — 22-12-2026
+Fuente consola aportada por Manuel; informe/NPZ original sigue local. ZIP y miembros SHA OK, 7/7 self-tests PASS. Paridad continuidad y rango 24262 fases, 6449 archivo; CLOSE 3135 UP / 3295 DOWN / 19 empates (6430 puntuables); DOMINANT 3247 UP / 3191 DOWN / 11 empates (6438 puntuables). Cobertura mínima fase/año CLOSE 99.2308%, DOMINANT 99.2032%, mínimo 243 no empates; global 15/27 configs elegibles en cada fold, TK 15, TK+LD/LD/LD+NY 24, NY 27. **NO_PASS ambas tareas, 2/14 gates en cada una (sólo cobertura y n), 0/8 contrastes primarios pasan.**
+| Modelo | CLOSE Brier | CLOSE accuracy % | DOMINANT Brier | DOMINANT accuracy % |
+|---|---:|---:|---:|---:|
+| COIN | .25 | 50 | .25 | 50 |
+| PHASE_PRIOR | .24969741737 | 50.9176 | .24998362801 | 50.2951 |
+| POOLED | .24952842338 | 51.7574 | .24972827325 | 51.1805 |
+| PHASE_SHARED | .24961366694 | 51.4930 | .25015396947 | 50.7611 |
+| SPECIALIZED | .24988674648 | 51.2286 | .24997998230 | 51.6465 |
+Reducción relativa SPECIALIZED (%) e IC simultáneo Bonferroni (99.375% marginal):
+| Tarea | Control | Reducción % | IC % | años positivos |
+|---|---|---:|---|---:|
+| CLOSE | COIN | +.045301 | [−.239433,+.338950] | 3/5 |
+| CLOSE | PHASE_PRIOR | −.075823 | [−.311624,+.159959] | 1/5 |
+| CLOSE | POOLED | −.143600 | [−.350079,+.050265] | 2/5 |
+| CLOSE | PHASE_SHARED | −.109401 | [−.332632,+.110761] | 1/5 |
+| DOMINANT | COIN | +.008007 | [−.303073,+.327445] | 2/5 |
+| DOMINANT | PHASE_PRIOR | +.001458 | [−.248933,+.243556] | 2/5 |
+| DOMINANT | POOLED | −.100793 | [−.308956,+.106881] | 2/5 |
+| DOMINANT | PHASE_SHARED | +.069552 | [−.112288,+.246757] | 3/5 |
+8/8 límites superiores históricos inferiores al mínimo 1%; no prueba de equivalencia universal ni generalización prospectiva. POOLED tiene menor Brier en ambas tareas; especialización no supera ni la calibración PHASE_SHARED en CLOSE, ni global en DOMINANT. Acierto CLOSE por fase SPECIALIZED TK 49.03%, TK+LD 49.38%, LD 55.42%, LD+NY 51.56%, NY 50.78%. DOMINANT TK 50%, TK+LD 51.31%, LD 52.72%, LD+NY 53.28%, NY 50.93%. Londres CLOSE coincide exactamente en accuracy 55.41699% con prior por fase y los otros dos modelos, Brier SPECIALIZED .24731976 vs prior .24724894; no adoptar sesión retrospectivamente. Selecciones cambian por año, no fijar config por resultados test.
+**C122+CLEAN diagnóstico secundario**: sobre mismos 4622 pares fase/objetivo válidos UP/DOWN y 14389 seleccionados conocidos (no son observaciones independientes), CLOSE PHASE_PRIOR 2510/4622=54.3055% condicional y 2510/14389=17.4439% sobre conocidos; CLOSE POOLED 2494/4622=53.9593%; CLOSE SPECIALIZED 2421/4622=52.3799%. DOMINANT SPECIALIZED 2480/4622=53.6564%, 2480/14389=17.2354% sobre conocidos; D anterior 53.8079% condicional. Este prior simple sirve de advertencia/control, no adoptar ni elegirlo post hoc; no es frecuencia de beneficio, incluye repetición de fase a varios X y condicionamiento al futuro. C122 permanece amplitud congelada; no prueba limpieza/dirección.
+Ruta `/mnt/c/Estrategia SVM Quant/Datos/R17_4_E_20261222_165300`, informe_R17_4_E.json, predicciones_fases_OOF.npz SHA c861d64f5719bc44bf3a2565094fa2d5284538a1d9c0fbe8457a52d9a5f70f14; inputs y código coinciden con protocolo.
+## Decisión
+Cerrar también E, no ampliar grid/selección por fase, conservar resultados negativos y modelos congelados. Los objetivos E difieren de CLEAN A–D, por tanto no comparar su accuracy directa como mejoras de la misma tarea. El prior de fase con C122 sugiere necesidad de control estadístico fuerte, no una nueva selección de fase o lado sin preregistro. Siguiente hipótesis posible sigue siendo R17.5-A: auditoría de cambios Supertrend en primeros 5 minutos, diseño acotado posapertura (ver cierre de [R17.4-D](R17_4_D_PROTOCOLO_SUPERTREND_MULTITEMPORAL.md)), contrastar CLEAN pendiente vs controles de distancia/adversidad/ATR y SCALE64 si reproducible, distinguir futuro desde precio actual vs objetivo desde apertura. No ratificada todavía, no fit ni ejecución. Mantener C122 congelado, HIST_TRAY excluido, no 2025–26 ni trading; histórico reutilizado exploratorio. Si no hay hipótesis no redundante y control fuerte, priorizar validación genuinamente futura de candidatos previos.
