@@ -1,5 +1,7 @@
 # R17.0-A3.1 — Cotejo UTC preparado (pendiente de controles reales)
 
+> **Cambio de plan posterior:** Manuel decidió no descargar controles y convertir provisionalmente los CSV existentes. Esta prueba queda APLAZADA, no aprobada. Usar [R17.0-A3P](R17_0_A3P_CONVERSION_EET_PROVISIONAL.md) para el siguiente paso. Se conserva el protocolo de cotejo como opción futura para certificar UTC.
+
 > **Actualización de almacenamiento (21-12-2026):** Manuel trasladó la biblioteca original a `C:\Estrategia SVM Quant\Datos\Pares de divisas` (WSL: `/mnt/c/Estrategia SVM Quant/Datos/Pares de divisas`). Se sustituye la ruta OneDrive de los comandos vigentes, sin cambiar los hashes ni la identidad esperada de los 14 CSV. Antes de A3.1, comprobar desde la nueva carpeta `sha256sum -c "$HOME/auditoria_forex/R17_0/SHA256SUMS.txt"`; Manuel aportó la salida completa de la terminal WSL: 14/14 archivos OK (todos los pares, BID y ASK); verificación SHA-256 posterior al traslado PASS según evidencia aportada. Se conservan los resultados A1/A2; no repetir escaneo. Carpeta hermana de controles propuesta: `/mnt/c/Estrategia SVM Quant/Datos/Control UTC R17` (no se presupone creada). Los informes y repositorio del HOME de WSL se mantienen.
 
 Fecha 2026-12-21. A3.0 PASS acotado de revisión de A2; A3.1 NOT_RUN con datos reales. Manuel solicitó continuar. Sin adquisición por el asistente, sin reemplazar los 14 archivos ni abrir gates científicos.
