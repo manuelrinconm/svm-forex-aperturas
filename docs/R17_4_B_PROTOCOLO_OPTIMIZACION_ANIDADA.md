@@ -27,3 +27,13 @@ mkdir -p "$offline" &&
   --out "$datos/R17_4_B_$(date +%Y%m%d_%H%M%S)" --execute
 ```
 Informe informe_R17_4_B.json, predicciones_ST_opt_OOF.npz, estados_ST_grid.npz privados. Se tarda más que A: 27 cálculos recursivos y selección interna. 
+
+
+## Resultado real — 22-12-2026
+Consola [Texto pegado(20261222-212230).txt](https://chatgpt.com/library?file_id=libfile_36167e74d2e481918f40015615670f30&account_id=personal), SHA 4f36ac9c284b82fbd69048e8315a1235d5a1ee24a49f1dc3e9dc7b6e91c717b1; ZIP y miembros OK, 5/5 self-tests sintéticos, paridad A y panel, 6449 archivo, 3203 fases dirección válida y 5632 filas. 27 configuraciones; 24 elegibles por cobertura en cada fold. Elección causal 2020,2021 M1 ATR10×2; 2022,2023 M1 ATR20×2; 2024 M1 ATR10×1.5. Cobertura señal 99.84–100%. Brier ST .25073825264993693 vs BASE .2517520914043447, acierto 51.331676% vs 50.852273%; score raw signo 46.57315% (inversión retrospectiva 53.42685%, no predicción validada). 
+- vs moneda .25: reducción −.295301%, IC95 [−.802049%,+.206166%], 1/5 años favorable.
+- vs BASE: +.402713%, IC [+ .081664%,+.716650%], 4/5 años.
+- vs fijo A M5: +.365821%, IC [+.026407%,+.699481%], 4/5 años.
+- C122 secundaria: 3017 fases/4622 filas, Brier .2505608019, acierto 51.14669% (BASE 51.53613%), vs moneda −.224321% IC cruza 0; vs BASE +.449623% IC [+ .122195%,+.766434%], 4/5. 40 pips 115/866 acierto elegido 13.2794% incl NONE, no rentabilidad.
+- NO_PASS 6/11 gates (muestra, cobertura, IC/4 años vs BASE y A; no 1% ni mejora frente moneda). No retocar cuadrícula ni afirmar señal robusta. 
+Ruta `/mnt/c/Estrategia SVM Quant/Datos/R17_4_B_20261222_161734`; predicciones_ST_opt_OOF.npz SHA bbb071ba3f4b875e2e2775f15848975b343d5a96e2e3da96191d7ce21f0d02c2; estados_ST_grid.npz SHA 5ae557fd31be1b7573401fde342e2247deb12f148ecef3a7c3c45b829c1056f0. NPZ no recibidos nube, hashes reportados. C siguiente: congelar elección B por año y contrastar 7 features continuas preapertura contra mismo B; no ajuste de parámetros ni nuevo ranking.
