@@ -1,10 +1,12 @@
 # R17.0-A3.1 — Cotejo UTC preparado (pendiente de controles reales)
 
+> **Actualización de almacenamiento (21-12-2026):** Manuel trasladó la biblioteca original a `C:\Estrategia SVM Quant\Datos\Pares de divisas` (WSL: `/mnt/c/Estrategia SVM Quant/Datos/Pares de divisas`). Se sustituye la ruta OneDrive de los comandos vigentes, sin cambiar los hashes ni la identidad esperada de los 14 CSV. Antes de A3.1, comprobar desde la nueva carpeta `sha256sum -c "$HOME/auditoria_forex/R17_0/SHA256SUMS.txt"`; traslado informado, verificación todavía pendiente. Carpeta hermana de controles propuesta: `/mnt/c/Estrategia SVM Quant/Datos/Control UTC R17` (no se presupone creada). Los informes y repositorio del HOME de WSL se mantienen.
+
 Fecha 2026-12-21. A3.0 PASS acotado de revisión de A2; A3.1 NOT_RUN con datos reales. Manuel solicitó continuar. Sin adquisición por el asistente, sin reemplazar los 14 archivos ni abrir gates científicos.
 
 ## Exportaciones de control por el propietario
 
-Misma pantalla de exportación JForex utilizada para los originales, EUR/USD, 1 Min, BID, OHLCV, mismo filtrado/proveedor/precisión, CSV, zona de los timestamps explícitamente UTC o GMT (no sólo inicio de día). Guardar captura de la configuración. No se verifica el linaje únicamente con el nombre del archivo. Mantener cada sesión UTC desde 00:00 hasta 23:59 incluida; la siguiente medianoche queda fuera. Seis archivos, renombrar conservando datos intactos, en `/mnt/c/Users/manue/OneDrive/Documentos/Datos/Control UTC R17`, separado de los originales:
+Misma pantalla de exportación JForex utilizada para los originales, EUR/USD, 1 Min, BID, OHLCV, mismo filtrado/proveedor/precisión, CSV, zona de los timestamps explícitamente UTC o GMT (no sólo inicio de día). Guardar captura de la configuración. No se verifica el linaje únicamente con el nombre del archivo. Mantener cada sesión UTC desde 00:00 hasta 23:59 incluida; la siguiente medianoche queda fuera. Seis archivos, renombrar conservando datos intactos, en `/mnt/c/Estrategia SVM Quant/Datos/Control UTC R17`, separado de los originales:
 
 - `EURUSD_BID_M1_UTC_2006-03-29.csv`
 - `EURUSD_BID_M1_UTC_2007-03-14.csv`
@@ -28,14 +30,14 @@ Un match de las seis fechas no determina por sí solo una regla provada para tod
 ```bash
 work="$HOME/auditoria_forex/R17_0"
 repo="$HOME/proyectos/svm-forex-aperturas"
-ctrl="/mnt/c/Users/manue/OneDrive/Documentos/Datos/Control UTC R17"
+ctrl="/mnt/c/Estrategia SVM Quant/Datos/Control UTC R17"
 mkdir -p "$work" "$ctrl"
 git -C "$repo" fetch origin research/caracterizacion-sesiones &&
 git -C "$repo" show 9a713a498b01cb083d6beed1b7fd3123a3030b90:research/R17_0_A3/cotejo_utc.py > "$work/cotejo_utc.py" &&
 git -C "$repo" show 35e0c44bf0dc4270fe13befd21eada7d11d0597d:research/R17_0_A1/piloto_csv.py > "$work/piloto_csv.py" &&
 printf '%s\n' "41ff348b558d83540c0f24baf8189adcb730b4fe2c253ea969aa8f68623f1c8b  $work/cotejo_utc.py" "a3bc80f874a30a9bf722140a46eed487e24227c4a4a618480bf0c31660db518b  $work/piloto_csv.py" | sha256sum -c - &&
 python3 "$work/cotejo_utc.py" --self-test &&
-python3 "$work/cotejo_utc.py" --source "/mnt/c/Users/manue/OneDrive/Documentos/Datos/Pares de divisas" --controls "$ctrl" --output "$work/informe_A3_1_$(date +%Y%m%d_%H%M%S).json"
+python3 "$work/cotejo_utc.py" --source "/mnt/c/Estrategia SVM Quant/Datos/Pares de divisas" --controls "$ctrl" --output "$work/informe_A3_1_$(date +%Y%m%d_%H%M%S).json"
 ```
 
 Devolver sólo informe agregado y captura de configuración (no precios); si falla, terminal y encabezados sin filas de precios.
