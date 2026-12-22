@@ -1,0 +1,24 @@
+# R17.3-C4A resultado; R17.3-C4B protocolo secuencias (22-12-2026)
+
+## Inventario real C4A
+
+Manuel compartió salida WSL (SHA ZIP y 3 scripts OK, 3/3 tests, 19 particiones 2006–24) estado INVENTORY_COMPLETE_NO_TRAINING. 24262 fases, tensor 24262×29×15, 24262 coincidencias exactas última imagen B0E, NPZ `/mnt/c/Estrategia SVM Quant/Datos/R17_3_C4A_20261222_004830/secuencias_RAW15.npz` SHA256 `139bf1826502cb259eae5c8e44db121998991f3adda309baf0eb21a791f1357e`; informe_R17_3_C4A.json. Evidencia consola del usuario, NPZ/JSON completos permanecen en WSL.
+
+| Imágenes | Fases completas total | OOF archivo | Cobertura OOF |
+|---:|---:|---:|---:|
+| 1 | 23253 | 6169 | 95.6582% |
+| 5 | 23249 | 6169 | 95.6582% |
+| 10 | 23245 | 6166 | 95.6117% |
+| 15 | 23242 | 6164 | 95.5807% |
+
+Sólo 11 fases menos en total respecto una imagen y 5 en OOF. Secuencia 15 por año 1243/1299, 1248/1300, 1190/1257, 1236/1292, 1247/1301. Es cobertura, no evidencia predictiva. No fit ni nuevos datos 2025–26. 
+
+## Protocolo C4B (pre-resultados)
+
+Cerrar comparación de la idea original de secuencia de imágenes RAW preapertura. Cuatro longitudes 1/5/10/15, stride una vela M15, arquitectura idéntica, **misma cohorte de entrenamiento y predicción: C>=15** en todas las ramas. Cada fase es una muestra, no 15 observaciones independientes. 6449 fases OOF comunes, 6164 con secuencia completa, 285 fallback PHASE_C1 para todas las ramas nuevas (aunque una imagen esté disponible). Comparadores archivados PHASE_C1/LAST15_C1/RAW225_C1/LAST_FACT/CNN_RAW/CNN_GAF conservan su cobertura original y son descriptivos; SEQ1 control emparejado. Usar C3 OOF SHA `c03327db17e5097e0c50c3918d4c1703e4947e941f22d966a808cfd4cf1d4423`, `/mnt/c/Estrategia SVM Quant/Datos/R17_3_C3_20261222_003936/predicciones_GAF_OOF.npz`. Verificar hashes y exactamente start/end/year/phase/Y/image/goals/labels. 
+
+Representación: 29×15 compacto; para k ventanas tomar últimas 14+k filas, codificador compartido Conv1d 15→16 kernel15 stride1 sin padding (equivalente a proyección lineal 225→16 por imagen), ReLU, GRU 16→16, última salida GRU + últimas 15 variables RAW + 5 indicadores fase, head Linear36→32 ReLU→8 logits. No GAF en esta prueba de secuencia para evitar variar representación con longitud. Mismo número de parámetros para cuatro ramas. Entrenar desde cero por año en 2006 hasta fin anterior al corte; estandarizar media/std por característica de los 29 antecedentes sólo de train común, clip ±8; usar el mismo escalado para cada longitud. Igual formulación y entrenamiento C2, BCE existencia en etiquetas determinadas y BCE dirección sólo UP/DOWN del pasado, ponderación 0.5/0.5, cuatro objetivos conjuntos 10/20/30/40, 20 épocas, batch256, AdamW .001 decay .01 clip grad1, seed173, CPU 2 hilos determinista. Inferir p(NONE/UP/DOWN) en todas las fases sin conocimiento de desenlace. Ambigüedad se registra y no entra en pérdida. No predicciones C122 ni HIST_TRAY; etiquetas originales BID con adversidad inclusiva 20% hasta primer hit. 
+
+**Primario preespecificado SEQ15 vs moneda justa .25** Brier direccional por fase (promediar metas válidas), IC95% bootstrap pareado 10000 bloques circulares de 4 semanas por año. Gate: reducción >=1%, LI>0, >=4/5 años positivos, SEQ15 mejor puntualmente que SEQ1, Brier global no empeora 1% relativo vs LAST15_C1. Longitudes 5/10 y demás contrastes descriptivos, no elegir ganador a posteriori. Medir Brier global por fase, dirección por fila/fase, aciertos/recall, por objetivo, subconjunto común imágenes y fallback. No usar acontecimiento futuro para seleccionar operaciones; Brier condicional solo diagnóstico de dirección en verdaderos válidos. Reutilización 2020–24 en C1–C4 exploratoria, no evidencia prospectiva. Si NO_PASS cerrar esta familia de hipótesis de imágenes preapertura RAW y GAF probadas, en lugar de aumentar indiscriminadamente complejidad/variables; discutir hipótesis distinta (p.ej. información intrafase posterior a apertura o amplitud+detección) que requerirá nuevo protocolo. No afirmar que toda IA o toda predicción direccional es imposible.
+
+Código `research/R17_3_C4B/entrenar_secuencias.py` commit 619299f07615dedd45080aeb82fbd2198826eed4, SHA `645fac9e930b4a2e8fb4e75515046cf94a377c75f3d081a27a3db47074cb73d5`. [Copia offline entrenar_R17_3_C4B.py](https://chatgpt.com/library?file_id=libfile_4638a34e027481919693f9170ec46d0e&account_id=personal), importa entrenar_R17_3_C2.py original Downloads SHA exacto. 2/2 pruebas NumPy locales compilación OK; cloud sin torch por lo que 3 self-tests PyTorch deben pasar primero en WSL (proyección compartida, ajuste determinista, walk-forward sintético fallback). Python deep CPU, --input C4A NPZ --prior C3 NPZ --out nuevo --execute. Guarda informe_R17_3_C4B.json y predicciones_secuencias_OOF.npz. No entrenamiento real aún. 20 fits anuales en total, posiblemente más lento que C3. Panel provisional, no 2025–26, no trading.
