@@ -1,0 +1,12 @@
+Pruebas exclusivamente sintéticas: no resultados del mercado. Ensayo integral artificial genera y verifica informe local, selección, prefijos, inferencia y salidas.
+test_authorization_literal (__main__.Tests.test_authorization_literal) ... ok
+test_corrections_nonnegative_ordered (__main__.Tests.test_corrections_nonnegative_ordered) ... ok
+test_ecdf_equal_phase_weight (__main__.Tests.test_ecdf_equal_phase_weight) ... ok
+test_inner_choice_excludes_future_and_embargo (__main__.Tests.test_inner_choice_excludes_future_and_embargo) ... ok
+test_integrated_synthetic (__main__.Tests.test_integrated_synthetic) ... POTENCIA: {"method": "block-centered internal loss, projected 5 resampled years, fixed paired loss shift", "inner_years": [2017, 2018, 2019], "n_internal": 1950, "replications": 10000, "alpha_bilateral": 0.016666666666666666, "MDE80": 0.006632533870790789, "power_at_1pct": 1.0, "power_at_3pct": 1.0, "adequate_at_1pct": true, "assumptions": "Historical dependence and variance transportable; retrospective; approximate, conditional on fixed forecasts", "scope": "Approximate, conditional on selection using same internal years; may be optimistic; no independent confirmation"}
+test_local_weight_exact (__main__.Tests.test_local_weight_exact) ... ok
+test_mixture_not_mean_of_quantiles (__main__.Tests.test_mixture_not_mean_of_quantiles) ... ok
+test_unresolved_and_unobserved (__main__.Tests.test_unresolved_and_unobserved) ... ok
+test_warmup_fallback_and_prefix (__main__.Tests.test_warmup_fallback_and_prefix) ... ok
+Ran 9 tests in 29.073s
+OK
