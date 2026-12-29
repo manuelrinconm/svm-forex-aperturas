@@ -1,0 +1,76 @@
+{
+  "stage": "R18.1",
+  "status": "CLOSE_BELOW_PRACTICAL",
+  "primary_M_vs_B1": {
+    "2": {
+      "point": -0.0009100892445454978,
+      "CI95": [
+        -0.002143366157824933,
+        0.0003596885295730312
+      ],
+      "CI98_333": [
+        -0.002392722389956242,
+        0.0006209307158237047
+      ],
+      "bootstrap_median": -0.0009140153312685584
+    },
+    "4": {
+      "point": -0.0009100892445454978,
+      "CI95": [
+        -0.002014052489507889,
+        0.0002245413335086985
+      ],
+      "CI98_333": [
+        -0.002276254603671973,
+        0.00046505676241911123
+      ],
+      "bootstrap_median": -0.0009249158020885329
+    },
+    "8": {
+      "point": -0.0009100892445454978,
+      "CI95": [
+        -0.0019594763606287148,
+        0.00016791337283570128
+      ],
+      "CI98_333": [
+        -0.002183654265545354,
+        0.00039685785757815814
+      ],
+      "bootstrap_median": -0.0009133527229550076
+    }
+  },
+  "gates": {
+    "point_ge_1pct": false,
+    "adjusted_LI_positive": false,
+    "better_B0": false,
+    "better_B1_common": false,
+    "f_coverage_year": true,
+    "f_coverage_phase": true,
+    "MAE_guard": true,
+    "IS80_guard": true,
+    "4_of_5_years": false,
+    "3_of_5_phases": false,
+    "no_phase_worse_3pct": true,
+    "block_sign": false,
+    "leave_year_sign": false
+  },
+  "power": {
+    "method": "block-centered internal loss, projected 5 resampled years, fixed paired loss shift",
+    "inner_years": [
+      2017,
+      2018,
+      2019
+    ],
+    "n_internal": 3888,
+    "replications": 10000,
+    "alpha_bilateral": 0.016666666666666666,
+    "MDE80": 0.003883598050702332,
+    "power_at_1pct": 1,
+    "power_at_3pct": 1,
+    "adequate_at_1pct": true,
+    "assumptions": "Historical dependence and variance transportable; retrospective; approximate, conditional on fixed forecasts"
+  },
+  "substantial": false,
+  "n_archive": 6449,
+  "n_common": 6447
+}
