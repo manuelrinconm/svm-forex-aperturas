@@ -1,0 +1,37 @@
+test_baseline_prefix (__main__.Tests.test_baseline_prefix) ... ok
+test_bootstrap_empty_weeks_and_pairing (__main__.Tests.test_bootstrap_empty_weeks_and_pairing) ... ok
+test_duration_and_lag (__main__.Tests.test_duration_and_lag) ... ok
+test_embargo_and_shared_rows (__main__.Tests.test_embargo_and_shared_rows) ... ok
+test_forbidden_execution (__main__.Tests.test_forbidden_execution) ... ok
+test_gate_synthetic (__main__.Tests.test_gate_synthetic) ... ok
+test_normalization_scheduled_not_valid_count (__main__.Tests.test_normalization_scheduled_not_valid_count) ... ok
+test_panel_stream_manifest (__main__.Tests.test_panel_stream_manifest) ... Panel y ventanas verificados 2006
+Panel y ventanas verificados 2007
+Panel y ventanas verificados 2008
+Panel y ventanas verificados 2009
+Panel y ventanas verificados 2010
+Panel y ventanas verificados 2011
+Panel y ventanas verificados 2012
+Panel y ventanas verificados 2013
+Panel y ventanas verificados 2014
+Panel y ventanas verificados 2015
+Panel y ventanas verificados 2016
+Panel y ventanas verificados 2017
+Panel y ventanas verificados 2018
+Panel y ventanas verificados 2019
+Panel y ventanas verificados 2020
+Panel y ventanas verificados 2021
+Panel y ventanas verificados 2022
+Panel y ventanas verificados 2023
+Panel y ventanas verificados 2024
+ok
+test_power_internal_only (__main__.Tests.test_power_internal_only) ... ok
+test_source_versions (__main__.Tests.test_source_versions) ... ok
+test_synthetic_fit_full_fold_and_fallback (__main__.Tests.test_synthetic_fit_full_fold_and_fallback) ... Corte 2020 ajustes {'B0': 1675, 'B1': 1675, 'M': 1675, 'C11': 1675, 'PLACEBO': 1675, 'B0_PRE2': 1675}
+ok
+test_window_exact (__main__.Tests.test_window_exact) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 16.075s
+
+OK
