@@ -1,0 +1,45 @@
+Panel y ventanas verificados 2006
+Panel y ventanas verificados 2007
+Panel y ventanas verificados 2008
+Panel y ventanas verificados 2009
+Panel y ventanas verificados 2010
+Panel y ventanas verificados 2011
+Panel y ventanas verificados 2012
+Panel y ventanas verificados 2013
+Panel y ventanas verificados 2014
+Panel y ventanas verificados 2015
+Panel y ventanas verificados 2016
+Panel y ventanas verificados 2017
+Panel y ventanas verificados 2018
+Panel y ventanas verificados 2019
+Panel y ventanas verificados 2020
+Panel y ventanas verificados 2021
+Panel y ventanas verificados 2022
+Panel y ventanas verificados 2023
+Panel y ventanas verificados 2024
+F
+======================================================================
+FAIL: test_cross_year_pre1_stream_regression (test_r18_1.Tests.test_cross_year_pre1_stream_regression)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<original>/test_r18_1.py", line 105, in test_cross_year_pre1_stream_regression
+    np.testing.assert_array_equal(np.isfinite(v),expected)
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1054, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+  File "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 919, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 11 / 18 (61.1%)
+ ACTUAL: array([[False, False, False, False, False, False],
+       [False, False, False, False, False, False],
+       [False, False, False, False, False, False]])
+ DESIRED: array([[ True,  True,  True,  True,  True,  True],
+       [ True,  True, False,  True,  True,  True],
+       [False, False, False, False, False, False]])
+
+----------------------------------------------------------------------
+Ran 1 test in 0.218s
+
+FAILED (failures=1)

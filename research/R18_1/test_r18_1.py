@@ -62,6 +62,57 @@ class Tests(unittest.TestCase):
             with patch.object(r.src,"PANEL_SHA",r.src.sha(p)):
                 with self.assertRaisesRegex(ValueError,"fuera de alcance"):
                     r.scan_panel(root,pd.DataFrame(rows),set())
+    def test_cross_year_pre1_stream_regression(self):
+        # All partitions are artificial: 61 bars before the Jan 1 opening,
+        # last bar at 23:59 excluded by PRE1. A missing pair and a missing
+        # minute must stay missing; compare to independent R18.0 ledger.
+        import json
+        with tempfile.TemporaryDirectory() as td:
+            root=Path(td);parts=[];times=[];bars=[]
+            for yr in range(2006,2025):
+                t=pd.date_range(f"{yr}-01-02 00:00",periods=60,freq="min",tz="UTC")
+                if yr in (2006,2007,2008):
+                    tail=pd.date_range(f"{yr}-12-31 22:59",periods=61,freq="min",tz="UTC")
+                    if yr==2008:tail=tail.delete(30) # true one-minute gap
+                    t=t.append(tail)
+                n=len(t)
+                p0=1.1+np.arange(n)*.00001
+                # 4 equal OHLC fields; distinct price level per pair.
+                b=np.repeat((p0[:,None]+np.arange(6)[None,:]*.01)[:,:,None],4,axis=2)
+                if yr==2007:b[60+20,2,:]=np.nan # USDJPY missing, other pairs valid
+                if yr in (2006,2007,2008):b[-1]=3.0 # future w.r.t. 23:59 cutoff
+                df=pd.DataFrame(b.reshape(-1,24),columns=r.pre.NAMES)
+                df.insert(0,"timestamp_utc",t.strftime("%Y-%m-%d %H:%M:%SZ"))
+                pp=root/f"panel_{yr}.csv.gz";df.to_csv(pp,index=False,compression="gzip")
+                parts.append(dict(file=pp.name,bytes=pp.stat().st_size,minutes=n,sha256=r.src.sha(pp)))
+                times.append(t.to_numpy(dtype="datetime64[ns]").astype(np.int64))
+                # Compare the decoded CSV values, not pre-serialization floats.
+                decoded=pd.read_csv(pp,usecols=r.pre.NAMES,dtype={k:"float64" for k in r.pre.NAMES})
+                bars.append(decoded[r.pre.NAMES].to_numpy().reshape(-1,6,4))
+            manifest=dict(status="COMPLETE_PROVISIONAL",timezone="EET_CIVIL_EU_PROVISIONAL",partitions=parts)
+            p=root/"informe_A4P.json";p.write_text(json.dumps(manifest))
+            agenda=pd.DataFrame({"year":[2007,2008,2009],
+              "start":[pd.Timestamp(f"{y}-01-01",tz="UTC").value for y in (2007,2008,2009)]})
+            time=np.concatenate(times);b=np.concatenate(bars)
+            mask=np.zeros(len(time),np.uint8)
+            for j in range(6):mask|=np.isfinite(b[:,j]).all(1).astype(np.uint8)<<j
+            expected=r.pre.partition_counts(time,mask,agenda,1)
+            self.assertTrue(expected[0].all())
+            self.assertEqual(expected[1].sum(),5);self.assertFalse(expected[1,2])
+            self.assertFalse(expected[2].any())
+            with patch.object(r.src,"PANEL_SHA",r.src.sha(p)):
+                _,_,v,pref,_=r.scan_panel(root,agenda,{0,1,2})
+            np.testing.assert_array_equal(np.isfinite(v),expected)
+            for i,s0 in enumerate(agenda.start):
+                c=int(s0)-r.M
+                full=r.window_vol(time,b,c)
+                np.testing.assert_array_equal(v[i],full)
+                np.testing.assert_array_equal(pref[i],full)
+                j=np.searchsorted(time,c)
+                np.testing.assert_array_equal(v[i],r.window_vol(time[:j],b[:j],c))
+            # Independent arithmetic check for the first complete window.
+            prices=1.1+np.r_[60,np.arange(64,120,5)]*.00001
+            np.testing.assert_allclose(v[0,0],np.sqrt(np.sum(np.diff(np.log(prices))**2)),atol=1e-14,rtol=0)
     def test_normalization_scheduled_not_valid_count(self):
         V=np.ones((400,6));phase=np.full(400,"TK");dur=np.full(400,480)
         V[60]=2;V[61:313]=np.nan;V[313]=3

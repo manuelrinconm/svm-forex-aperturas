@@ -145,7 +145,7 @@ def scan_panel(root,agenda,prefix_ids):
             if i in prefix_ids:
                 j=np.searchsorted(tt,c[i]);pref[i]=window_vol(tt[:j],bb[:j],c[i])
                 require(same(pref[i],v[i]),"Fuga ventana externa")
-        t0=t[-60:].copy();b0=b[-60:].copy();last=t[-1]
+        t0=t[-61:].copy();b0=b[-61:].copy();last=t[-1]
         counts.append({"year":y,"minutes":len(t),"sha256":m["sha256"],"bid":dict(zip(PAIRS,ok.sum(0).astype(int).tolist()))})
         print("Panel y ventanas verificados",y,flush=True)
     t,b=np.concatenate(ts),np.concatenate(bs);pre.validate_bars(t,b)
