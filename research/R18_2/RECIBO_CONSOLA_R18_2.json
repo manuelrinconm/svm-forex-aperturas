@@ -1,0 +1,151 @@
+{
+  "origin": "Consola real WSL suministrada por Manuel, después de autorización R18.2; transcripción de resumen, no JSON original completo",
+  "input_verified": "INPUTS_VERIFIED 6449 B0 intacto",
+  "power": {
+    "method": "block-centered internal loss, projected 5 resampled years, fixed paired loss shift",
+    "inner_years": [
+      2017,
+      2018,
+      2019
+    ],
+    "n_internal": 3888,
+    "replications": 10000,
+    "alpha_bilateral": 0.016666666666666666,
+    "MDE80": 0.004642964298758006,
+    "power_at_1pct": 1,
+    "power_at_3pct": 1,
+    "adequate_at_1pct": true,
+    "assumptions": "Historical dependence and variance transportable; retrospective; approximate, conditional on fixed forecasts",
+    "scope": "Approximate, conditional on selection using same internal years; may be optimistic; no independent confirmation"
+  },
+  "stage": "R18.2",
+  "status": "CLOSE_BELOW_PRACTICAL",
+  "primary": {
+    "2": {
+      "point": 0.0031782579683736767,
+      "CI95": [
+        -0.0005446300540019877,
+        0.006925540557526674
+      ],
+      "CI98_333": [
+        -0.00136729917700118,
+        0.007728036739993815
+      ],
+      "bootstrap_median": 0.003180560865114923
+    },
+    "4": {
+      "point": 0.0031782579683736767,
+      "CI95": [
+        -0.0006314778926356734,
+        0.007034952515300769
+      ],
+      "CI98_333": [
+        -0.001403575120785394,
+        0.007789601850634599
+      ],
+      "bootstrap_median": 0.003147422288038826
+    },
+    "8": {
+      "point": 0.0031782579683736767,
+      "CI95": [
+        -0.00044454082590448797,
+        0.007133986952536839
+      ],
+      "CI98_333": [
+        -0.0011731165289835198,
+        0.00803346089846242
+      ],
+      "bootstrap_median": 0.003162349058341174
+    }
+  },
+  "gates": {
+    "IS80_reduction_ge_1pct": false,
+    "adjusted_LI_positive": false,
+    "pinball_no_worse_B0": true,
+    "coverage_global_78_82": true,
+    "phase_deviation_le_5pp": true,
+    "width_no_increase_vs_control": false,
+    "4_of_5_years": true,
+    "3_of_5_phases": true,
+    "no_phase_worse_3pct": true,
+    "block_sign": true,
+    "leave_year_sign": true
+  },
+  "choices": {
+    "2020": {
+      "n": 3883,
+      "years": [
+        2017,
+        2018,
+        2019
+      ],
+      "IS80": {
+        "MIX50": 45.79885769719694,
+        "MIX80": 45.85632271869949
+      },
+      "selected": "MIX50"
+    },
+    "2021": {
+      "n": 3886,
+      "years": [
+        2018,
+        2019,
+        2020
+      ],
+      "IS80": {
+        "MIX50": 45.78176277909769,
+        "MIX80": 45.940724206621084
+      },
+      "selected": "MIX50"
+    },
+    "2022": {
+      "n": 3890,
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "IS80": {
+        "MIX50": 41.19178486742867,
+        "MIX80": 41.352348553372686
+      },
+      "selected": "MIX50"
+    },
+    "2023": {
+      "n": 3876,
+      "years": [
+        2020,
+        2021,
+        2022
+      ],
+      "IS80": {
+        "MIX50": 50.284739094999594,
+        "MIX80": 50.443179458068684
+      },
+      "selected": "MIX50"
+    },
+    "2024": {
+      "n": 3869,
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "IS80": {
+        "MIX50": 49.21819863668918,
+        "MIX80": 49.19257474246734
+      },
+      "selected": "MIX80"
+    }
+  },
+  "counts": {
+    "archive": 6449,
+    "common": 6449,
+    "additional": 25,
+    "modes": {
+      "LOCAL_MIX": 6449,
+      "NO_EMISSION": 0,
+      "RAW_WARMUP": 0
+    }
+  }
+}
