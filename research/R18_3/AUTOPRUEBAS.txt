@@ -1,0 +1,18 @@
+R18.3 – pruebas locales exclusivamente sintéticas
+Python 3.12.16, NumPy 2.3.5, pandas 2.2.3, sklearn 1.8.0
+Comando: python -u test_r18_3.py
+test_authorization_and_wrong_source_fail_closed: PASS
+test_bootstrap_joint_exact: PASS
+test_empirical_ties_and_coherence: PASS
+test_forest_300_bootstrap_manual_prefix: PASS
+test_frozen_params_sources_and_nan: PASS
+test_gate_and_reliability: PASS
+test_history_fallback_and_mutation: PASS
+test_integrated_synthetic: PASS
+test_preflight_rejects_reference_change: PASS
+test_temporal_selection_and_embargo: PASS
+test_unresolved_and_equal_end_boundary: PASS
+test_weighted_crps_direct: PASS
+Ran 12 tests in 19.744s
+OK
+Un bosque de 300 árboles sobre 325 filas sintéticas; flujo integrado 18 ajustes con 3 árboles y 60 réplicas sólo en test. Los valores de pérdidas/potencia sintéticos no son resultados de mercado. Cero entrenamiento histórico, cero lectura de datos reservados. Pendiente --verify de inputs reales en WSL, y posterior autorización explícita para ajustar.
