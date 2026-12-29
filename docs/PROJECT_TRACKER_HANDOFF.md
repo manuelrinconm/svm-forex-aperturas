@@ -279,3 +279,8 @@ Autorizada preparación exclusivamente; **NO_TRAINING_AUTHORIZATION**. [Protocol
 ## R18.3 — preflight WSL superado (28-12-2026 Colombia)
 
 [Recibo](../research/R18_3/RECIBO_PREFLIGHT_WSL.md). ZIP y manifiesto OK, 12/12 sintéticas en 40,527 s; INPUTS_VERIFIED 6449 B0 intacto, X122, sklearn1.8.0. LOCAL252 completo 2017–24; 2016 800 local y 505 sin emisión de arranque. R18.3_PREFLIGHT_PASS, cero ajustes históricos, cero pronósticos candidatos. Métricas impresas antes del preflight son sintéticas, no interpretar. Siguiente: autorización explícita separada de Manuel para --execute R18.3_QRF_AUTHORIZED, 18 ajustes de 300 árboles, potencia interna antes de 2020–24. No cambiar código ni datos.
+
+
+## R18.3 — ejecución histórica concluida (28-12-2026 Colombia)
+
+[Dictamen primario](../research/R18_3/DICTAMEN_PRIMARIO_R18_3.md): NO_PROMOTE_UNDERPOWERED; 18/18 ajustes y prefijos PASS, QRF60 seleccionado en los 5 cortes, archivo/común 6449, 25 adicionales, 51 sin etiqueta. Brier QRF vs B0_DIST +0,346214%, IC98,333 4 semanas [−0,361912%; +1,043773%], 9/13 gates. Potencia 72,99% al 1%, MDE80 1,095602% (aproximaciones condicionales). No promover; no descartar formalmente efecto práctico pues LS primario >1%. C122 intacto. Pendiente informe agregado /mnt/c/Estrategia SVM Quant/Datos/R18_3_resultados_20261228_225703/informe_R18_3.json para cierre secundario y hashes; no reentrenar ni acceder a 2025–26, sin dirección/backtesting. Siguiente: cierre íntegro R18.3 y síntesis de R18 antes de autorizar cualquier experimento nuevo.
