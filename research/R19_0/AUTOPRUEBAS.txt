@@ -1,0 +1,62 @@
+test_bad_grammar (__main__.Tests.test_bad_grammar) ... ok
+test_calendar (__main__.Tests.test_calendar) ... ok
+test_coverage_distinct_from_observation (__main__.Tests.test_coverage_distinct_from_observation) ... ok
+test_crossyear (__main__.Tests.test_crossyear) ... ok
+test_denies_training (__main__.Tests.test_denies_training) ... ok
+test_full_prefix_and_future (__main__.Tests.test_full_prefix_and_future) ... ok
+test_panel_and_holdout (__main__.Tests.test_panel_and_holdout) ... Panel autenticado 2006 2
+Panel autenticado 2007 2
+Panel autenticado 2008 2
+Panel autenticado 2009 2
+Panel autenticado 2010 2
+Panel autenticado 2011 2
+Panel autenticado 2012 2
+Panel autenticado 2013 2
+Panel autenticado 2014 2
+Panel autenticado 2015 2
+Panel autenticado 2016 2
+Panel autenticado 2017 2
+Panel autenticado 2018 2
+Panel autenticado 2019 2
+Panel autenticado 2020 2
+Panel autenticado 2021 2
+Panel autenticado 2022 2
+Panel autenticado 2023 2
+Panel autenticado 2024 2
+ok
+test_pips (__main__.Tests.test_pips) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.950s
+
+OK
+test_calendar (__main__.Tests.test_calendar) ... ok
+test_civil_dst (__main__.Tests.test_civil_dst) ... ok
+test_panel_schema (__main__.Tests.test_panel_schema) ... Panel verificado 2006 1
+Panel verificado 2007 1
+Panel verificado 2008 1
+Panel verificado 2009 1
+Panel verificado 2010 1
+Panel verificado 2011 1
+Panel verificado 2012 1
+Panel verificado 2013 1
+Panel verificado 2014 1
+Panel verificado 2015 1
+Panel verificado 2016 1
+Panel verificado 2017 1
+Panel verificado 2018 1
+Panel verificado 2019 1
+Panel verificado 2020 1
+Panel verificado 2021 1
+Panel verificado 2022 1
+Panel verificado 2023 1
+Panel verificado 2024 1
+ok
+test_prefix_and_selection (__main__.Tests.test_prefix_and_selection) ... ok
+test_windows_with_gap (__main__.Tests.test_windows_with_gap) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.293s
+
+OK
+Comprobaciones internas correctas. No se han leído archivos R17.

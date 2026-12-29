@@ -1,0 +1,525 @@
+{
+  "documento": "R19 · Generalización multiactivo de C122 y selección probabilística de magnitudes",
+  "version_propuesta": "1.0",
+  "fecha_bogota": "2026-12-29",
+  "estado": "PROPUESTA_PENDIENTE_DE_APROBACION",
+  "uso": "Especificación para una implementación posterior. Sin ejecución ni autorización implícita. Toda fracción es decimal. 0.02 de diferencia absoluta equivale a dos puntos porcentuales.",
+  "informe": {
+    "nombre": "R19_Protocolo_C122_Multiactivo.pdf",
+    "sha256": "280c420d27e0f650c38debbad8e26ea19770a6d9e14dda07e882f28990434c8c"
+  },
+  "procedencia": {
+    "repositorio": "manuelrinconm/svm-forex-aperturas",
+    "rama": "research/caracterizacion-sesiones",
+    "commit_revisado": "8620debf9cb9e18a599d1ab0c277cf793f5af025",
+    "guia": "docs/PROJECT_TRACKER_HANDOFF.md",
+    "cierre": "research/R18_BALANCE_FINAL.md",
+    "fuentes_revisadas_sha256": {
+      "R18_Auditoria_C122.pdf": "c53be5cae35d3fed71e833aaa0ea83768ff75055e5f62df6557e7079d4ef9438",
+      "informe_R18_3.json": "4613c9fed7801874e6fb62581b93e1973083dc1a08d68dcd9c8fd1fdf65ba31c",
+      "ampliar_C122.py": "7209d005a55703de0be3f56d1d424bfadb0463f3c97102e35f3bcda4ad36314d",
+      "preapertura_R18_0.py": "3a48806432cd304a0096b03f4ccf1cedc6bf330b40fe27773241c24f9e309548",
+      "r18_1.py": "89982273ad05ed882acfdeacd5802e60501d79b014d45e98d288cb588896973e",
+      "r18_3.py": "904b5f767ab9a2dd62c7e0e5e077b54c4627c483b50647992d83517991e4f265"
+    },
+    "huellas_declaradas_para_cotejar_en_ubuntu_sin_verificacion_fisica_en_R19": {
+      "informe_A4P.json": "31b11fa923c5814efd700dc85bddb250b6d639ca839672288cfb31aaa0e720d0",
+      "C122_dataset.npz": "afdd0ba68cd5ae25b25b2d52278f658c5065a1dc3360af4cc09c6210f20b32f2",
+      "PRE_1min.npz": "78384b60505249d30e3b853eb32e985bf7c52acc9f532ef41be3c068ea854e11",
+      "agenda_PRE_1min.csv.gz": "34aea38ed7a81a2f8dada4d1b15b5f777c8e6addc0959126e0dea2450163ae63",
+      "prepared_sha256": "f4d13bf5a935e3f2cbe87b78dbb119e144e6377489ee003b593c83488143c6b8",
+      "frozen_R18_1_prediction_sha256": "e5acbbef31f808195917ece03fc96f22ef1087df5a9ea7e92cd2cca1035ec4c2",
+      "report_R18_1_sha256": "473b247c4fb709affd9071fbd4fd06cd8be4e4975dd805328764a644137b1984",
+      "predictions_sha256": "fcfaccc42df478fbc46cd9204486e88dfdee77d6702db67a34124f8f1b440731"
+    }
+  },
+  "restricciones": {
+    "C122_R17_congelado": true,
+    "B0_PRE_congelado": true,
+    "ajustes_autorizados": 0,
+    "permiso_escritura_github": false,
+    "requiere_autorizacion_por_experimento": true,
+    "excluir": [
+      "volumen",
+      "tick",
+      "ASK como predictor",
+      "operaciones",
+      "dirección",
+      "fuentes que mezclen periodos permitidos con la reserva"
+    ],
+    "prohibido_leer_anos": [
+      2025,
+      2026
+    ],
+    "no_asumir_reserva_inedita": true,
+    "fuente_permitida_en_eventual_R19_0": "Panel provisional A4P. Solo manifiesto y particiones panel_YYYY.csv.gz de la lista autorizada, junto con referencias de control acotadas a 2006–2024.",
+    "particiones_anuales": [
+      "panel_2006.csv.gz",
+      "panel_2007.csv.gz",
+      "panel_2008.csv.gz",
+      "panel_2009.csv.gz",
+      "panel_2010.csv.gz",
+      "panel_2011.csv.gz",
+      "panel_2012.csv.gz",
+      "panel_2013.csv.gz",
+      "panel_2014.csv.gz",
+      "panel_2015.csv.gz",
+      "panel_2016.csv.gz",
+      "panel_2017.csv.gz",
+      "panel_2018.csv.gz",
+      "panel_2019.csv.gz",
+      "panel_2020.csv.gz",
+      "panel_2021.csv.gz",
+      "panel_2022.csv.gz",
+      "panel_2023.csv.gz",
+      "panel_2024.csv.gz"
+    ]
+  },
+  "universo": {
+    "pares": [
+      "EURUSD",
+      "GBPUSD",
+      "USDJPY",
+      "USDCAD",
+      "AUDUSD",
+      "NZDUSD",
+      "USDCHF"
+    ],
+    "ancla": "EURUSD",
+    "nuevos": [
+      "GBPUSD",
+      "USDJPY",
+      "USDCAD",
+      "AUDUSD",
+      "NZDUSD",
+      "USDCHF"
+    ],
+    "precio": "BID M1 OHLC",
+    "pip_decimal": {
+      "EURUSD": "0.0001",
+      "GBPUSD": "0.0001",
+      "USDJPY": "0.01",
+      "USDCAD": "0.0001",
+      "AUDUSD": "0.0001",
+      "NZDUSD": "0.0001",
+      "USDCHF": "0.0001"
+    },
+    "decimas_por_pip": 10,
+    "cuantizacion": "Validar precisión y convertir a décimas de pip enteras antes de restar. No ajustar precios fuera de rejilla.",
+    "fases": [
+      "TK",
+      "TK+LD",
+      "LD",
+      "LD+NY",
+      "NY"
+    ],
+    "dias": "lunes a viernes según la agenda heredada, sin filtrado posterior",
+    "fronteras_civiles_en_orden": [
+      [
+        "Asia/Tokyo",
+        "09:00"
+      ],
+      [
+        "Europe/London",
+        "08:00"
+      ],
+      [
+        "Asia/Tokyo",
+        "18:00"
+      ],
+      [
+        "America/New_York",
+        "08:00"
+      ],
+      [
+        "Europe/London",
+        "17:00"
+      ],
+      [
+        "America/New_York",
+        "17:00"
+      ]
+    ],
+    "tiempo": "Fase i entre fronteras i e i+1. Convertir con ZoneInfo a UTC y guardar versión de tzdata. Inicio incluido y fin excluido.",
+    "reloj": "EET_CIVIL_EU_PROVISIONAL",
+    "marca_M1_inicio_supuesta": true,
+    "latencia_seg_asumida": 0,
+    "anticipacion_seg": 60,
+    "perturbacion_secundaria_seg": 120,
+    "perturbacion": "Rehacer historias y entradas al corte anterior, con parámetros de los ajustes principales fijos. Sin reentrenar.",
+    "causalidad": "Solo fuentes con fin y disponibilidad <= corte. No admitir la fase anterior si está abierta. Antecedentes de resultados completos solo una vez resueltos.",
+    "confirmacion": "Requiere certificación independiente de zona, sello M1, latencia y emisión antes de apertura."
+  },
+  "evento": {
+    "R_pips": "(máximo de altos BID - mínimo de bajos BID) / pip del par en la fase completa",
+    "Y": "1 si R >= g, 0 en otro caso. Sin etiqueta si falta al menos un minuto.",
+    "umbral_primario": 40,
+    "diagnosticos_pips": [
+      10,
+      20,
+      30
+    ],
+    "objetivos_pips": [
+      10,
+      20,
+      30,
+      40
+    ],
+    "diagnosticos_relativos": [
+      "R/A",
+      "R >= percentil 80 lineal previo de hasta 252 fases completas del par con igual fase y duración, mínimo 40"
+    ],
+    "unidad_de_eleccion": "una apertura simultánea, siete pares y un umbral fijo",
+    "separar_de": [
+      "excursión desde apertura",
+      "alcance con límite adverso",
+      "resultado financiero"
+    ]
+  },
+  "R19_0": {
+    "naturaleza": "auditoría sin ajustes ni predicciones nuevas",
+    "particiones": 19,
+    "campos_ohlc_bid": 28,
+    "aperturas_agenda": 24785,
+    "filas_panel_fases": 173495,
+    "aperturas_exteriores": 6525,
+    "filas_exteriores_programadas": 45675,
+    "control_EURUSD": {
+      "R17_fases": 24262,
+      "X_columnas": 122,
+      "celdas_R17": 2959964,
+      "PRE1": "Cotejar el soporte completo, nombres, orden de X, cortes, unidades, etiquetas, máscaras y ATR. Reutilizar los OOF originales de B0 únicamente si hay paridad.",
+      "archivo_exterior_R18": 6449,
+      "adicionales_observadas": 25,
+      "sin_etiqueta": 51,
+      "atol": 1e-09,
+      "rtol": 0,
+      "NaN_en_misma_posicion": true
+    },
+    "pruebas": [
+      "SHA-256, bytes, inventario y conteos",
+      "orden UTC estricto, integridad OHLC, minuto y unidad",
+      "USDJPY 0.400 = 40 pips, EURUSD 0.00400 = 40 pips",
+      "incluir USDCHF en nuevo lector sin alterar R18",
+      "auditar BID AUDUSD por antecedente de cruces",
+      "años 2007, 2008 y 2010 en frontera de año, DST no coincidente, huecos y fines de semana",
+      "ocultar y alterar el futuro, barrer disponibilidad y comparar prefijos por par y corte"
+    ],
+    "min_cobertura_simultanea_por_ano_exterior": 0.9,
+    "min_cobertura_simultanea_por_fase_exterior": 0.8,
+    "denominador": "todas las aperturas programadas de ese año o esa fase. Repetir tras emisiones L y G.",
+    "ante_fallo": "Detener ante problemas de integridad, causalidad o paridad. Revisar viabilidad si falla cobertura. No reducir el universo sobre la marcha."
+  },
+  "modelos": {
+    "referencia": "C122 congelado de R17 como control histórico. B0 PRE es el patrón del pronóstico preapertura.",
+    "aliases": {
+      "L": "réplica independiente por par, B0 original para EURUSD",
+      "G": "aprendizaje compartido en los siete pares"
+    },
+    "entradas": "122 columnas del par según la implementación PRE de R18, mismo orden y unidades. Datos faltantes nativos. Barras M5, M15, M30 y H1 completas.",
+    "elegibilidad": "Ref_n >= 40 rangos completos previos en ventana de hasta 252 observados de igual fase y duración, y A finito positivo al corte.",
+    "A": "Último ATR14 de M15 válido y positivo conocido al corte, Wilder local con reinicio por hueco. Registrar edad.",
+    "biblioteca": "scikit-learn 1.8.0",
+    "estimador": "HistGradientBoostingRegressor",
+    "cuantiles": [
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9
+    ],
+    "parametros": {
+      "loss": "quantile",
+      "max_iter": 80,
+      "learning_rate": 0.06,
+      "max_leaf_nodes": 15,
+      "min_samples_leaf": 45,
+      "l2_regularization": 2.0,
+      "early_stopping": false,
+      "random_state": 67
+    },
+    "resto": "Predeterminados de la versión congelada. Un ajuste por cuantil. Mínimo de 100 casos de ajuste por par y corte. Sin búsqueda.",
+    "objetivo": "R / A",
+    "peso_L": "A / media(A) del ajuste en ese par",
+    "peso_G": "N * A / (7 * suma(A del mismo par en el ajuste)). N es el total de filas apiladas.",
+    "restriccion_G": "Mismas 122 entradas sin indicador adicional del par ni variables externas. Todas las fases juntas. Normalizar pesos dentro del ajuste.",
+    "salida": "Multiplicar cuantiles por A, registrar cruces, imponer mínimo cero y ordenar.",
+    "periodos": {
+      "historia": [
+        2006,
+        2015
+      ],
+      "arranque_OOF": 2016,
+      "potencia_interna": [
+        2017,
+        2019
+      ],
+      "desarrollo_exterior_reutilizado": [
+        2020,
+        2024
+      ],
+      "confirmacion": "periodo futuro inédito, requiere autorización y protocolo separado"
+    },
+    "ventana": "Expansiva desde 2006, un ajuste anual. Año anterior al de prueba y fin estrictamente menor que las 00:00 UTC del día laborable lunes a viernes previo al 1 de enero del año de prueba. Solo etiquetas resueltas. Mismo embargo para par fijo.",
+    "distribucion_L_y_G": {
+      "patron": "B0_DIST de R18.3",
+      "separar_por": [
+        "par",
+        "modelo"
+      ],
+      "m": "max(P50 emitida, 0.1 pip)",
+      "historia": "R / m de emisiones originales fuera de muestra, anteriores, elegibles, observadas y resueltas. No reconstruir estos errores con un ajuste más reciente.",
+      "min_por_cada_una_de_las_cinco_fases": 100,
+      "max_historia_fase_actual": 252,
+      "respaldo_ultimos_del_par": 500,
+      "si_sin_respaldo": "abstención de arranque",
+      "soporte": "cocientes anteriores por m actual, masa uniforme antes de unir empates, cuantil por inversa izquierda de la función acumulada empírica",
+      "p_g": "suma de masas para soporte >= g, un único soporte para los cuatro g",
+      "requisito": "1 >= p10 >= p20 >= p30 >= p40 >= 0"
+    },
+    "controles": {
+      "historia": "Mismo par, fase y duración. Hasta 252 casos previos elegibles, completos y resueltos. Mínimo 1 para paridad. Reportar tamaño y sensibilidad con mínimo 40.",
+      "ATR_DIST": "Distribución uniforme de R/A históricos por A actual. Elegir máximo p40.",
+      "FREQ252": "Frecuencia empírica de alcanzar g. Elegir máximo p40.",
+      "FIJO": "Mayor frecuencia de alcanzar 40 por fase en las tres anualidades previas con embargo. Mínimo 100 aperturas por fase con todos los pares elegibles y observados. Usar 2014–2016 para 2017. Congelar el ganador por año y fase. Si faltan antecedentes, no afirmar superioridad."
+    }
+  },
+  "eleccion": {
+    "principal": "En todas las aperturas aptas, par de máximo p40 sin redondear. Los eventos pueden coexistir. No normalizar para que sumen uno.",
+    "desempate": "Orden lexicográfico ascendente del SHA-256 de la clave UTF-8, común a todos los métodos. Símbolo en mayúsculas sin barra.",
+    "clave": "67|YYYY-MM-DDThh:mm:ssZ|PAR",
+    "clave_fija": "67|YYYY|FASE|PAR",
+    "diagnosticos": [
+      "mayor P50 de L",
+      "esperanza del azar uniforme sobre siete",
+      "dos primeros, aciertos divididos por dos y frecuencia de al menos un acierto",
+      "ranking a cada objetivo fijo",
+      "margen entre primero y segundo y concentración por par"
+    ],
+    "regla_opcional": {
+      "min_prob": 0.7,
+      "abstencion": "Sin aviso si el mayor p40 es menor que el umbral. Informar cobertura, precisión, aciertos por apertura programada y omisiones.",
+      "magnitud_variable": "Elegir el máximo g que cumpla la probabilidad mínima, luego mayor p(g), luego el desempate. Sin candidato, abstenerse.",
+      "min_avisos_para_interpretar": 200,
+      "max_diferencia_cobertura_al_comparar_precision": 0.02,
+      "puede_sustituir_primaria": false
+    },
+    "poblaciones": {
+      "H1": "Por cada par nuevo donde están L, ATR_DIST y FREQ252 al corte. Mismos casos observados en cada comparación por par.",
+      "H2_H5": "Siete pares simultáneamente aptos con L y controles al corte. Si falla G detener su evaluación, sin filtrar fechas de L. Dos a seis pares solo en diagnóstico separado."
+    },
+    "faltantes": {
+      "principio": "Conservar selección, sin intercambios posteriores, sin rellenar ni imputar fallos.",
+      "estimacion": "Contrastes resolubles. Si ambos eligen el mismo par la diferencia es cero aun sin resultado. En toda la población emitida, acotar Y desconocida en [0,1] y remuestrear ambos extremos.",
+      "Brier": "Para cada p sin etiqueta usar min y max de p^2 y (1-p)^2. Para la mejora desfavorable, pérdida máxima del candidato y mínima del control. Invertir para la cota favorable.",
+      "sesgo": "Reemplazar Y ausentes primero por 0 y luego por 1 y comprobar ambos extremos.",
+      "inversion_posible": "inconcluso para adopción"
+    },
+    "registro": "Guardar por separado emisiones al corte y desenlaces con marca de resolución. Incluir toda la agenda, versión, elegibilidad previa, motivo, soportes, cuantiles, probabilidades, ranking, selección y huellas."
+  },
+  "contrastes": [
+    {
+      "id": "H1",
+      "magnitud": "relativa",
+      "estadistico": "media simple de 1 - Brier(L)/Brier(ATR_DIST) a 40 por cada nuevo par",
+      "min": 0.01,
+      "min_pares_positivos": 4,
+      "max_deterioro_relativo_par": 0.03
+    },
+    {
+      "id": "H2",
+      "magnitud": "absoluta",
+      "estadistico": "media de Y del elegido por L menos Y del elegido por ATR_DIST a 40 pips",
+      "min": 0.02,
+      "control": "ATR_DIST"
+    },
+    {
+      "id": "H3",
+      "magnitud": "absoluta",
+      "estadistico": "media de Y del elegido por L menos Y del elegido por FREQ252 a 40 pips",
+      "min": 0.02,
+      "control": "FREQ252"
+    },
+    {
+      "id": "H4",
+      "magnitud": "absoluta",
+      "estadistico": "media de Y del elegido por L menos Y del elegido por FIJO a 40 pips",
+      "min": 0.02,
+      "control": "FIJO"
+    },
+    {
+      "id": "H5",
+      "magnitud": "absoluta",
+      "estadistico": "media de Y del elegido por G menos Y del elegido por L a 40 pips",
+      "min": 0.02,
+      "max_ratio_media_simple_Brier40_siete_pares_G_sobre_L": 1.01
+    }
+  ],
+  "inferencia": {
+    "metodo": "Remuestreo circular por semanas, estratificado por año. Para cada año formar semanas de lunes UTC, truncando fechas fuera del año. Mantener vacías y parciales. Extraer con reemplazo inicios uniformes de bloques, envolver al final y truncar al número de semanas original.",
+    "unidad_conjunta": [
+      "día",
+      "fase",
+      "siete pares",
+      "todos los métodos y objetivos",
+      "máscaras de observación",
+      "elección"
+    ],
+    "recalcular": "Recalcular cada estadístico, incluidos cocientes, con predicciones fijas. Sin volver a entrenar. Conservar el registro de discordancias por apertura.",
+    "replicas": 20000,
+    "semilla": 67,
+    "semanas": 4,
+    "semanas_sensibilidad": [
+      2,
+      8
+    ],
+    "familia": [
+      "H1",
+      "H2",
+      "H3",
+      "H4",
+      "H5"
+    ],
+    "correccion": "Bonferroni bilateral",
+    "alpha_familia": 0.05,
+    "alpha_por_prueba": 0.01,
+    "percentiles_ajustados": [
+      0.5,
+      99.5
+    ],
+    "percentiles_descriptivos": [
+      2.5,
+      97.5
+    ],
+    "potencia": {
+      "antes_de_exterior": true,
+      "fuente": [
+        2017,
+        2018,
+        2019
+      ],
+      "simulaciones": 20000,
+      "anos_proyectados": 5,
+      "metodo": "Elegir con reemplazo cinco años internos y bloques de cada año. Conservar los mismos índices para las hipótesis. Centrar los estadísticos replicados alrededor del estimado interno. Inyectar el margen correspondiente. Usar las colas del ruido remuestreado para aproximar la probabilidad de que el límite inferior ajustado sea mayor que cero.",
+      "salidas": [
+        "potencia marginal por contraste",
+        "MDE al 80 %",
+        "potencia simultánea de excluir cero para H2, H3 y H4",
+        "proporción y patrón de discrepancias"
+      ],
+      "objetivo_marginal": 0.8,
+      "min_conjunta_H2_H3_H4": 0.8,
+      "supuestos": "Transporte de dispersión y dependencia de 2017–2019. Proyección aproximada condicionada a pronósticos fijos. No equivale a la probabilidad de superar todas las reglas de adopción."
+    },
+    "dependencia": "Por fase, para cada una de 21 combinaciones, correlaciones de Y y de Y-p y frecuencias conjuntas en observaciones pareadas. Informar tamaños, no forzar independencia.",
+    "interpretacion": "Inferencia aproximada y retrospectiva, sin afirmar confirmación independiente."
+  },
+  "calibracion_y_metricas": {
+    "muestra_control": "Pronóstico del ganador del método entre siete a 40 pips, todas las aperturas aptas. Aplicar por separado a L y G.",
+    "sesgo": "media(p-Y)",
+    "max_sesgo_absoluto": 0.03,
+    "tambien_en_extremos_faltantes": true,
+    "IC95_sesgo_dentro": [
+      -0.05,
+      0.05
+    ],
+    "ECE": "suma por banda de (n_b / n) * abs(media_b(p) - media_b(Y)) en casos observados, ignorar bandas vacías",
+    "bandas": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "extremos": "[a,b) salvo última cerrada a derecha",
+    "max_ECE": 0.05,
+    "min_eventos_por_subgrupo": 30,
+    "min_no_eventos_por_subgrupo": 30,
+    "desgloses": [
+      "año",
+      "fase",
+      "par elegido",
+      "margen sobre el segundo"
+    ],
+    "sensibilidad": "Fiabilidad isotónica descriptiva, sin modificar emisiones ni umbrales.",
+    "otras": [
+      "Brier por g",
+      "CRPS de distribuciones completas",
+      "MAE y RMSE de P50",
+      "pinball por cuantil",
+      "cobertura y ancho 50 y 80 %",
+      "IS80",
+      "precisión",
+      "sensibilidad",
+      "curva precisión-sensibilidad",
+      "abstenciones y aciertos por apertura programada"
+    ],
+    "separar": "Cuantiles originales y los obtenidos de cada distribución."
+  },
+  "decision": {
+    "comunes": [
+      "Punto al menos igual al margen",
+      "límite inferior del IC99 positivo también en la cota desfavorable",
+      "potencia individual al menos 80 %",
+      "mejora en cuatro de cinco años como mínimo y tres de cinco fases como mínimo",
+      "efecto positivo en cada exclusión de un año",
+      "mediana positiva en remuestreo a dos y ocho semanas"
+    ],
+    "generalizacion_media": "H1 y guardas por par. Independiente del dictamen sobre elegir entre pares.",
+    "selector_L": "H2, H3 y H4 simultáneas, potencia conjunta >= 0.80, controles técnicos, cobertura y calibración del ganador.",
+    "selector_G": "L apto y H5 completa, incluida la guarda de Brier. Exigir controles técnicos, cobertura y calibración propia. Sin promoción si G omite aperturas de la población exigida.",
+    "cierre_por_insuficiencia_practica": "Límite superior del IC99 de la cota favorable por debajo del margen de la hipótesis.",
+    "otros": "Si falta una condición, evidencia insuficiente. Si hay denominador cero, declarar sin dictamen el contraste relativo. Un fallo de control técnico exige detener y documentar.",
+    "confirmacion": "Elegir a lo sumo un candidato para una etapa futura independiente. Sin sustitución de referencias. No rescatar resultados cambiando pares, periodos, fases, modelos o hiperparámetros."
+  },
+  "hoja_de_ruta": [
+    {
+      "etapa": "R19.0",
+      "producto": "Auditoría y réplica técnica EUR/USD",
+      "max_ajustes_nuevos": 0
+    },
+    {
+      "etapa": "R19.1",
+      "producto": "Seis réplicas locales en 2016–2019",
+      "max_ajustes_nuevos": 120
+    },
+    {
+      "etapa": "R19.2",
+      "producto": "Distribuciones de L y referencias",
+      "max_ajustes_nuevos": 0
+    },
+    {
+      "etapa": "R19.3",
+      "producto": "Selección interna y potencia H1–H4",
+      "max_ajustes_nuevos": 0
+    },
+    {
+      "etapa": "R19.4",
+      "producto": "G interno y potencia H5",
+      "max_ajustes_nuevos": 20
+    },
+    {
+      "etapa": "R19.5",
+      "producto": "Evaluación única retrospectiva 2020–2024",
+      "max_ajustes_nuevos": 175
+    },
+    {
+      "etapa": "R19.6",
+      "producto": "Dictamen",
+      "max_ajustes_nuevos": 0
+    },
+    {
+      "etapa": "R19.7",
+      "producto": "Confirmación realmente inédita y por autorizar",
+      "max_ajustes_nuevos": null
+    }
+  ],
+  "limite_ajustes_nuevos_R19_0_a_R19_6": 315,
+  "autorizacion_siguiente_recomendada": "Solo R19.0. La autorización se solicitará por separado para experimentos, entrenamientos y escritura en GitHub."
+}
