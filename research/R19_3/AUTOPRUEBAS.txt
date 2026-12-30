@@ -1,0 +1,20 @@
+test_alert (__main__.Tests.test_alert) ... ok
+test_bootstrap (__main__.Tests.test_bootstrap) ... ok
+test_brier_bounds (__main__.Tests.test_brier_bounds) ... ok
+test_calibration (__main__.Tests.test_calibration) ... ok
+test_corrupt (__main__.Tests.test_corrupt) ... ok
+test_empty_weeks (__main__.Tests.test_empty_weeks) ... ok
+test_integrated (__main__.Tests.test_integrated) ... ok
+test_no_permission (__main__.Tests.test_no_permission) ... ok
+test_power (__main__.Tests.test_power) ... ok
+test_same_missing (__main__.Tests.test_same_missing) ... ok
+test_selection_ignores_outcome (__main__.Tests.test_selection_ignores_outcome) ... ok
+test_tie (__main__.Tests.test_tie) ... ok
+test_verify_only (__main__.Tests.test_verify_only) ... ok
+test_verify_tables (__main__.Tests.test_verify_tables) ... ok
+test_zero_control (__main__.Tests.test_zero_control) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.557s
+
+OK

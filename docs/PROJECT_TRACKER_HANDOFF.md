@@ -354,3 +354,8 @@ Magnitud es rango BID de fase completa. Reducción media simple de Brier a 40 pi
 | USDCHF | 5,383 | 1,187 | 22/30 |
 
 GBPUSD en esas filas promedió 84,415% previsto y 82,321% observado. USDCAD 81,922% y 81,186%. No restringir el universo por ello. Descriptivo interno, sin validación del ganador ni promoción H1–H4. La ventaja del selector debe medirse frente a ATR_DIST, FREQ252 y FIJO con el mismo corte, considerando coincidencias, dependencia y cotas de faltantes. Próximo paso sujeto a autorización de Manuel para preparar R19.3 sin ajustes, sin abrir evaluación exterior ni reserva. Reloj provisional. Revalidar físicamente cuatro salidas CSV en WSL contra las huellas declaradas en el JSON, no recibidas aquí. Mantener C122/B0, siete pares e hipótesis intactos.
+
+
+## R19.3 — selector interno preparado, pendiente de verificación local
+
+Manuel autorizó la preparación. [Guía de R19.3](../research/R19_3/LEEME.md), [implementación](../research/R19_3/r19_3.py), [pruebas](../research/R19_3/test_r19_3.py). ZIP R19_3_offline.zip SHA-256 `b8be209df162cf1a9caca3c829b0957b32d83f64e33f1d1f81149b366c23e189`. 15 pruebas sintéticas y simulación completa de 3910 aperturas artificiales con 20000 réplicas por configuración aprobadas. Verificado el informe R19.2. No se ha ejecutado el selector histórico ni realizado ajustes. Siguiente paso en Ubuntu, verificar_R19_3.sh con Datos y Python. El lanzador localiza por SHA-256 la carpeta R19.2 y verifica sus cuatro CSV y referencias. Obtener INPUTS_VERIFIED_NO_SELECTION y solicitar permiso independiente para ejecutar R19.3. H1–H4 internas 2017–2019, sin promoción. PRE1 siete pares, PRE2 solo verificación de seis, con limitación B0 fija. Sin evaluación exterior, reserva 2025–26, dirección ni backtesting.
