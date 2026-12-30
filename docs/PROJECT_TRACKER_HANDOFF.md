@@ -335,3 +335,22 @@ Estado **R19.0 PREPARED_NO_TRAINING / REAL_AUDIT_PENDING_WSL**. Ocho pruebas R19
 ## R19.2 — verificación de entradas aprobada en Ubuntu (29-12-2026 Colombia)
 
 Manuel aportó la salida completa de consola del verificador. Informe local `/mnt/c/Estrategia SVM Quant/Datos/R19_2_PREP_20261229_211521/informe_PREP_R19_2.json`. INPUTS_VERIFIED_NO_DISTRIBUTIONS, fits=0, holdout_accessed=false. ZIP y manifiesto OK, 14/14 pruebas sintéticas OK. El script SHA-256 114371ec59375b7b3cc17f58e58c8302cd371aa7a5f6c5b1a309a099b8bb1320 coincide con el manifiesto publicado. La ejecución WSL autenticó informe R19.1, emisiones y desenlaces con las tres huellas del [dictamen](../research/R19_1/DICTAMEN_R19_1.md), y cotejó claves, matrices, etiquetas y paridad B0. 5215 aperturas × 7 = 36505 filas, 34925 etiquetas observadas, 1580 desconocidas (1312 USDJPY). Cobertura de etiquetas sin conclusión predictiva. No se recibieron los CSV aquí. Siguiente paso sujeto a autorización separada de Manuel para calcular distribuciones internas 2016–2019 y diagnósticos 2017–2019 sin ajustes, PRE1 siete pares, PRE2 seis por falta de pesos B0 originales. Sin selector ni potencia hasta R19.3. Sin evaluación exterior, reserva 2025–26, dirección o backtesting. Mantener reloj provisional y tratamiento de faltantes.
+
+
+## R19.2 — informe interno recibido y revisado
+
+Manuel autorizó la ejecución. SHA-256 de informe_R19_2.json `07b4d771d00ad81da0ea7a05c1453b45661b2786dcb4d08433beab763ccfbd01`. INTERNAL_DISTRIBUTIONS_COMPLETE, 0 ajustes, holdout_accessed=false, script e informe previo concordantes. Arranque 2016, diagnóstico 2017–2019. 104 controles de prefijo y perturbación registrados. 3910 aperturas por par con distribuciones, 26168 de 27370 par-fase con etiqueta. Faltan 976/3910 en USDJPY. PRE2 tiene métricas agregadas idénticas a PRE1 en los seis pares nuevos, sin asegurar igualdad fila a fila. PRE2 B0 fijo EURUSD no disponible.
+
+Magnitud es rango BID de fase completa. Reducción media simple de Brier a 40 pips en seis réplicas L frente a ATR_DIST +5,635% y FREQ252 +12,399%, positiva en las seis. CRPS frente a ATR_DIST +5,071%. A 10/20/30 pips reducción media de Brier frente a ATR_DIST +4,382/+4,532/+4,966% respectivamente, 5/6, 6/6 y 6/6 favorables. ECE por bandas recalculado. Diagnóstico PRE1 por par en casos observados, última columna solo con p40 ≥ 0,70, antes de cualquier selección.
+
+| Par | Mejora Brier40 vs ATR % | ECE40 pp | Aciertos / avisos observables |
+|---|---:|---:|---:|
+| EURUSD B0 | 7,383 | 1,521 | 89/128 |
+| GBPUSD | 4,468 | 2,162 | 610/741 |
+| USDJPY | 2,231 | 1,885 | 84/114 |
+| USDCAD | 6,200 | 1,201 | 315/388 |
+| AUDUSD | 7,582 | 0,550 | 2/2 |
+| NZDUSD | 7,943 | 0,950 | 5/10 |
+| USDCHF | 5,383 | 1,187 | 22/30 |
+
+GBPUSD en esas filas promedió 84,415% previsto y 82,321% observado. USDCAD 81,922% y 81,186%. No restringir el universo por ello. Descriptivo interno, sin validación del ganador ni promoción H1–H4. La ventaja del selector debe medirse frente a ATR_DIST, FREQ252 y FIJO con el mismo corte, considerando coincidencias, dependencia y cotas de faltantes. Próximo paso sujeto a autorización de Manuel para preparar R19.3 sin ajustes, sin abrir evaluación exterior ni reserva. Reloj provisional. Revalidar físicamente cuatro salidas CSV en WSL contra las huellas declaradas en el JSON, no recibidas aquí. Mantener C122/B0, siete pares e hipótesis intactos.
