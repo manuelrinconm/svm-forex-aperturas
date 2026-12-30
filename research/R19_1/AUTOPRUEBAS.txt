@@ -1,0 +1,62 @@
+test_all_pairs_routing (__main__.Tests.test_all_pairs_routing) ... GBPUSD 2016 {'synthetic': True}
+GBPUSD 2017 {'synthetic': True}
+GBPUSD 2018 {'synthetic': True}
+GBPUSD 2019 {'synthetic': True}
+USDJPY 2016 {'synthetic': True}
+USDJPY 2017 {'synthetic': True}
+USDJPY 2018 {'synthetic': True}
+USDJPY 2019 {'synthetic': True}
+USDCAD 2016 {'synthetic': True}
+USDCAD 2017 {'synthetic': True}
+USDCAD 2018 {'synthetic': True}
+USDCAD 2019 {'synthetic': True}
+AUDUSD 2016 {'synthetic': True}
+AUDUSD 2017 {'synthetic': True}
+AUDUSD 2018 {'synthetic': True}
+AUDUSD 2019 {'synthetic': True}
+NZDUSD 2016 {'synthetic': True}
+NZDUSD 2017 {'synthetic': True}
+NZDUSD 2018 {'synthetic': True}
+NZDUSD 2019 {'synthetic': True}
+USDCHF 2016 {'synthetic': True}
+USDCHF 2017 {'synthetic': True}
+USDCHF 2018 {'synthetic': True}
+USDCHF 2019 {'synthetic': True}
+Informe: /tmp/tmp9gu0yskx/out/informe_R19_1.json
+ok
+test_authenticated_synthetic_inventory (__main__.Tests.test_authenticated_synthetic_inventory) ... Autenticado EURUSD {'2016': {'train': 160, 'emissions': 160, 'observed_emissions': 159, 'emissions_PRE2': 160}, '2017': {'train': 319, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2018': {'train': 479, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2019': {'train': 639, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}}
+Autenticado GBPUSD {'2016': {'train': 160, 'emissions': 160, 'observed_emissions': 159, 'emissions_PRE2': 160}, '2017': {'train': 319, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2018': {'train': 479, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2019': {'train': 639, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}}
+Autenticado USDJPY {'2016': {'train': 160, 'emissions': 160, 'observed_emissions': 159, 'emissions_PRE2': 160}, '2017': {'train': 319, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2018': {'train': 479, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2019': {'train': 639, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}}
+Autenticado USDCAD {'2016': {'train': 160, 'emissions': 160, 'observed_emissions': 159, 'emissions_PRE2': 160}, '2017': {'train': 319, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2018': {'train': 479, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2019': {'train': 639, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}}
+Autenticado AUDUSD {'2016': {'train': 160, 'emissions': 160, 'observed_emissions': 159, 'emissions_PRE2': 160}, '2017': {'train': 319, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2018': {'train': 479, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2019': {'train': 639, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}}
+Autenticado NZDUSD {'2016': {'train': 160, 'emissions': 160, 'observed_emissions': 159, 'emissions_PRE2': 160}, '2017': {'train': 319, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2018': {'train': 479, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2019': {'train': 639, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}}
+Autenticado USDCHF {'2016': {'train': 160, 'emissions': 160, 'observed_emissions': 159, 'emissions_PRE2': 160}, '2017': {'train': 319, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2018': {'train': 479, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2019': {'train': 639, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}}
+Autenticado EURUSD {'2016': {'train': 160, 'emissions': 160, 'observed_emissions': 159, 'emissions_PRE2': 160}, '2017': {'train': 319, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2018': {'train': 479, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2019': {'train': 639, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}}
+Autenticado GBPUSD {'2016': {'train': 160, 'emissions': 160, 'observed_emissions': 159, 'emissions_PRE2': 160}, '2017': {'train': 319, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2018': {'train': 479, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}, '2019': {'train': 639, 'emissions': 160, 'observed_emissions': 160, 'emissions_PRE2': 160}}
+ok
+test_bad_label_rejected (__main__.Tests.test_bad_label_rejected) ... ok
+test_embargo (__main__.Tests.test_embargo) ... ok
+test_external_year_block (__main__.Tests.test_external_year_block) ... ok
+test_future_rejected (__main__.Tests.test_future_rejected) ... ok
+test_matrix_schema_missing (__main__.Tests.test_matrix_schema_missing) ... ok
+test_no_fit_verify (__main__.Tests.test_no_fit_verify) ... {
+  "stage": "R19.1",
+  "status": "INPUTS_VERIFIED_NO_TRAINING",
+  "fits": 0,
+  "training": false,
+  "holdout_accessed": false,
+  "counts": {},
+  "audit_report_sha256": "60c2b7bafec504787c94470770d96473be84bce22f93fb4dc992b14066923242",
+  "protocol_sha256": "01996b7a7437837d9fcaf5eb0cf82ec0e98b539af1354554158f29dcc0ba65b6",
+  "script_sha256": "74c07a5d760f8e22df954a3ea6e093cfeaac5ae0b9dbce0a65f3357bb8d4a62d",
+  "sklearn": "1.8.0"
+}
+ok
+test_real_synthetic_fold_future_invariance (__main__.Tests.test_real_synthetic_fold_future_invariance) ... ok
+test_sha (__main__.Tests.test_sha) ... ok
+test_unauthorized (__main__.Tests.test_unauthorized) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 2.693s
+
+OK
