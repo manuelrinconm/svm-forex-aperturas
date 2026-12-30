@@ -1,0 +1,18 @@
+test_frozen_parameters (__main__.Tests.test_frozen_parameters) ... ok
+test_full_inference (__main__.Tests.test_full_inference) ... ok
+test_internal_support_G (__main__.Tests.test_internal_support_G) ... ok
+test_internal_support_L (__main__.Tests.test_internal_support_L) ... ok
+test_joint_identity (__main__.Tests.test_joint_identity) ... ok
+test_missing_controls (__main__.Tests.test_missing_controls) ... ok
+test_no_permission (__main__.Tests.test_no_permission) ... ok
+test_power_guard (__main__.Tests.test_power_guard) ... ok
+test_scope (__main__.Tests.test_scope) ... ok
+test_selection_independent (__main__.Tests.test_selection_independent) ... ok
+test_verify (__main__.Tests.test_verify) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 29.141s
+
+OK
+INPUTS_VERIFIED_NO_TRAINING /tmp/tmpli2g1nd5/o/informe_PREP_R19_5.json
+Simulación sintética 6525 aperturas, cinco hipótesis, 20000 réplicas por bloque: PASS
