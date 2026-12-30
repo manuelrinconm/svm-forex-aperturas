@@ -1,0 +1,17 @@
+test_bootstrap (__main__.Tests.test_bootstrap) ... ok
+test_distributions (__main__.Tests.test_distributions) ... ok
+test_embargo (__main__.Tests.test_embargo) ... ok
+test_identity (__main__.Tests.test_identity) ... ok
+test_missing_and_no_filter (__main__.Tests.test_missing_and_no_filter) ... ok
+test_permission (__main__.Tests.test_permission) ... ok
+test_real_synthetic_fit (__main__.Tests.test_real_synthetic_fit) ... ok
+test_selection_causal (__main__.Tests.test_selection_causal) ... ok
+test_verify_no_fit (__main__.Tests.test_verify_no_fit) ... ok
+test_weights (__main__.Tests.test_weights) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 4.634s
+
+OK
+INPUTS_VERIFIED_NO_TRAINING /tmp/tmpj4n4o96f/o/informe_PREP_R19_4.json
+Simulación sintética 3910 aperturas y 20000 réplicas: PASS
