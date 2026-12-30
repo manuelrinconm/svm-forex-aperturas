@@ -1,0 +1,19 @@
+test_crps (__main__.Tests.test_crps) ... ok
+test_cutoff_strict (__main__.Tests.test_cutoff_strict) ... ok
+test_fixed_tie_and_minimum (__main__.Tests.test_fixed_tie_and_minimum) ... ok
+test_global (__main__.Tests.test_global) ... ok
+test_hash (__main__.Tests.test_hash) ... ok
+test_history (__main__.Tests.test_history) ... ok
+test_invalid (__main__.Tests.test_invalid) ... ok
+test_missing (__main__.Tests.test_missing) ... ok
+test_no_execution (__main__.Tests.test_no_execution) ... ok
+test_prefix_and_future (__main__.Tests.test_prefix_and_future) ... ok
+test_prefix_full (__main__.Tests.test_prefix_full) ... ok
+test_reconcile_csv (__main__.Tests.test_reconcile_csv) ... ok
+test_threshold_ties (__main__.Tests.test_threshold_ties) ... ok
+test_verify_no_forecasts (__main__.Tests.test_verify_no_forecasts) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.994s
+
+OK
